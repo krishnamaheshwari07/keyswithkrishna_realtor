@@ -269,7 +269,7 @@
     "type": "feed",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-11-28T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Caledon: 6.5 months of inventory.\n\nTRREB's Market Watch for October 2026 shows Caledon with 74 sales, an average selling price of $1,129,312 (median $982,500), 170 new listings and 409 active listings. Months of inventory was 6.5 on TRREB's trend measure. Homes sold for an average of 96% of list price after an average of 40 listing days on market. One month is not a trend and every home is different, so ask your Realtor\u00ae for recent sold prices near you.\nSource: Toronto Regional Real Estate Board (TRREB), Market Watch, October 2026 (trreb.ca), checked Nov 28, 2026.\n\nBuying or selling in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #GTArealestate #keyswithkrishna",
@@ -278,7 +278,10 @@
     "photo": "p199.jpg",
     "format": "market update",
     "hook_pattern": "3 number that demands explanation",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "17961124521297508",
+    "fb_id": "122126700987311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261128-s2",
