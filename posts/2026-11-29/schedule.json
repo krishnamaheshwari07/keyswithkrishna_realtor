@@ -288,7 +288,7 @@
     "type": "story",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-11-29T17:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Brampton. $800K. Guess the mortgage.\n\nNew Reel on my page tonight: the monthly mortgage on an example $800,000 home, worked out step by step. Take a guess first.\n\nPlanning a move? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #mortgagetips #keyswithkrishna",
@@ -297,7 +297,10 @@
     "photo": "p212.jpg",
     "format": "reel-teaser",
     "hook_pattern": "11 interactive guess (teases today's Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "17908717308355799",
+    "fb_id": "1740986470781594",
+    "fb_status": "posted"
   },
   {
     "id": "d20261129-r3",
