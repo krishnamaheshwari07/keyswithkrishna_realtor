@@ -666,7 +666,7 @@
     "type": "feed",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-11-29T21:45:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Cambridge fence on the lot line? Whose is it?\n\nSeeing a fence along the edge of a Cambridge lot? Before you go firm, ask for the survey if there is one, and ask your lawyer who is responsible for a fence on the lot line. Your Realtor\u00ae can help you ask the right questions. These are planning questions, not rules, and every property is different.\n\nBuying in Waterloo Region? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#cambridgeontario #kitchenerwaterloo #homebuyingtips #keyswithkrishna",
@@ -675,7 +675,10 @@
     "photo": "p210.jpg",
     "format": "educational tip (fence on the lot line)",
     "hook_pattern": "4 direct address with a stake",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18119349274831401",
+    "fb_id": "122126810031311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261129-r6",
