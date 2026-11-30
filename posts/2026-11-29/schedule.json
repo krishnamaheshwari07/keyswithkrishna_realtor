@@ -435,7 +435,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-11-29T20:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Five Milton showings. Which was which?\n\nTouring homes in Milton? Ideas to try: 1) Ask permission, then photograph each home's roof, furnace label and electrical panel. 2) Ask how old the roof, furnace and windows are, and write it down. 3) Score each home from one to five that same evening, while it is fresh. 4) Ask your Realtor\u00ae to compare your top two homes using recent sold prices nearby. These are planning ideas, not rules, and every home is different.\n\nHouse hunting in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyingtips #keyswithkrishna",
@@ -543,7 +543,14 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-11-29/d20261129-r4-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-11-29/d20261129-r4-tt57023.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-11-29/d20261129-r4-yt57100.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-11-29/d20261129-r4-yt57100.mp4",
+    "ig_media_id": "17961486387281546",
+    "fb_thumb": "set",
+    "fb_id": "1697323258716717",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "HpB-sAUSk8Y",
+    "yt_status": "UPLOADED_PUBLIC"
   },
   {
     "id": "d20261129-r5",
