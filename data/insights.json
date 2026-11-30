@@ -388,7 +388,7 @@
    "2026-11-03": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -607,
+    "page_follows": -936,
     "page_media_view": 571,
     "page_post_engagements": 0,
     "page_total_media_view_unique": 337
@@ -396,7 +396,7 @@
    "2026-11-04": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -607,
+    "page_follows": -936,
     "page_media_view": 591,
     "page_post_engagements": 1,
     "page_total_media_view_unique": 412
@@ -404,7 +404,7 @@
    "2026-11-05": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -607,
+    "page_follows": -936,
     "page_media_view": 299,
     "page_post_engagements": 1,
     "page_total_media_view_unique": 215
@@ -412,7 +412,7 @@
    "2026-11-06": {
     "page_daily_follows_unique": 3,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -604,
+    "page_follows": -933,
     "page_media_view": 346,
     "page_post_engagements": 2,
     "page_total_media_view_unique": 245
@@ -420,7 +420,7 @@
    "2026-11-07": {
     "page_daily_follows_unique": 1,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -603,
+    "page_follows": -932,
     "page_media_view": 581,
     "page_post_engagements": 2,
     "page_total_media_view_unique": 450
@@ -428,7 +428,7 @@
    "2026-11-08": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -603,
+    "page_follows": -932,
     "page_media_view": 836,
     "page_post_engagements": 7,
     "page_total_media_view_unique": 699
@@ -436,7 +436,7 @@
    "2026-11-09": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -603,
+    "page_follows": -932,
     "page_media_view": 733,
     "page_post_engagements": 4,
     "page_total_media_view_unique": 595
@@ -444,7 +444,7 @@
    "2026-11-10": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -603,
+    "page_follows": -932,
     "page_media_view": 371,
     "page_post_engagements": 6,
     "page_total_media_view_unique": 306
@@ -452,7 +452,7 @@
    "2026-11-11": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -603,
+    "page_follows": -932,
     "page_media_view": 278,
     "page_post_engagements": 3,
     "page_total_media_view_unique": 222
@@ -460,7 +460,7 @@
    "2026-11-12": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -603,
+    "page_follows": -932,
     "page_media_view": 396,
     "page_post_engagements": 6,
     "page_total_media_view_unique": 302
@@ -468,7 +468,7 @@
    "2026-11-13": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -603,
+    "page_follows": -932,
     "page_media_view": 318,
     "page_post_engagements": 2,
     "page_total_media_view_unique": 265
@@ -476,7 +476,7 @@
    "2026-11-14": {
     "page_daily_follows_unique": 0,
     "page_daily_unfollows_unique": 0,
-    "page_follows": -603,
+    "page_follows": -932,
     "page_media_view": 136,
     "page_post_engagements": 3,
     "page_total_media_view_unique": 101
@@ -484,7 +484,7 @@
    "2026-11-15": {
     "page_daily_follows_unique": 9962,
     "page_daily_unfollows_unique": 132,
-    "page_follows": 9284,
+    "page_follows": 8955,
     "page_media_view": 1004,
     "page_post_engagements": 4,
     "page_total_media_view_unique": 923
@@ -492,7 +492,7 @@
    "2026-11-16": {
     "page_daily_follows_unique": 14,
     "page_daily_unfollows_unique": 360,
-    "page_follows": 8933,
+    "page_follows": 8604,
     "page_media_view": 64,
     "page_post_engagements": 0,
     "page_total_media_view_unique": 41
@@ -500,7 +500,7 @@
    "2026-11-17": {
     "page_daily_follows_unique": 19,
     "page_daily_unfollows_unique": 184,
-    "page_follows": 8766,
+    "page_follows": 8437,
     "page_media_view": 396,
     "page_post_engagements": 2,
     "page_total_media_view_unique": 342
@@ -508,7 +508,7 @@
    "2026-11-18": {
     "page_daily_follows_unique": 25,
     "page_daily_unfollows_unique": 170,
-    "page_follows": 8618,
+    "page_follows": 8289,
     "page_media_view": 365,
     "page_post_engagements": 2,
     "page_total_media_view_unique": 294
@@ -516,7 +516,7 @@
    "2026-11-19": {
     "page_daily_follows_unique": 27,
     "page_daily_unfollows_unique": 187,
-    "page_follows": 8439,
+    "page_follows": 8110,
     "page_media_view": 200,
     "page_post_engagements": 1,
     "page_total_media_view_unique": 161
@@ -524,7 +524,7 @@
    "2026-11-20": {
     "page_daily_follows_unique": 18,
     "page_daily_unfollows_unique": 173,
-    "page_follows": 8274,
+    "page_follows": 7945,
     "page_media_view": 337,
     "page_post_engagements": 1,
     "page_total_media_view_unique": 285
@@ -532,7 +532,7 @@
    "2026-11-21": {
     "page_daily_follows_unique": 30,
     "page_daily_unfollows_unique": 195,
-    "page_follows": 8082,
+    "page_follows": 7753,
     "page_media_view": 780,
     "page_post_engagements": 0,
     "page_total_media_view_unique": 628
@@ -540,7 +540,7 @@
    "2026-11-22": {
     "page_daily_follows_unique": 17,
     "page_daily_unfollows_unique": 81,
-    "page_follows": 8014,
+    "page_follows": 7685,
     "page_media_view": 756,
     "page_post_engagements": 0,
     "page_total_media_view_unique": 643
@@ -548,18 +548,74 @@
    "2026-11-23": {
     "page_daily_follows_unique": 11,
     "page_daily_unfollows_unique": 69,
-    "page_follows": 7953,
+    "page_follows": 7624,
     "page_media_view": 661,
     "page_post_engagements": 0,
     "page_total_media_view_unique": 553
    },
    "2026-11-24": {
-    "page_daily_follows_unique": 3,
-    "page_daily_unfollows_unique": 29,
-    "page_follows": 7925,
-    "page_media_view": 58,
+    "page_daily_follows_unique": 5,
+    "page_daily_unfollows_unique": 49,
+    "page_follows": 7578,
+    "page_media_view": 615,
+    "page_post_engagements": 2,
+    "page_total_media_view_unique": 511
+   },
+   "2026-11-25": {
+    "page_daily_follows_unique": 5,
+    "page_daily_unfollows_unique": 106,
+    "page_follows": 7476,
+    "page_media_view": 815,
+    "page_post_engagements": 1,
+    "page_total_media_view_unique": 681
+   },
+   "2026-11-26": {
+    "page_daily_follows_unique": 8,
+    "page_daily_unfollows_unique": 39,
+    "page_follows": 7442,
+    "page_media_view": 595,
+    "page_post_engagements": 2,
+    "page_total_media_view_unique": 446
+   },
+   "2026-11-27": {
+    "page_daily_follows_unique": 4,
+    "page_daily_unfollows_unique": 27,
+    "page_follows": 7418,
+    "page_media_view": 173,
+    "page_post_engagements": 1,
+    "page_total_media_view_unique": 134
+   },
+   "2026-11-28": {
+    "page_daily_follows_unique": 6,
+    "page_daily_unfollows_unique": 28,
+    "page_follows": 7393,
+    "page_media_view": 349,
     "page_post_engagements": 0,
-    "page_total_media_view_unique": 45
+    "page_total_media_view_unique": 272
+   },
+   "2026-11-29": {
+    "page_daily_follows_unique": 5,
+    "page_daily_unfollows_unique": 23,
+    "page_follows": 7375,
+    "page_media_view": 575,
+    "page_post_engagements": 3,
+    "page_total_media_view_unique": 480
+   },
+   "2026-11-30": {
+    "page_daily_follows_unique": 2,
+    "page_daily_unfollows_unique": 27,
+    "page_follows": 7350,
+    "page_media_view": 410,
+    "page_post_engagements": 1,
+    "page_total_media_view_unique": 317
+   },
+   "2026-12-01": {
+    "page_daily_follows_unique": 2,
+    "page_daily_unfollows_unique": 9,
+    "page_follows": 7343,
+    "page_media_view": 16,
+    "page_post_engagements": 0,
+    "page_total_media_view_unique": 14
    }
   },
   "followers_by_day": {
@@ -569,11 +625,12 @@
    "2026-11-02": 17,
    "2026-11-09": 21,
    "2026-11-16": 9494,
-   "2026-11-23": 7925
+   "2026-11-23": 7925,
+   "2026-11-30": 7343
   },
   "page": {
-   "fan_count": 7925,
-   "followers_count": 7925,
+   "fan_count": 7343,
+   "followers_count": 7343,
    "name": "Krishna l First Time Buyer & Rental Realtor"
   },
   "posts": {
@@ -669,6 +726,24 @@
     "metrics_at": "2026-10-26T17:22:34+00:00",
     "permalink": "/reel/1005029452247082/"
    },
+   "1005111812667681": {
+    "caption_start": "Caledon home. Is the water safe?\n\nBuying a rural home in Caledon? Questions to ask before you go firm: 1) Does the home have a well and sept",
+    "created_time": "2026-11-28T01:08:45+0000",
+    "kind": "reel",
+    "length": 26.75,
+    "metrics": {
+     "blue_reels_play_count": 25,
+     "fb_reels_replay_count": 1,
+     "fb_reels_total_plays": 26,
+     "post_video_avg_time_watched": 1734,
+     "post_video_view_time": 43355
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1005111812667681/",
+    "schedule_id": "d20261127-r4",
+    "scheduled_for": "2026-11-27T20:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1010320908778296": {
     "caption_start": "Mississauga: $2,500 rent for five years. What does it add up to?\n\nExample only, simple arithmetic (same rent every month, no increases):\n1) ",
     "created_time": "2026-11-20T00:06:51+0000",
@@ -685,6 +760,24 @@
     "permalink": "/reel/1010320908778296/",
     "schedule_id": "d20261119-r3",
     "scheduled_for": "2026-11-19T19:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "1048497221612829": {
+    "caption_start": "Etobicoke condo. Big bill coming?\n\nQuick tip: before you go firm on an Etobicoke condo, ask your lawyer to review the status certificate and",
+    "created_time": "2026-11-28T03:33:41+0000",
+    "kind": "reel",
+    "length": 14.17,
+    "metrics": {
+     "blue_reels_play_count": 12,
+     "fb_reels_replay_count": 1,
+     "fb_reels_total_plays": 13,
+     "post_video_avg_time_watched": 1916,
+     "post_video_view_time": 23002
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1048497221612829/",
+    "schedule_id": "d20261127-r6",
+    "scheduled_for": "2026-11-27T22:30:00-05:00",
     "scheduled_type": "reel"
    },
    "1050438848043657": {
@@ -1059,6 +1152,24 @@
     "permalink": "/reel/1120017724171536/",
     "schedule_id": "d20261111-r2",
     "scheduled_for": "2026-11-11T15:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "1121437314130390": {
+    "caption_start": "Oakville closing. Seller still home?\n\nPicture this: you are closing on an Oakville home and the seller asks to stay a few more days. Questio",
+    "created_time": "2026-11-29T16:10:30+0000",
+    "kind": "reel",
+    "length": 25.38,
+    "metrics": {
+     "blue_reels_play_count": 105,
+     "fb_reels_replay_count": 7,
+     "fb_reels_total_plays": 112,
+     "post_video_avg_time_watched": 1150,
+     "post_video_view_time": 120794
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1121437314130390/",
+    "schedule_id": "d20261129-r1",
+    "scheduled_for": "2026-11-29T11:00:00-05:00",
     "scheduled_type": "reel"
    },
    "1124039723366621": {
@@ -6480,7 +6591,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1114725238128706/",
     "reactions": 0,
     "shares": 0,
@@ -6500,7 +6611,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/29221517747456540/",
     "reactions": 0,
     "shares": 0,
@@ -6520,7 +6631,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/3696459630531241/",
     "reactions": 0,
     "shares": 0,
@@ -6540,7 +6651,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122125647831311840",
     "reactions": 0,
     "shares": 0,
@@ -6560,7 +6671,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1143041958604597/",
     "reactions": 0,
     "shares": 0,
@@ -6580,7 +6691,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2040664493287503/",
     "reactions": 0,
     "shares": 0,
@@ -6600,7 +6711,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1847018296722643/",
     "reactions": 0,
     "shares": 0,
@@ -6620,7 +6731,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122125721271311840",
     "reactions": 0,
     "shares": 0,
@@ -6640,7 +6751,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1162977793346760/",
     "reactions": 0,
     "shares": 0,
@@ -6660,7 +6771,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2228524458082577/",
     "reactions": 0,
     "shares": 0,
@@ -6680,7 +6791,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2242536949638737/",
     "reactions": 0,
     "shares": 0,
@@ -6700,7 +6811,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122125738065311840",
     "reactions": 0,
     "shares": 0,
@@ -6713,14 +6824,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 7,
+     "post_media_view": 8,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1611013717466238/",
     "reactions": 0,
     "shares": 0,
@@ -6740,7 +6851,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/28679584775056795/",
     "reactions": 0,
     "shares": 0,
@@ -6760,7 +6871,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1186138334106233/",
     "reactions": 0,
     "shares": 0,
@@ -6780,7 +6891,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122125821519311840",
     "reactions": 0,
     "shares": 0,
@@ -6800,7 +6911,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1478289527603928/",
     "reactions": 0,
     "shares": 0,
@@ -6820,7 +6931,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1151691697373267/",
     "reactions": 0,
     "shares": 0,
@@ -6840,7 +6951,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1412337090686999/",
     "reactions": 0,
     "shares": 0,
@@ -6860,7 +6971,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122125835985311840",
     "reactions": 0,
     "shares": 0,
@@ -6880,7 +6991,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2167759787184537/",
     "reactions": 0,
     "shares": 0,
@@ -6900,7 +7011,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1712147760426204/",
     "reactions": 0,
     "shares": 0,
@@ -6920,7 +7031,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/998838083267713/",
     "reactions": 0,
     "shares": 0,
@@ -6940,7 +7051,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122125912173311840",
     "reactions": 0,
     "shares": 0,
@@ -6962,7 +7073,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1010320908778296/",
     "reactions": 1,
     "shares": 0,
@@ -6982,7 +7093,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1125774090072388/",
     "reactions": 0,
     "shares": 0,
@@ -7002,7 +7113,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1187911633601213/",
     "reactions": 0,
     "shares": 0,
@@ -7022,7 +7133,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122125928751311840",
     "reactions": 0,
     "shares": 0,
@@ -7042,7 +7153,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2415827625620633/",
     "reactions": 0,
     "shares": 0,
@@ -7062,7 +7173,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/29074832805550922/",
     "reactions": 0,
     "shares": 0,
@@ -7082,7 +7193,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1411359364123573/",
     "reactions": 0,
     "shares": 0,
@@ -7102,7 +7213,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122125997661311840",
     "reactions": 0,
     "shares": 0,
@@ -7122,7 +7233,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1600759498391291/",
     "reactions": 0,
     "shares": 0,
@@ -7142,7 +7253,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2202635917275243/",
     "reactions": 0,
     "shares": 0,
@@ -7162,7 +7273,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/971842615682516/",
     "reactions": 0,
     "shares": 0,
@@ -7182,7 +7293,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122126014365311840",
     "reactions": 0,
     "shares": 0,
@@ -7195,14 +7306,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 205,
+     "post_media_view": 206,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1397781418875353/",
     "reactions": 0,
     "shares": 0,
@@ -7222,7 +7333,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1441916108099798/",
     "reactions": 0,
     "shares": 0,
@@ -7242,7 +7353,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2381303379363885/",
     "reactions": 0,
     "shares": 0,
@@ -7255,14 +7366,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 0,
+     "post_media_view": 2,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122126086983311840",
     "reactions": 0,
     "shares": 0,
@@ -7275,14 +7386,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 233,
+     "post_media_view": 235,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1920667072434087/",
     "reactions": 0,
     "shares": 0,
@@ -7302,7 +7413,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1129407406646211/",
     "reactions": 0,
     "shares": 0,
@@ -7322,7 +7433,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122126104623311840",
     "reactions": 0,
     "shares": 0,
@@ -7342,7 +7453,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1565925391946937/",
     "reactions": 0,
     "shares": 0,
@@ -7362,7 +7473,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1924654371763401/",
     "reactions": 0,
     "shares": 0,
@@ -7382,7 +7493,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1133998836065803/",
     "reactions": 0,
     "shares": 0,
@@ -7395,14 +7506,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 1,
+     "post_media_view": 4,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122126169981311840",
     "reactions": 0,
     "shares": 0,
@@ -7415,14 +7526,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 110,
+     "post_media_view": 111,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1154010964162416/",
     "reactions": 0,
     "shares": 0,
@@ -7435,14 +7546,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 173,
+     "post_media_view": 177,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2391030735063620/",
     "reactions": 0,
     "shares": 0,
@@ -7462,7 +7573,7 @@
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1548858763945988/",
     "reactions": 0,
     "shares": 0,
@@ -7475,14 +7586,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 13,
+     "post_media_view": 25,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122126189373311840",
     "reactions": 0,
     "shares": 0,
@@ -7495,14 +7606,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 206,
+     "post_media_view": 212,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/982515204521586/",
     "reactions": 0,
     "shares": 0,
@@ -7515,14 +7626,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 0,
+     "post_media_view": 5,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/1617620686298874/",
     "reactions": 0,
     "shares": 0,
@@ -7535,14 +7646,14 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 0,
+     "post_media_view": 2,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/reel/2608675612986386/",
     "reactions": 0,
     "shares": 0,
@@ -7555,18 +7666,926 @@
     "kind": "post",
     "metrics": {
      "post_clicks": 0,
-     "post_media_view": 1,
+     "post_media_view": 61,
      "post_reactions_by_type_total": {},
      "post_total_media_view_unique": [
       0,
       0
      ]
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.facebook.com/122122117875311840/posts/122126257815311840",
     "reactions": 0,
     "shares": 0,
     "status_type": "added_photos"
+   },
+   "1124472237410333_122126265537311840": {
+    "caption_start": "$10K more price. $176K more down.\n\nExample only, using the minimum down payment table from the Financial Consumer Agency of Canada:\n1) $1,49",
+    "comments": 0,
+    "created_time": "2026-11-24T00:08:51+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 184,
+     "post_reactions_by_type_total": {
+      "like": 1
+     },
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1164616892628634/",
+    "reactions": 1,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126270139311840": {
+    "caption_start": "Older Mississauga home. Insurance denied?\n\nThe Electrical Safety Authority (ESA) says knob-and-tube wiring was used in homes in the early 19",
+    "comments": 0,
+    "created_time": "2026-11-24T01:19:28+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 107,
+     "post_reactions_by_type_total": {
+      "like": 1
+     },
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/2174552293453053/",
+    "reactions": 1,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126273553311840": {
+    "caption_start": "Pretty kitchen. Wrong street.\n\nA tired kitchen can be updated; a location can't be moved. 1) The mistake: choosing a home because the kitche",
+    "comments": 0,
+    "created_time": "2026-11-24T02:07:45+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 138,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/2170235790597938/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126276763311840": {
+    "caption_start": "Georgetown basement unit. Registered?\n\nThe Town of Halton Hills says no one may operate or permit the occupancy of an additional residential",
+    "comments": 0,
+    "created_time": "2026-11-24T02:47:09+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 4,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126276763311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126279769311840": {
+    "caption_start": "Kitchener smoke alarm. Expired?\n\nQuick tip: the Government of Ontario's Fire Safety Guidebook says every home must have a working smoke alar",
+    "comments": 0,
+    "created_time": "2026-11-24T03:38:46+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 121,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/2776789596112672/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126329443311840": {
+    "caption_start": "Brampton new build. Second tax bill?\n\nWhen you buy a newly built home, a supplementary tax bill may follow after you move in. 1) Early tax b",
+    "comments": 0,
+    "created_time": "2026-11-24T16:09:11+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 1,
+     "post_media_view": 241,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1843183993427718/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126344497311840": {
+    "caption_start": "Sell within a year? Fully taxable.\n\nThe Canada Revenue Agency's residential property flipping rule has applied since January 1, 2023. 1) A h",
+    "comments": 0,
+    "created_time": "2026-11-24T20:09:16+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 68,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/2206945673224959/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126349843311840": {
+    "caption_start": "Caledon benchmark price: down 8.2%.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Caledon with 74 sales, an avera",
+    "comments": 0,
+    "created_time": "2026-11-24T21:38:35+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 45,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126349843311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126357613311840": {
+    "caption_start": "$700K, low down payment. Hidden cost?\n\nExample only, for a $700,000 home with the minimum down payment:\n1) Minimum down payment: 5% of the f",
+    "comments": 0,
+    "created_time": "2026-11-25T00:03:15+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 107,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/2354256715376752/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126362401311840": {
+    "caption_start": "New build. $50,000 rebate. Eligible?\n\nThe Canada Revenue Agency's first-time home buyers' GST/HST rebate covers newly built or substantially",
+    "comments": 0,
+    "created_time": "2026-11-25T01:08:48+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 86,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1173114789023565/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126367609311840": {
+    "caption_start": "Kitchener condo signed. Missed 10 days?\n\nMyth: once you sign for a new condo, you are locked in. Fact: under section 73(2) of Ontario's Cond",
+    "comments": 0,
+    "created_time": "2026-11-25T02:07:20+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 207,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1489693299923547/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126370051311840": {
+    "caption_start": "Cambridge benchmark price: down 6.3%.\n\nThe Cornerstone Association of REALTORS\u00ae reports that the composite benchmark price in Cambridge was ",
+    "comments": 0,
+    "created_time": "2026-11-25T02:51:29+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 50,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126370051311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126371641311840": {
+    "caption_start": "Old attic insulation. Asbestos risk?\n\nQuick tip: Health Canada says some vermiculite insulation may contain asbestos. If a home you are buyi",
+    "comments": 0,
+    "created_time": "2026-11-25T03:41:58+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 114,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/28991682227171123/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126418873311840": {
+    "caption_start": "Georgetown December closing. Snowed in?\n\nA winter closing adds a few questions to ask early. 1) Closing near the holidays? Ask your lawyer a",
+    "comments": 0,
+    "created_time": "2026-11-25T16:29:14+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 19,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1148707064796090/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126432721311840": {
+    "caption_start": "Mississauga sellers: asking isn't selling.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Mississauga homes of all",
+    "comments": 0,
+    "created_time": "2026-11-25T20:11:46+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 21,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/2279730552602630/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126438103311840": {
+    "caption_start": "Milton: 501 homes. Whose edge?\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Milton with 128 sales, an average se",
+    "comments": 0,
+    "created_time": "2026-11-25T21:40:37+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 1,
+     "post_media_view": 78,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126438103311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126445441311840": {
+    "caption_start": "Lower monthly mortgage. Bigger catch?\n\nExample only: a $625,000 Kitchener home with 20% down means a $500,000 mortgage. At 4.34% (interest c",
+    "comments": 0,
+    "created_time": "2026-11-26T00:02:58+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 93,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1457293256381250/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126448825311840": {
+    "caption_start": "Etobicoke keys today. Frozen pipes tonight?\n\nThe first winter night in a new home matters. The City of Toronto's tips: 1) Find the main wate",
+    "comments": 0,
+    "created_time": "2026-11-26T01:02:23+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 80,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1472975421641925/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126452239311840": {
+    "caption_start": "Missed mortgage payments: highest since 2013.\n\nEquifax Canada's Q3 2026 report (released November 24, 2026) says the national 90+ day mortga",
+    "comments": 0,
+    "created_time": "2026-11-26T02:11:20+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 66,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1766260998838245/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126454489311840": {
+    "caption_start": "Buy to impress? House-poor.\n\nA home is a place to live, not a status symbol. If the monthly mortgage, property tax, insurance, utilities and",
+    "comments": 0,
+    "created_time": "2026-11-26T02:49:15+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 1,
+     "post_media_view": 84,
+     "post_reactions_by_type_total": {
+      "like": 1
+     },
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126454489311840",
+    "reactions": 1,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126457645311840": {
+    "caption_start": "Overbidding in Brampton? Check this first.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Brampton homes of all ty",
+    "comments": 0,
+    "created_time": "2026-11-26T03:38:40+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 149,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1831215941097709/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126595561311840": {
+    "caption_start": "New car. Closing in danger?\n\nA mortgage approval is not always the finish line. Before closing in Mississauga, ask these questions: 1) Your ",
+    "comments": 0,
+    "created_time": "2026-11-27T16:01:46+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 24,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1813655016507192/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126609679311840": {
+    "caption_start": "Bought first. Old home unsold?\n\nPicture this: you found your next home in Georgetown, but your current home has not sold yet. Questions to a",
+    "comments": 0,
+    "created_time": "2026-11-27T20:09:25+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 45,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1880236146732445/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126615223311840": {
+    "caption_start": "Oakville: sold at 95% of list.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Oakville with 191 sales, an average ",
+    "comments": 0,
+    "created_time": "2026-11-27T21:40:31+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 2,
+     "post_media_view": 68,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126615223311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126622183311840": {
+    "caption_start": "$10K bonus. Interest saved?\n\nExample only: a $500,000 mortgage in Brampton, 25-year amortization, 4.34% fixed (interest compounded semi-annu",
+    "comments": 0,
+    "created_time": "2026-11-28T00:11:21+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 119,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1152728920832156/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126626125311840": {
+    "caption_start": "Caledon home. Is the water safe?\n\nBuying a rural home in Caledon? Questions to ask before you go firm: 1) Does the home have a well and sept",
+    "comments": 0,
+    "created_time": "2026-11-28T01:09:12+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 26,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1005111812667681/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126628921311840": {
+    "caption_start": "GTA prices fell 4.3%. Still waiting?\n\nTRREB's October 2026 figures (released November 4, 2026): the MLS HPI Composite benchmark price for th",
+    "comments": 0,
+    "created_time": "2026-11-28T02:04:43+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 179,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1156106347109618/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126632005311840": {
+    "caption_start": "Kitchener view. Could it vanish?\n\nLove the open view behind a Kitchener home? Before you buy, ask the City of Kitchener about development ap",
+    "comments": 0,
+    "created_time": "2026-11-28T02:48:19+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 46,
+     "post_reactions_by_type_total": {
+      "like": 1
+     },
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126632005311840",
+    "reactions": 1,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126635917311840": {
+    "caption_start": "Etobicoke condo. Big bill coming?\n\nQuick tip: before you go firm on an Etobicoke condo, ask your lawyer to review the status certificate and",
+    "comments": 0,
+    "created_time": "2026-11-28T03:34:07+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 13,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1048497221612829/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126678703311840": {
+    "caption_start": "Milton movers: quote changed mid-move?\n\nMoving into a new Milton home? Before you book movers, ask these questions: 1) Get the quote in writ",
+    "comments": 0,
+    "created_time": "2026-11-28T16:12:46+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 12,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1143896961962716/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126693817311840": {
+    "caption_start": "Georgetown sellers: inspect before listing?\n\nPicture this: you are getting ready to list your Georgetown home and wonder whether to order an",
+    "comments": 0,
+    "created_time": "2026-11-28T20:02:01+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 5,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1459789698995692/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126701005311840": {
+    "caption_start": "Caledon: 6.5 months of inventory.\n\nTRREB's Market Watch for October 2026 shows Caledon with 74 sales, an average selling price of $1,129,312",
+    "comments": 0,
+    "created_time": "2026-11-28T21:33:03+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 66,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126701005311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126709891311840": {
+    "caption_start": "$10K card. Smaller mortgage?\n\nExample only, in Mississauga terms: you carry a $10,000 credit card balance and want to buy.\n1) CMHC's debt-se",
+    "comments": 0,
+    "created_time": "2026-11-29T00:14:12+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 131,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1132688312810531/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126713431311840": {
+    "caption_start": "Brampton condo rules. Your plans allowed?\n\nBuying a condo in Brampton? Before you go firm, ask these questions: 1) Ask for the condo's decla",
+    "comments": 0,
+    "created_time": "2026-11-29T01:09:57+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 68,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1845178679916530/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126718921311840": {
+    "caption_start": "All six banks: Dec. 9 hike?\n\nBloomberg reported on November 26, 2026 that all six of Canada's biggest banks now expect the Bank of Canada to",
+    "comments": 0,
+    "created_time": "2026-11-29T02:10:07+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 181,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1627724761926656/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126721093311840": {
+    "caption_start": "Kitchener solar panels. Owned or leased?\n\nSeeing solar panels on a Kitchener home? Before you go firm, ask whether they are owned or leased,",
+    "comments": 0,
+    "created_time": "2026-11-29T02:48:56+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 15,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126721093311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126724261311840": {
+    "caption_start": "Oakville home. Windows fogged?\n\nQuick tip: on your next Oakville showing, check for fog or moisture between the window panes and ask how old",
+    "comments": 0,
+    "created_time": "2026-11-29T03:39:56+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 6,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1177127571926103/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126774109311840": {
+    "caption_start": "Oakville closing. Seller still home?\n\nPicture this: you are closing on an Oakville home and the seller asks to stay a few more days. Questio",
+    "comments": 0,
+    "created_time": "2026-11-29T16:10:55+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 112,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1121437314130390/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126787261311840": {
+    "caption_start": "Listing agreement. Can you walk away?\n\nPicture this: you are about to sign a listing agreement for your Mississauga home. Questions to ask f",
+    "comments": 0,
+    "created_time": "2026-11-29T20:03:10+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 1,
+     "post_media_view": 21,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/971109245853611/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126792229311840": {
+    "caption_start": "Halton Hills: homes took 32 days.\n\nTRREB's Market Watch for October 2026 shows Halton Hills (including Georgetown and Acton) with 59 sales, ",
+    "comments": 0,
+    "created_time": "2026-11-29T21:33:14+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 43,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126792229311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126800203311840": {
+    "caption_start": "$800K home. Guess the mortgage?\n\nExample only, in Brampton terms: an $800,000 home (TRREB's October 2026 average price in Brampton was $825,",
+    "comments": 0,
+    "created_time": "2026-11-30T00:10:26+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 84,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1166149662557034/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126802963311840": {
+    "caption_start": "Five Milton showings. Which was which?\n\nTouring homes in Milton? Ideas to try: 1) Ask permission, then photograph each home's roof, furnace ",
+    "comments": 0,
+    "created_time": "2026-11-30T01:04:04+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 7,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1697323258716717/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126806629311840": {
+    "caption_start": "Bank's mortgage life insurance. Optional?\n\nBuying in Etobicoke and the lender offers mortgage life insurance? Questions to ask before you si",
+    "comments": 0,
+    "created_time": "2026-11-30T02:05:13+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 9,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1904739580698251/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
+   },
+   "1124472237410333_122126810049311840": {
+    "caption_start": "Cambridge fence on the lot line? Whose is it?\n\nSeeing a fence along the edge of a Cambridge lot? Before you go firm, ask for the survey if t",
+    "comments": 0,
+    "created_time": "2026-11-30T02:49:11+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 15,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/122122117875311840/posts/122126810049311840",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_photos"
+   },
+   "1124472237410333_122126812035311840": {
+    "caption_start": "Caledon showing. Check the bathroom?\n\nQuick tip: at your next Caledon showing, run the shower and the fan, then look for stains under the si",
+    "comments": 0,
+    "created_time": "2026-11-30T03:35:33+0000",
+    "kind": "post",
+    "metrics": {
+     "post_clicks": 0,
+     "post_media_view": 2,
+     "post_reactions_by_type_total": {},
+     "post_total_media_view_unique": [
+      0,
+      0
+     ]
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.facebook.com/reel/1506409054702680/",
+    "reactions": 0,
+    "shares": 0,
+    "status_type": "added_video"
    },
    "1125653856747718": {
     "caption_start": "Milton closing: no home insurance yet? It could cause delays.\n\nLenders may require proof of home insurance before closing. 1) Ask your lende",
@@ -7652,7 +8671,7 @@
      "post_video_avg_time_watched": 1814,
      "post_video_view_time": 32669
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1129407406646211/",
     "schedule_id": "d20261121-r4",
     "scheduled_for": "2026-11-21T20:00:00-05:00",
@@ -7722,6 +8741,24 @@
     "scheduled_for": "2026-10-28T20:00:00-04:00",
     "scheduled_type": "reel"
    },
+   "1132688312810531": {
+    "caption_start": "$10K card. Smaller mortgage?\n\nExample only, in Mississauga terms: you carry a $10,000 credit card balance and want to buy.\n1) CMHC's debt-se",
+    "created_time": "2026-11-29T00:13:39+0000",
+    "kind": "reel",
+    "length": 27.5,
+    "metrics": {
+     "blue_reels_play_count": 125,
+     "fb_reels_replay_count": 6,
+     "fb_reels_total_plays": 131,
+     "post_video_avg_time_watched": 2021,
+     "post_video_view_time": 252688
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1132688312810531/",
+    "schedule_id": "d20261128-r3",
+    "scheduled_for": "2026-11-28T19:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1133998836065803": {
     "caption_start": "Milton lowball offer. Ignore it?\n\nA low offer is not the end of the conversation. 1) Look past the price: the deposit, closing date and cond",
     "created_time": "2026-11-22T20:02:37+0000",
@@ -7734,7 +8771,7 @@
      "post_video_avg_time_watched": 1182,
      "post_video_view_time": 11824
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1133998836065803/",
     "schedule_id": "d20261122-r2",
     "scheduled_for": "2026-11-22T15:00:00-05:00",
@@ -7865,6 +8902,24 @@
     "scheduled_for": "2026-11-16T22:30:00-05:00",
     "scheduled_type": "reel"
    },
+   "1143896961962716": {
+    "caption_start": "Milton movers: quote changed mid-move?\n\nMoving into a new Milton home? Before you book movers, ask these questions: 1) Get the quote in writ",
+    "created_time": "2026-11-28T16:12:17+0000",
+    "kind": "reel",
+    "length": 25.766,
+    "metrics": {
+     "blue_reels_play_count": 9,
+     "fb_reels_replay_count": 3,
+     "fb_reels_total_plays": 12,
+     "post_video_avg_time_watched": 2174,
+     "post_video_view_time": 19570
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1143896961962716/",
+    "schedule_id": "d20261128-r1",
+    "scheduled_for": "2026-11-28T11:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1145759177783458": {
     "caption_start": "Are GTA homes selling for asking? In September 2026, the average sale-to-list price ratio was 98%, per TRREB. The average home took 34 days ",
     "created_time": "2026-10-15T14:01:10+0000",
@@ -7901,6 +8956,24 @@
     "scheduled_for": "2026-11-04T15:00:00-05:00",
     "scheduled_type": "reel"
    },
+   "1148707064796090": {
+    "caption_start": "Georgetown December closing. Snowed in?\n\nA winter closing adds a few questions to ask early. 1) Closing near the holidays? Ask your lawyer a",
+    "created_time": "2026-11-25T16:28:43+0000",
+    "kind": "reel",
+    "length": 25.266,
+    "metrics": {
+     "blue_reels_play_count": 15,
+     "fb_reels_replay_count": 4,
+     "fb_reels_total_plays": 19,
+     "post_video_avg_time_watched": 1464,
+     "post_video_view_time": 21970
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1148707064796090/",
+    "schedule_id": "d20261125-r1",
+    "scheduled_for": "2026-11-25T11:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1151691697373267": {
     "caption_start": "Waterloo move-in day. Utilities in your name?\n\nMoving in is more than carrying boxes. 1) Ask each utility provider to start service in your ",
     "created_time": "2026-11-19T01:04:36+0000",
@@ -7919,22 +8992,58 @@
     "scheduled_for": "2026-11-18T20:00:00-05:00",
     "scheduled_type": "reel"
    },
+   "1152728920832156": {
+    "caption_start": "$10K bonus. Interest saved?\n\nExample only: a $500,000 mortgage in Brampton, 25-year amortization, 4.34% fixed (interest compounded semi-annu",
+    "created_time": "2026-11-28T00:10:49+0000",
+    "kind": "reel",
+    "length": 34.77,
+    "metrics": {
+     "blue_reels_play_count": 111,
+     "fb_reels_replay_count": 8,
+     "fb_reels_total_plays": 119,
+     "post_video_avg_time_watched": 2360,
+     "post_video_view_time": 262031
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1152728920832156/",
+    "schedule_id": "d20261127-r3",
+    "scheduled_for": "2026-11-27T19:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1154010964162416": {
     "caption_start": "$1M Brampton home. What is the monthly mortgage?\n\nExample only, computed with Canadian semi-annual compounding:\n1) 20% down on $1,000,000 = ",
     "created_time": "2026-11-23T00:06:45+0000",
     "kind": "reel",
     "length": 26.266,
     "metrics": {
-     "blue_reels_play_count": 100,
+     "blue_reels_play_count": 101,
      "fb_reels_replay_count": 10,
-     "fb_reels_total_plays": 110,
-     "post_video_avg_time_watched": 6125,
-     "post_video_view_time": 612576
+     "fb_reels_total_plays": 111,
+     "post_video_avg_time_watched": 6071,
+     "post_video_view_time": 613201
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1154010964162416/",
     "schedule_id": "d20261122-r3",
     "scheduled_for": "2026-11-22T19:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "1156106347109618": {
+    "caption_start": "GTA prices fell 4.3%. Still waiting?\n\nTRREB's October 2026 figures (released November 4, 2026): the MLS HPI Composite benchmark price for th",
+    "created_time": "2026-11-28T02:04:15+0000",
+    "kind": "reel",
+    "length": 27.68,
+    "metrics": {
+     "blue_reels_play_count": 171,
+     "fb_reels_replay_count": 8,
+     "fb_reels_total_plays": 179,
+     "post_video_avg_time_watched": 2490,
+     "post_video_view_time": 425790
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1156106347109618/",
+    "schedule_id": "d20261127-r5",
+    "scheduled_for": "2026-11-27T21:00:00-05:00",
     "scheduled_type": "reel"
    },
    "1156999846764936": {
@@ -8016,6 +9125,24 @@
     "scheduled_for": "2026-10-26T12:30:00-04:00",
     "scheduled_type": "reel"
    },
+   "1164616892628634": {
+    "caption_start": "$10K more price. $176K more down.\n\nExample only, using the minimum down payment table from the Financial Consumer Agency of Canada:\n1) $1,49",
+    "created_time": "2026-11-24T00:08:07+0000",
+    "kind": "reel",
+    "length": 28.22,
+    "metrics": {
+     "blue_reels_play_count": 172,
+     "fb_reels_replay_count": 12,
+     "fb_reels_total_plays": 184,
+     "post_video_avg_time_watched": 1782,
+     "post_video_view_time": 306628
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1164616892628634/",
+    "schedule_id": "d20261123-r3",
+    "scheduled_for": "2026-11-23T19:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1165693532697870": {
     "caption_start": "Picture this: closing in Etobicoke in two weeks.\n\n1) Lender: ask what documents they still need from you. 2) Moving: book movers and set up ",
     "created_time": "2026-10-29T21:32:35+0000",
@@ -8032,6 +9159,60 @@
     "permalink": "/reel/1165693532697870/",
     "schedule_id": "d20261029-r3",
     "scheduled_for": "2026-10-29T17:30:00-04:00",
+    "scheduled_type": "reel"
+   },
+   "1166149662557034": {
+    "caption_start": "$800K home. Guess the mortgage?\n\nExample only, in Brampton terms: an $800,000 home (TRREB's October 2026 average price in Brampton was $825,",
+    "created_time": "2026-11-30T00:09:59+0000",
+    "kind": "reel",
+    "length": 27.94,
+    "metrics": {
+     "blue_reels_play_count": 77,
+     "fb_reels_replay_count": 7,
+     "fb_reels_total_plays": 84,
+     "post_video_avg_time_watched": 1946,
+     "post_video_view_time": 149886
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1166149662557034/",
+    "schedule_id": "d20261129-r3",
+    "scheduled_for": "2026-11-29T19:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "1173114789023565": {
+    "caption_start": "New build. $50,000 rebate. Eligible?\n\nThe Canada Revenue Agency's first-time home buyers' GST/HST rebate covers newly built or substantially",
+    "created_time": "2026-11-25T01:08:15+0000",
+    "kind": "reel",
+    "length": 29.78,
+    "metrics": {
+     "blue_reels_play_count": 80,
+     "fb_reels_replay_count": 6,
+     "fb_reels_total_plays": 86,
+     "post_video_avg_time_watched": 9946,
+     "post_video_view_time": 795681
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1173114789023565/",
+    "schedule_id": "d20261124-r4",
+    "scheduled_for": "2026-11-24T20:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "1177127571926103": {
+    "caption_start": "Oakville home. Windows fogged?\n\nQuick tip: on your next Oakville showing, check for fog or moisture between the window panes and ask how old",
+    "created_time": "2026-11-29T03:39:31+0000",
+    "kind": "reel",
+    "length": 12.95,
+    "metrics": {
+     "blue_reels_play_count": 6,
+     "fb_reels_replay_count": 0,
+     "fb_reels_total_plays": 6,
+     "post_video_avg_time_watched": 1353,
+     "post_video_view_time": 8120
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1177127571926103/",
+    "schedule_id": "d20261128-r6",
+    "scheduled_for": "2026-11-28T22:30:00-05:00",
     "scheduled_type": "reel"
    },
    "1186138334106233": {
@@ -8191,13 +9372,13 @@
     "kind": "reel",
     "length": 12.933,
     "metrics": {
-     "blue_reels_play_count": 196,
+     "blue_reels_play_count": 197,
      "fb_reels_replay_count": 9,
-     "fb_reels_total_plays": 205,
-     "post_video_avg_time_watched": 1870,
-     "post_video_view_time": 366548
+     "fb_reels_total_plays": 206,
+     "post_video_avg_time_watched": 1901,
+     "post_video_view_time": 374516
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1397781418875353/",
     "schedule_id": "d20261120-r6",
     "scheduled_for": "2026-11-20T22:30:00-05:00",
@@ -8378,7 +9559,7 @@
      "post_video_avg_time_watched": 1817,
      "post_video_view_time": 174519
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1441916108099798/",
     "schedule_id": "d20261121-r1",
     "scheduled_for": "2026-11-21T11:00:00-05:00",
@@ -8496,6 +9677,42 @@
     "scheduled_for": "2026-11-01T22:30:00-05:00",
     "scheduled_type": "reel"
    },
+   "1457293256381250": {
+    "caption_start": "Lower monthly mortgage. Bigger catch?\n\nExample only: a $625,000 Kitchener home with 20% down means a $500,000 mortgage. At 4.34% (interest c",
+    "created_time": "2026-11-26T00:02:33+0000",
+    "kind": "reel",
+    "length": 28.45,
+    "metrics": {
+     "blue_reels_play_count": 86,
+     "fb_reels_replay_count": 7,
+     "fb_reels_total_plays": 93,
+     "post_video_avg_time_watched": 2106,
+     "post_video_view_time": 181193
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1457293256381250/",
+    "schedule_id": "d20261125-r3",
+    "scheduled_for": "2026-11-25T19:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "1459789698995692": {
+    "caption_start": "Georgetown sellers: inspect before listing?\n\nPicture this: you are getting ready to list your Georgetown home and wonder whether to order an",
+    "created_time": "2026-11-28T20:01:29+0000",
+    "kind": "reel",
+    "length": 26.933,
+    "metrics": {
+     "blue_reels_play_count": 5,
+     "fb_reels_replay_count": 0,
+     "fb_reels_total_plays": 5,
+     "post_video_avg_time_watched": 905,
+     "post_video_view_time": 4529
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1459789698995692/",
+    "schedule_id": "d20261128-r2",
+    "scheduled_for": "2026-11-28T15:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1460454016012101": {
     "caption_start": "Brampton new build? Find this page before you sign.\n\n1) Find the Statement of Critical Dates, the first page of the addendum to your agreeme",
     "created_time": "2026-10-30T00:02:14+0000",
@@ -8586,6 +9803,24 @@
     "scheduled_for": "2026-10-26T22:30:00-04:00",
     "scheduled_type": "reel"
    },
+   "1472975421641925": {
+    "caption_start": "Etobicoke keys today. Frozen pipes tonight?\n\nThe first winter night in a new home matters. The City of Toronto's tips: 1) Find the main wate",
+    "created_time": "2026-11-26T01:01:46+0000",
+    "kind": "reel",
+    "length": 29.9,
+    "metrics": {
+     "blue_reels_play_count": 76,
+     "fb_reels_replay_count": 4,
+     "fb_reels_total_plays": 80,
+     "post_video_avg_time_watched": 2607,
+     "post_video_view_time": 198167
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1472975421641925/",
+    "schedule_id": "d20261125-r4",
+    "scheduled_for": "2026-11-25T20:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1478289527603928": {
     "caption_start": "Brampton: $150 a week each for four years. What could a couple save toward a down payment?\n\nExample only, simple arithmetic (no interest, no",
     "created_time": "2026-11-19T00:04:15+0000",
@@ -8658,6 +9893,24 @@
     "scheduled_for": "2026-11-05T22:30:00-05:00",
     "scheduled_type": "reel"
    },
+   "1489693299923547": {
+    "caption_start": "Kitchener condo signed. Missed 10 days?\n\nMyth: once you sign for a new condo, you are locked in. Fact: under section 73(2) of Ontario's Cond",
+    "created_time": "2026-11-25T02:06:45+0000",
+    "kind": "reel",
+    "length": 24.633,
+    "metrics": {
+     "blue_reels_play_count": 192,
+     "fb_reels_replay_count": 15,
+     "fb_reels_total_plays": 207,
+     "post_video_avg_time_watched": 1743,
+     "post_video_view_time": 334705
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1489693299923547/",
+    "schedule_id": "d20261124-r5",
+    "scheduled_for": "2026-11-24T21:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1497097825594640": {
     "caption_start": "Ontario voted on October 26. Your new councillor could change your street. \ud83d\uddf3\ufe0f\ud83c\udfe0\n\nBefore you buy, look up the ward councillor who just won and",
     "created_time": "2026-11-07T15:51:02+0000",
@@ -8713,6 +9966,24 @@
     "permalink": "/reel/1499902911996788/",
     "schedule_id": "d20261109-r6",
     "scheduled_for": "2026-11-09T22:30:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "1506409054702680": {
+    "caption_start": "Caledon showing. Check the bathroom?\n\nQuick tip: at your next Caledon showing, run the shower and the fan, then look for stains under the si",
+    "created_time": "2026-11-30T03:35:11+0000",
+    "kind": "reel",
+    "length": 12.6,
+    "metrics": {
+     "blue_reels_play_count": 2,
+     "fb_reels_replay_count": 0,
+     "fb_reels_total_plays": 2,
+     "post_video_avg_time_watched": 627,
+     "post_video_view_time": 1254
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1506409054702680/",
+    "schedule_id": "d20261129-r6",
+    "scheduled_for": "2026-11-29T22:30:00-05:00",
     "scheduled_type": "reel"
    },
    "1531117398810841": {
@@ -8782,7 +10053,7 @@
      "post_video_avg_time_watched": 1976,
      "post_video_view_time": 243072
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1548858763945988/",
     "schedule_id": "d20261122-r5",
     "scheduled_for": "2026-11-22T21:00:00-05:00",
@@ -8800,7 +10071,7 @@
      "post_video_avg_time_watched": 3365,
      "post_video_view_time": 104340
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1565925391946937/",
     "schedule_id": "d20261121-r6",
     "scheduled_for": "2026-11-21T22:30:00-05:00",
@@ -8930,13 +10201,13 @@
     "kind": "reel",
     "length": 26.233,
     "metrics": {
-     "blue_reels_play_count": 0,
-     "fb_reels_replay_count": 0,
-     "fb_reels_total_plays": 0,
-     "post_video_avg_time_watched": 0,
-     "post_video_view_time": 0
+     "blue_reels_play_count": 3,
+     "fb_reels_replay_count": 2,
+     "fb_reels_total_plays": 5,
+     "post_video_avg_time_watched": 1329,
+     "post_video_view_time": 3989
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1617620686298874/",
     "schedule_id": "d20261123-r1",
     "scheduled_for": "2026-11-23T11:00:00-05:00",
@@ -8958,6 +10229,24 @@
     "permalink": "/reel/1621295626129313/",
     "schedule_id": "d20261015-r4",
     "scheduled_for": "2026-10-15T21:30:00-04:00",
+    "scheduled_type": "reel"
+   },
+   "1627724761926656": {
+    "caption_start": "All six banks: Dec. 9 hike?\n\nBloomberg reported on November 26, 2026 that all six of Canada's biggest banks now expect the Bank of Canada to",
+    "created_time": "2026-11-29T02:09:33+0000",
+    "kind": "reel",
+    "length": 30.41,
+    "metrics": {
+     "blue_reels_play_count": 171,
+     "fb_reels_replay_count": 10,
+     "fb_reels_total_plays": 181,
+     "post_video_avg_time_watched": 2789,
+     "post_video_view_time": 474268
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1627724761926656/",
+    "schedule_id": "d20261128-r5",
+    "scheduled_for": "2026-11-28T21:00:00-05:00",
     "scheduled_type": "reel"
    },
    "1631755925326346": {
@@ -9213,6 +10502,24 @@
     "scheduled_for": "2026-11-15T20:00:00-05:00",
     "scheduled_type": "reel"
    },
+   "1697323258716717": {
+    "caption_start": "Five Milton showings. Which was which?\n\nTouring homes in Milton? Ideas to try: 1) Ask permission, then photograph each home's roof, furnace ",
+    "created_time": "2026-11-30T01:03:28+0000",
+    "kind": "reel",
+    "length": 27.38,
+    "metrics": {
+     "blue_reels_play_count": 6,
+     "fb_reels_replay_count": 1,
+     "fb_reels_total_plays": 7,
+     "post_video_avg_time_watched": 3946,
+     "post_video_view_time": 23679
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1697323258716717/",
+    "schedule_id": "d20261129-r4",
+    "scheduled_for": "2026-11-29T20:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1704007357907579": {
     "caption_start": "Waterloo first-time buyers: unused FHSA room may not all carry forward.\n\nThe Canada Revenue Agency says the most unused FHSA participation r",
     "created_time": "2026-11-09T03:35:34+0000",
@@ -9280,6 +10587,24 @@
     "permalink": "/reel/1759143045374158/",
     "schedule_id": "d20261031-r6",
     "scheduled_for": "2026-10-31T22:30:00-04:00",
+    "scheduled_type": "reel"
+   },
+   "1766260998838245": {
+    "caption_start": "Missed mortgage payments: highest since 2013.\n\nEquifax Canada's Q3 2026 report (released November 24, 2026) says the national 90+ day mortga",
+    "created_time": "2026-11-26T02:10:48+0000",
+    "kind": "reel",
+    "length": 32.333,
+    "metrics": {
+     "blue_reels_play_count": 62,
+     "fb_reels_replay_count": 4,
+     "fb_reels_total_plays": 66,
+     "post_video_avg_time_watched": 2569,
+     "post_video_view_time": 159312
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1766260998838245/",
+    "schedule_id": "d20261125-r5",
+    "scheduled_for": "2026-11-25T21:00:00-05:00",
     "scheduled_type": "reel"
    },
    "1774222410470383": {
@@ -9418,6 +10743,24 @@
     "scheduled_for": "2026-11-01T15:00:00-05:00",
     "scheduled_type": "reel"
    },
+   "1813655016507192": {
+    "caption_start": "New car. Closing in danger?\n\nA mortgage approval is not always the finish line. Before closing in Mississauga, ask these questions: 1) Your ",
+    "created_time": "2026-11-27T16:01:12+0000",
+    "kind": "reel",
+    "length": 25.77,
+    "metrics": {
+     "blue_reels_play_count": 16,
+     "fb_reels_replay_count": 8,
+     "fb_reels_total_plays": 24,
+     "post_video_avg_time_watched": 1834,
+     "post_video_view_time": 29352
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1813655016507192/",
+    "schedule_id": "d20261127-r1",
+    "scheduled_for": "2026-11-27T11:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1826049812174492": {
     "caption_start": "Your offer was accepted. Now what? The usual steps: your deposit (as set out in your agreement), any conditions in the agreement, your lawye",
     "created_time": "2026-10-15T01:30:58+0000",
@@ -9452,6 +10795,24 @@
     "permalink": "/reel/1827480138587282/",
     "schedule_id": "d20261029-x1",
     "scheduled_for": "2026-10-29T23:00:00-04:00",
+    "scheduled_type": "reel"
+   },
+   "1831215941097709": {
+    "caption_start": "Overbidding in Brampton? Check this first.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Brampton homes of all ty",
+    "created_time": "2026-11-26T03:38:11+0000",
+    "kind": "reel",
+    "length": 15.21,
+    "metrics": {
+     "blue_reels_play_count": 141,
+     "fb_reels_replay_count": 8,
+     "fb_reels_total_plays": 149,
+     "post_video_avg_time_watched": 2491,
+     "post_video_view_time": 351336
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1831215941097709/",
+    "schedule_id": "d20261125-r6",
+    "scheduled_for": "2026-11-25T22:30:00-05:00",
     "scheduled_type": "reel"
    },
    "1837695214318782": {
@@ -9532,6 +10893,42 @@
     },
     "metrics_at": "2026-11-16T21:02:23+00:00",
     "permalink": "/reel/1842743906730849/"
+   },
+   "1843183993427718": {
+    "caption_start": "Brampton new build. Second tax bill?\n\nWhen you buy a newly built home, a supplementary tax bill may follow after you move in. 1) Early tax b",
+    "created_time": "2026-11-24T16:08:41+0000",
+    "kind": "reel",
+    "length": 24.333,
+    "metrics": {
+     "blue_reels_play_count": 223,
+     "fb_reels_replay_count": 18,
+     "fb_reels_total_plays": 241,
+     "post_video_avg_time_watched": 2428,
+     "post_video_view_time": 541600
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1843183993427718/",
+    "schedule_id": "d20261124-r1",
+    "scheduled_for": "2026-11-24T11:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "1845178679916530": {
+    "caption_start": "Brampton condo rules. Your plans allowed?\n\nBuying a condo in Brampton? Before you go firm, ask these questions: 1) Ask for the condo's decla",
+    "created_time": "2026-11-29T01:09:33+0000",
+    "kind": "reel",
+    "length": 23.633,
+    "metrics": {
+     "blue_reels_play_count": 64,
+     "fb_reels_replay_count": 4,
+     "fb_reels_total_plays": 68,
+     "post_video_avg_time_watched": 1647,
+     "post_video_view_time": 105458
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1845178679916530/",
+    "schedule_id": "d20261128-r4",
+    "scheduled_for": "2026-11-28T20:00:00-05:00",
+    "scheduled_type": "reel"
    },
    "1847018296722643": {
     "caption_start": "Mississauga sellers: that renovation may backfire.\n\nA big project does not always pay back what it costs. 1) Ask your Realtor\u00ae which fixes b",
@@ -9638,6 +11035,24 @@
     "scheduled_for": "2026-11-08T15:00:00-05:00",
     "scheduled_type": "reel"
    },
+   "1880236146732445": {
+    "caption_start": "Bought first. Old home unsold?\n\nPicture this: you found your next home in Georgetown, but your current home has not sold yet. Questions to a",
+    "created_time": "2026-11-27T20:08:53+0000",
+    "kind": "reel",
+    "length": 23.566,
+    "metrics": {
+     "blue_reels_play_count": 42,
+     "fb_reels_replay_count": 3,
+     "fb_reels_total_plays": 45,
+     "post_video_avg_time_watched": 1515,
+     "post_video_view_time": 63657
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1880236146732445/",
+    "schedule_id": "d20261127-r2",
+    "scheduled_for": "2026-11-27T15:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1884684480173257": {
     "caption_start": "Brampton: skim your mortgage commitment and risk your closing?\n\nBefore you sign it: 1) Check that the rate and term match what you were quot",
     "created_time": "2026-11-14T16:05:05+0000",
@@ -9662,19 +11077,37 @@
     "scheduled_for": "2026-11-14T11:00:00-05:00",
     "scheduled_type": "reel"
    },
+   "1904739580698251": {
+    "caption_start": "Bank's mortgage life insurance. Optional?\n\nBuying in Etobicoke and the lender offers mortgage life insurance? Questions to ask before you si",
+    "created_time": "2026-11-30T02:04:50+0000",
+    "kind": "reel",
+    "length": 22.8,
+    "metrics": {
+     "blue_reels_play_count": 9,
+     "fb_reels_replay_count": 0,
+     "fb_reels_total_plays": 9,
+     "post_video_avg_time_watched": 1020,
+     "post_video_view_time": 9182
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/1904739580698251/",
+    "schedule_id": "d20261129-r5",
+    "scheduled_for": "2026-11-29T21:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "1920667072434087": {
     "caption_start": "Brampton: $500K mortgage. What does an extra $200 a month do?\n\nExample only, computed with Canadian semi-annual compounding:\n1) $500,000 mor",
     "created_time": "2026-11-22T00:08:27+0000",
     "kind": "reel",
     "length": 29.1,
     "metrics": {
-     "blue_reels_play_count": 224,
-     "fb_reels_replay_count": 9,
-     "fb_reels_total_plays": 233,
-     "post_video_avg_time_watched": 1845,
-     "post_video_view_time": 413364
+     "blue_reels_play_count": 225,
+     "fb_reels_replay_count": 10,
+     "fb_reels_total_plays": 235,
+     "post_video_avg_time_watched": 1850,
+     "post_video_view_time": 416250
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1920667072434087/",
     "schedule_id": "d20261121-r3",
     "scheduled_for": "2026-11-21T19:00:00-05:00",
@@ -9692,7 +11125,7 @@
      "post_video_avg_time_watched": 1651,
      "post_video_view_time": 54507
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/1924654371763401/",
     "schedule_id": "d20261122-r1",
     "scheduled_for": "2026-11-22T11:00:00-05:00",
@@ -10083,6 +11516,42 @@
     "scheduled_for": "2026-11-18T22:30:00-05:00",
     "scheduled_type": "reel"
    },
+   "2170235790597938": {
+    "caption_start": "Pretty kitchen. Wrong street.\n\nA tired kitchen can be updated; a location can't be moved. 1) The mistake: choosing a home because the kitche",
+    "created_time": "2026-11-24T02:07:20+0000",
+    "kind": "reel",
+    "length": 23.8,
+    "metrics": {
+     "blue_reels_play_count": 128,
+     "fb_reels_replay_count": 10,
+     "fb_reels_total_plays": 138,
+     "post_video_avg_time_watched": 1884,
+     "post_video_view_time": 241246
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/2170235790597938/",
+    "schedule_id": "d20261123-r5",
+    "scheduled_for": "2026-11-23T21:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "2174552293453053": {
+    "caption_start": "Older Mississauga home. Insurance denied?\n\nThe Electrical Safety Authority (ESA) says knob-and-tube wiring was used in homes in the early 19",
+    "created_time": "2026-11-24T01:18:59+0000",
+    "kind": "reel",
+    "length": 27.166,
+    "metrics": {
+     "blue_reels_play_count": 102,
+     "fb_reels_replay_count": 5,
+     "fb_reels_total_plays": 107,
+     "post_video_avg_time_watched": 2288,
+     "post_video_view_time": 233467
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/2174552293453053/",
+    "schedule_id": "d20261123-r4",
+    "scheduled_for": "2026-11-23T20:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "2180685079153132": {
     "caption_start": "Family gift for your Mississauga down payment? Your lender may want proof.\n\nUsing a gift from family for your down payment? 1) Ask your lend",
     "created_time": "2026-11-05T16:35:33+0000",
@@ -10173,10 +11642,28 @@
      "post_video_avg_time_watched": 1131,
      "post_video_view_time": 200338
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/2202635917275243/",
     "schedule_id": "d20261120-r4",
     "scheduled_for": "2026-11-20T20:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "2206945673224959": {
+    "caption_start": "Sell within a year? Fully taxable.\n\nThe Canada Revenue Agency's residential property flipping rule has applied since January 1, 2023. 1) A h",
+    "created_time": "2026-11-24T20:08:44+0000",
+    "kind": "reel",
+    "length": 27.2,
+    "metrics": {
+     "blue_reels_play_count": 66,
+     "fb_reels_replay_count": 2,
+     "fb_reels_total_plays": 68,
+     "post_video_avg_time_watched": 2960,
+     "post_video_view_time": 195412
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/2206945673224959/",
+    "schedule_id": "d20261124-r2",
+    "scheduled_for": "2026-11-24T15:00:00-05:00",
     "scheduled_type": "reel"
    },
    "2221488738714531": {
@@ -10284,6 +11771,24 @@
     "scheduled_for": "2026-10-18T20:00:00-04:00",
     "scheduled_type": "reel"
    },
+   "2279730552602630": {
+    "caption_start": "Mississauga sellers: asking isn't selling.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Mississauga homes of all",
+    "created_time": "2026-11-25T20:11:21+0000",
+    "kind": "reel",
+    "length": 27.98,
+    "metrics": {
+     "blue_reels_play_count": 20,
+     "fb_reels_replay_count": 1,
+     "fb_reels_total_plays": 21,
+     "post_video_avg_time_watched": 2348,
+     "post_video_view_time": 46967
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/2279730552602630/",
+    "schedule_id": "d20261125-r2",
+    "scheduled_for": "2026-11-25T15:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "2287357868688477": {
     "caption_start": "No, you don't need 20% down to buy in Ontario. Under current federal rules, the minimum down payment is 5% on the first $500,000 of the pric",
     "created_time": "2026-10-16T16:01:03+0000",
@@ -10374,6 +11879,24 @@
     "scheduled_for": "2026-11-14T21:00:00-05:00",
     "scheduled_type": "reel"
    },
+   "2354256715376752": {
+    "caption_start": "$700K, low down payment. Hidden cost?\n\nExample only, for a $700,000 home with the minimum down payment:\n1) Minimum down payment: 5% of the f",
+    "created_time": "2026-11-25T00:02:45+0000",
+    "kind": "reel",
+    "length": 27.37,
+    "metrics": {
+     "blue_reels_play_count": 97,
+     "fb_reels_replay_count": 10,
+     "fb_reels_total_plays": 107,
+     "post_video_avg_time_watched": 2586,
+     "post_video_view_time": 250857
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/2354256715376752/",
+    "schedule_id": "d20261124-r3",
+    "scheduled_for": "2026-11-24T19:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "2373267153078296": {
     "caption_start": "Older Mississauga home: money pit? Don't judge it by the year alone.\n\n1) Condition and upkeep matter, not just the year it was built. 2) Hav",
     "created_time": "2026-11-10T02:06:41+0000",
@@ -10404,7 +11927,7 @@
      "post_video_avg_time_watched": 2049,
      "post_video_view_time": 383317
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/2381303379363885/",
     "schedule_id": "d20261121-r2",
     "scheduled_for": "2026-11-21T15:00:00-05:00",
@@ -10416,13 +11939,13 @@
     "kind": "reel",
     "length": 23.266,
     "metrics": {
-     "blue_reels_play_count": 165,
+     "blue_reels_play_count": 169,
      "fb_reels_replay_count": 8,
-     "fb_reels_total_plays": 173,
-     "post_video_avg_time_watched": 2163,
-     "post_video_view_time": 357042
+     "fb_reels_total_plays": 177,
+     "post_video_avg_time_watched": 2132,
+     "post_video_view_time": 360310
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/2391030735063620/",
     "schedule_id": "d20261122-r4",
     "scheduled_for": "2026-11-22T20:00:00-05:00",
@@ -10512,13 +12035,13 @@
     "kind": "reel",
     "length": 24.4,
     "metrics": {
-     "blue_reels_play_count": 0,
+     "blue_reels_play_count": 2,
      "fb_reels_replay_count": 0,
-     "fb_reels_total_plays": 0,
-     "post_video_avg_time_watched": 0,
-     "post_video_view_time": 0
+     "fb_reels_total_plays": 2,
+     "post_video_avg_time_watched": 1432,
+     "post_video_view_time": 2865
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/2608675612986386/",
     "schedule_id": "d20261123-r2",
     "scheduled_for": "2026-11-23T15:00:00-05:00",
@@ -10558,6 +12081,24 @@
     "permalink": "/reel/2745201622560949/",
     "schedule_id": "d20261028-boc",
     "scheduled_for": "2026-10-28T15:00:00-04:00",
+    "scheduled_type": "reel"
+   },
+   "2776789596112672": {
+    "caption_start": "Kitchener smoke alarm. Expired?\n\nQuick tip: the Government of Ontario's Fire Safety Guidebook says every home must have a working smoke alar",
+    "created_time": "2026-11-24T03:38:20+0000",
+    "kind": "reel",
+    "length": 13.066,
+    "metrics": {
+     "blue_reels_play_count": 106,
+     "fb_reels_replay_count": 15,
+     "fb_reels_total_plays": 121,
+     "post_video_avg_time_watched": 2475,
+     "post_video_view_time": 262437
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/2776789596112672/",
+    "schedule_id": "d20261123-r6",
+    "scheduled_for": "2026-11-23T22:30:00-05:00",
     "scheduled_type": "reel"
    },
    "2785889305185003": {
@@ -10676,6 +12217,24 @@
     "permalink": "/reel/28969298382698294/",
     "schedule_id": "d20261112-r2",
     "scheduled_for": "2026-11-12T15:00:00-05:00",
+    "scheduled_type": "reel"
+   },
+   "28991682227171123": {
+    "caption_start": "Old attic insulation. Asbestos risk?\n\nQuick tip: Health Canada says some vermiculite insulation may contain asbestos. If a home you are buyi",
+    "created_time": "2026-11-25T03:41:34+0000",
+    "kind": "reel",
+    "length": 14.433,
+    "metrics": {
+     "blue_reels_play_count": 108,
+     "fb_reels_replay_count": 6,
+     "fb_reels_total_plays": 114,
+     "post_video_avg_time_watched": 2168,
+     "post_video_view_time": 234184
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/28991682227171123/",
+    "schedule_id": "d20261124-r6",
+    "scheduled_for": "2026-11-24T22:30:00-05:00",
     "scheduled_type": "reel"
    },
    "28998062039863633": {
@@ -11159,6 +12718,24 @@
     "metrics_at": "2026-10-26T17:22:34+00:00",
     "permalink": "/reel/959133423901631/"
    },
+   "971109245853611": {
+    "caption_start": "Listing agreement. Can you walk away?\n\nPicture this: you are about to sign a listing agreement for your Mississauga home. Questions to ask f",
+    "created_time": "2026-11-29T20:02:39+0000",
+    "kind": "reel",
+    "length": 24.38,
+    "metrics": {
+     "blue_reels_play_count": 18,
+     "fb_reels_replay_count": 3,
+     "fb_reels_total_plays": 21,
+     "post_video_avg_time_watched": 2188,
+     "post_video_view_time": 39389
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "/reel/971109245853611/",
+    "schedule_id": "d20261129-r2",
+    "scheduled_for": "2026-11-29T15:00:00-05:00",
+    "scheduled_type": "reel"
+   },
    "971842615682516": {
     "caption_start": "Dec 9 could raise your mortgage. Economists are split.\n\nThe Bank of Canada's next rate decision is Dec 9, 2026. CIBC Economics expects a hol",
     "created_time": "2026-11-21T02:06:26+0000",
@@ -11171,7 +12748,7 @@
      "post_video_avg_time_watched": 4794,
      "post_video_view_time": 949261
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/971842615682516/",
     "schedule_id": "d20261120-r5",
     "scheduled_for": "2026-11-20T21:00:00-05:00",
@@ -11201,13 +12778,13 @@
     "kind": "reel",
     "length": 13.54,
     "metrics": {
-     "blue_reels_play_count": 189,
+     "blue_reels_play_count": 195,
      "fb_reels_replay_count": 17,
-     "fb_reels_total_plays": 206,
-     "post_video_avg_time_watched": 2051,
-     "post_video_view_time": 387733
+     "fb_reels_total_plays": 212,
+     "post_video_avg_time_watched": 2044,
+     "post_video_view_time": 398619
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "/reel/982515204521586/",
     "schedule_id": "d20261122-r6",
     "scheduled_for": "2026-11-22T22:30:00-05:00",
@@ -11271,8 +12848,8 @@
  },
  "instagram": {
   "account": {
-   "followers_count": 921,
-   "media_count": 340,
+   "followers_count": 706,
+   "media_count": 392,
    "publishing_quota": {
     "config": {
      "quota_duration": 86400,
@@ -11281,8 +12858,8 @@
     "quota_usage": 10
    },
    "snapshot": {
-    "2026-11-23": {
-     "followers_count": 921
+    "2026-11-30": {
+     "followers_count": 706
     }
    },
    "username": "keyswithkrishna_realtor"
@@ -11633,8 +13210,50 @@
     "website_clicks": 0
    },
    "2026-11-23": {
+    "follower_count": 9,
+    "reach": 126
+   },
+   "2026-11-24": {
+    "follower_count": 5,
+    "reach": 398
+   },
+   "2026-11-25": {
+    "follower_count": 3,
+    "reach": 466
+   },
+   "2026-11-26": {
+    "follower_count": 2,
+    "reach": 203
+   },
+   "2026-11-27": {
+    "follower_count": 4,
+    "reach": 80
+   },
+   "2026-11-28": {
+    "follower_count": 2,
+    "reach": 81
+   },
+   "2026-11-29": {
+    "accounts_engaged": 1,
+    "comments": 1,
     "follower_count": 0,
-    "reach": 39
+    "likes": 1,
+    "profile_views": 1,
+    "reach": 112,
+    "reach_by_follow_type": {
+     "FOLLOWER": 42,
+     "NON_FOLLOWER": 70
+    },
+    "replies": 0,
+    "saves": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "views": 245,
+    "website_clicks": 0
+   },
+   "2026-11-30": {
+    "follower_count": 0,
+    "reach": 18
    }
   },
   "followers_by_day": {
@@ -11644,7 +13263,8 @@
    "2026-11-02": 74,
    "2026-11-09": 75,
    "2026-11-16": 1602,
-   "2026-11-23": 921
+   "2026-11-23": 921,
+   "2026-11-30": 706
   },
   "posts": {
    "17866797786679478": {
@@ -11668,6 +13288,28 @@
     "schedule_id": "d20261016-car1",
     "scheduled_for": "2026-10-16T17:30:00-04:00",
     "timestamp": "2026-10-16T21:31:54+0000"
+   },
+   "17867270010692020": {
+    "caption_start": "New build. $50,000 rebate. Eligible?\n\nThe Canada Revenue Agency's first-time home buyers' GST/HST rebate covers newly built or substantially",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 3659,
+     "ig_reels_video_view_total_time": 387927,
+     "likes": 0,
+     "reach": 104,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 118
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgJUDwZE8Py/",
+    "schedule_id": "d20261124-r4",
+    "scheduled_for": "2026-11-24T20:00:00-05:00",
+    "timestamp": "2026-11-25T01:08:07+0000"
    },
    "17867597772679784": {
     "caption_start": "",
@@ -11740,13 +13382,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 2,
-     "reach": 5,
+     "reach": 7,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 12
+     "views": 15
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DfqBo5mFPto/",
     "schedule_id": "d20261112-f1",
     "scheduled_for": "2026-11-12T16:30:00-05:00",
@@ -11814,6 +13456,28 @@
     "permalink": "https://www.instagram.com/p/DeZomu9jN03/",
     "timestamp": "2026-10-12T16:17:40+0000"
    },
+   "17878254231594055": {
+    "caption_start": "Etobicoke condo. Big bill coming?\n\nQuick tip: before you go firm on an Etobicoke condo, ask your lawyer to review the status certificate and",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1442,
+     "ig_reels_video_view_total_time": 12978,
+     "likes": 0,
+     "reach": 6,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 7
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgRTE9OT1W6/",
+    "schedule_id": "d20261127-r6",
+    "scheduled_for": "2026-11-27T22:30:00-05:00",
+    "timestamp": "2026-11-28T03:33:33+0000"
+   },
    "17879307621651036": {
     "caption_start": "Georgetown: passed inspection. Still risky?\n\nA clean inspection report is useful, but it is a snapshot, not a guarantee. 1) Remember it cove",
     "comments_count": 0,
@@ -11830,7 +13494,7 @@
      "total_interactions": 0,
      "views": 16
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df3Y70OgnYU/",
     "schedule_id": "d20261117-r5",
     "scheduled_for": "2026-11-17T21:00:00-05:00",
@@ -11852,7 +13516,7 @@
      "total_interactions": 0,
      "views": 29
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfn1nDwjkLK/",
     "schedule_id": "d20261111-r4",
     "scheduled_for": "2026-11-11T20:00:00-05:00",
@@ -11962,7 +13626,7 @@
      "total_interactions": 2,
      "views": 24
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfqhuv6gNAa/",
     "schedule_id": "d20261112-r5",
     "scheduled_for": "2026-11-12T21:00:00-05:00",
@@ -11975,16 +13639,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2572,
-     "ig_reels_video_view_total_time": 272725,
+     "ig_reels_avg_watch_time": 2614,
+     "ig_reels_video_view_total_time": 279739,
      "likes": 0,
-     "reach": 105,
+     "reach": 106,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 116
+     "views": 117
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgBlc4MkdVF/",
     "schedule_id": "d20261121-r4",
     "scheduled_for": "2026-11-21T20:00:00-05:00",
@@ -11997,16 +13661,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1264,
-     "ig_reels_video_view_total_time": 40459,
+     "ig_reels_avg_watch_time": 1246,
+     "ig_reels_video_view_total_time": 41136,
      "likes": 0,
-     "reach": 29,
+     "reach": 30,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 29
+     "views": 30
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df0tK2Pk7Wv/",
     "schedule_id": "d20261116-r4",
     "scheduled_for": "2026-11-16T20:00:00-05:00",
@@ -12034,6 +13698,28 @@
     "scheduled_for": "2026-10-31T17:30:00-04:00",
     "timestamp": "2026-10-31T21:32:56+0000"
    },
+   "17894360319458678": {
+    "caption_start": "Overbidding in Brampton? Check this first.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Brampton homes of all ty",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1597,
+     "ig_reels_video_view_total_time": 169372,
+     "likes": 0,
+     "reach": 105,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 110
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgMKAEdCIxg/",
+    "schedule_id": "d20261125-r6",
+    "scheduled_for": "2026-11-25T22:30:00-05:00",
+    "timestamp": "2026-11-26T03:38:02+0000"
+   },
    "17897679387580169": {
     "caption_start": "Etobicoke home: is the water heater rented?\n\nAsk if the water heater or furnace is rented rather than owned, ask for the rental contract and",
     "comments_count": 0,
@@ -12050,7 +13736,7 @@
      "total_interactions": 0,
      "views": 27
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DfvLfkylPMm/",
     "schedule_id": "d20261114-f1",
     "scheduled_for": "2026-11-14T16:30:00-05:00",
@@ -12113,16 +13799,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2704,
-     "ig_reels_video_view_total_time": 283983,
+     "ig_reels_avg_watch_time": 2695,
+     "ig_reels_video_view_total_time": 285772,
      "likes": 0,
-     "reach": 101,
+     "reach": 102,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 113
+     "views": 115
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df8VCfvEwR2/",
     "schedule_id": "d20261119-r3",
     "scheduled_for": "2026-11-19T19:00:00-05:00",
@@ -12215,6 +13901,27 @@
     "schedule_id": "d20261030-r1",
     "scheduled_for": "2026-10-30T11:30:00-04:00",
     "timestamp": "2026-10-30T15:32:16+0000"
+   },
+   "17908717308355799": {
+    "caption_start": "",
+    "comments_count": 0,
+    "kind": "story",
+    "like_count": 0,
+    "metrics": {
+     "follows": 0,
+     "navigation": 26,
+     "profile_visits": 0,
+     "reach": 22,
+     "replies": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 27
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/stories/keyswithkrishna_realtor/4041391881153117301",
+    "schedule_id": "d20261129-s2",
+    "scheduled_for": "2026-11-29T17:30:00-05:00",
+    "timestamp": "2026-11-29T22:31:40+0000"
    },
    "17908718463223827": {
     "caption_start": "\ud83c\udfe1 Hey GTA! Welcome to Keys with Krishna\n\nBuying your first home or finding the right rental can feel confusing \u2014 pre-approvals, budgets, loc",
@@ -12405,16 +14112,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1654,
-     "ig_reels_video_view_total_time": 173750,
+     "ig_reels_avg_watch_time": 1648,
+     "ig_reels_video_view_total_time": 174722,
      "likes": 0,
-     "reach": 104,
+     "reach": 105,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 110
+     "views": 111
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df5v9ZkibTY/",
     "schedule_id": "d20261118-r3",
     "scheduled_for": "2026-11-18T19:00:00-05:00",
@@ -12502,7 +14209,7 @@
      "total_interactions": 0,
      "views": 19
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfnTjBuiZex/",
     "schedule_id": "d20261111-r2",
     "scheduled_for": "2026-11-11T15:00:00-05:00",
@@ -12530,6 +14237,50 @@
     "scheduled_for": "2026-10-29T20:00:00-04:00",
     "timestamp": "2026-10-30T00:02:06+0000"
    },
+   "17918998800593098": {
+    "caption_start": "$800K home. Guess the mortgage?\n\nExample only, in Brampton terms: an $800,000 home (TRREB's October 2026 average price in Brampton was $825,",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1210,
+     "ig_reels_video_view_total_time": 23003,
+     "likes": 0,
+     "reach": 18,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 21
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgWFW3Aipdx/",
+    "schedule_id": "d20261129-r3",
+    "scheduled_for": "2026-11-29T19:00:00-05:00",
+    "timestamp": "2026-11-30T00:09:51+0000"
+   },
+   "17919013899538919": {
+    "caption_start": "Bank's mortgage life insurance. Optional?\n\nBuying in Etobicoke and the lender offers mortgage life insurance? Questions to ask before you si",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1471,
+     "ig_reels_video_view_total_time": 5887,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 3
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgWSfzAhrjS/",
+    "schedule_id": "d20261129-r5",
+    "scheduled_for": "2026-11-29T21:00:00-05:00",
+    "timestamp": "2026-11-30T02:04:42+0000"
+   },
    "17919514467539556": {
     "caption_start": "Pre-approved Georgetown buyer? You may not be approved yet.\n\n1) Ask whether your pre-approval rate hold lasts 90 or 120 days. 2) Ask what th",
     "comments_count": 0,
@@ -12546,11 +14297,33 @@
      "total_interactions": 0,
      "views": 7
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfm7xFvj-2B/",
     "schedule_id": "d20261111-r1",
     "scheduled_for": "2026-11-11T11:30:00-05:00",
     "timestamp": "2026-11-11T16:41:42+0000"
+   },
+   "17919887691509720": {
+    "caption_start": "Oakville home. Windows fogged?\n\nQuick tip: on your next Oakville showing, check for fog or moisture between the window panes and ask how old",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1092,
+     "ig_reels_video_view_total_time": 8736,
+     "likes": 0,
+     "reach": 6,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 6
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgT4jM6hXVG/",
+    "schedule_id": "d20261128-r6",
+    "scheduled_for": "2026-11-28T22:30:00-05:00",
+    "timestamp": "2026-11-29T03:39:24+0000"
    },
    "17920108836467421": {
     "caption_start": "Mississauga sellers: that renovation may backfire.\n\nA big project does not always pay back what it costs. 1) Ask your Realtor\u00ae which fixes b",
@@ -12559,16 +14332,16 @@
     "like_count": 1,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2157,
-     "ig_reels_video_view_total_time": 226584,
+     "ig_reels_avg_watch_time": 2149,
+     "ig_reels_video_view_total_time": 227841,
      "likes": 1,
-     "reach": 101,
+     "reach": 102,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 107
+     "views": 108
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df2vtVDjcBg/",
     "schedule_id": "d20261117-r2",
     "scheduled_for": "2026-11-17T15:00:00-05:00",
@@ -12605,13 +14378,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 6,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 10
+     "views": 13
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df6DX8TDqWz/",
     "schedule_id": "d20261118-f2",
     "scheduled_for": "2026-11-18T21:45:00-05:00",
@@ -12638,6 +14411,50 @@
     "schedule_id": "d20261018-car1",
     "scheduled_for": "2026-10-18T17:30:00-04:00",
     "timestamp": "2026-10-18T21:31:38+0000"
+   },
+   "17921520054531482": {
+    "caption_start": "Cambridge benchmark price: down 6.3%.\n\nThe Cornerstone Association of REALTORS\u00ae reports that the composite benchmark price in Cambridge was ",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 6,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 10
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgJf5iAkQ6e/",
+    "schedule_id": "d20261124-f2",
+    "scheduled_for": "2026-11-24T21:45:00-05:00",
+    "timestamp": "2026-11-25T02:51:24+0000"
+   },
+   "17922803367525073": {
+    "caption_start": "Mississauga sellers: asking isn't selling.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Mississauga homes of all",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 4673,
+     "ig_reels_video_view_total_time": 476701,
+     "likes": 0,
+     "reach": 101,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 108
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgLW3L6hFnD/",
+    "schedule_id": "d20261125-r2",
+    "scheduled_for": "2026-11-25T15:00:00-05:00",
+    "timestamp": "2026-11-25T20:11:08+0000"
    },
    "17922943863455249": {
     "caption_start": "",
@@ -12668,13 +14485,13 @@
      "follows": 0,
      "likes": 1,
      "profile_visits": 0,
-     "reach": 7,
+     "reach": 9,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 14
+     "views": 16
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df0VBvIFvZR/",
     "schedule_id": "d20261116-f1",
     "scheduled_for": "2026-11-16T16:30:00-05:00",
@@ -12718,7 +14535,7 @@
      "total_interactions": 0,
      "views": 80
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dful7LEApnY/",
     "schedule_id": "d20261114-r1",
     "scheduled_for": "2026-11-14T11:00:00-05:00",
@@ -12762,7 +14579,7 @@
      "total_interactions": 0,
      "views": 7
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfp3YuVlPpE/",
     "schedule_id": "d20261112-r2",
     "scheduled_for": "2026-11-12T15:00:00-05:00",
@@ -12790,6 +14607,28 @@
     "scheduled_for": "2026-10-13T15:00:00-04:00",
     "timestamp": "2026-10-13T19:01:10+0000"
    },
+   "17947957251368315": {
+    "caption_start": "New car. Closing in danger?\n\nA mortgage approval is not always the finish line. Before closing in Mississauga, ask these questions: 1) Your ",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1623,
+     "ig_reels_video_view_total_time": 19483,
+     "likes": 0,
+     "reach": 10,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 9
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgQDy8iNZvF/",
+    "schedule_id": "d20261127-r1",
+    "scheduled_for": "2026-11-27T11:00:00-05:00",
+    "timestamp": "2026-11-27T16:01:03+0000"
+   },
    "17950264143357350": {
     "caption_start": "Waterloo Region, $100K income. What mortgage could you qualify for?\n\nExample only, Canadian semi-annual compounding, 25-year amortization:\n1",
     "comments_count": 0,
@@ -12806,7 +14645,7 @@
      "total_interactions": 0,
      "views": 53
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfs3zBIEWyW/",
     "schedule_id": "d20261113-r3",
     "scheduled_for": "2026-11-13T19:00:00-05:00",
@@ -12985,6 +14824,28 @@
     "scheduled_for": "2026-10-28T11:30:00-04:00",
     "timestamp": "2026-10-28T15:32:35+0000"
    },
+   "17957048562341641": {
+    "caption_start": "Kitchener view. Could it vanish?\n\nLove the open view behind a Kitchener home? Before you buy, ask the City of Kitchener about development ap",
+    "comments_count": 1,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 1,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 7,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 1,
+     "views": 17
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgRN7NFDlg_/",
+    "schedule_id": "d20261127-f2",
+    "scheduled_for": "2026-11-27T21:45:00-05:00",
+    "timestamp": "2026-11-28T02:48:15+0000"
+   },
    "17957103672276561": {
     "caption_start": "Cambridge: buying near the river? Check first.\n\nThe Grand River Conservation Authority says you may need a GRCA permit for construction or d",
     "comments_count": 0,
@@ -12995,13 +14856,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 2,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 13
+     "views": 19
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DgEVuzVjOBf/",
     "schedule_id": "d20261122-f2",
     "scheduled_for": "2026-11-22T21:45:00-05:00",
@@ -13036,16 +14897,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 3060,
-     "ig_reels_video_view_total_time": 24483,
+     "ig_reels_avg_watch_time": 2602,
+     "ig_reels_video_view_total_time": 31227,
      "likes": 0,
-     "reach": 6,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 7
+     "views": 11
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgEbus4CWPX/",
     "schedule_id": "d20261122-r6",
     "scheduled_for": "2026-11-22T22:30:00-05:00",
@@ -13072,6 +14933,50 @@
     "schedule_id": "d20261019-r1",
     "scheduled_for": "2026-10-19T12:00:00-04:00",
     "timestamp": "2026-10-19T16:01:45+0000"
+   },
+   "17961124521297508": {
+    "caption_start": "Caledon: 6.5 months of inventory.\n\nTRREB's Market Watch for October 2026 shows Caledon with 74 sales, an average selling price of $1,129,312",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 4,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 4
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgTOpEbAd0B/",
+    "schedule_id": "d20261128-f1",
+    "scheduled_for": "2026-11-28T16:30:00-05:00",
+    "timestamp": "2026-11-28T21:32:59+0000"
+   },
+   "17961486387281546": {
+    "caption_start": "Five Milton showings. Which was which?\n\nTouring homes in Milton? Ideas to try: 1) Ask permission, then photograph each home's roof, furnace ",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 897,
+     "ig_reels_video_view_total_time": 7182,
+     "likes": 0,
+     "reach": 7,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 7
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgWLe7ctYKN/",
+    "schedule_id": "d20261129-r4",
+    "scheduled_for": "2026-11-29T20:00:00-05:00",
+    "timestamp": "2026-11-30T01:03:20+0000"
    },
    "17961659472246795": {
     "caption_start": "Buying a home in Ontario, start to finish. Save this so you know what comes next. DM me \"STEPS\" or call 905-452-4298.\n\nWhatsApp me: https://",
@@ -13127,13 +15032,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 8,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 12
+     "views": 20
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df8DuR7nxZy/",
     "schedule_id": "d20261119-f1",
     "scheduled_for": "2026-11-19T16:30:00-05:00",
@@ -13177,11 +15082,33 @@
      "total_interactions": 0,
      "views": 14
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DfvwG-NFmBo/",
     "schedule_id": "d20261114-f2",
     "scheduled_for": "2026-11-14T21:45:00-05:00",
     "timestamp": "2026-11-15T02:52:39+0000"
+   },
+   "17968339620230876": {
+    "caption_start": "Sell within a year? Fully taxable.\n\nThe Canada Revenue Agency's residential property flipping rule has applied since January 1, 2023. 1) A h",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1481,
+     "ig_reels_video_view_total_time": 44439,
+     "likes": 0,
+     "reach": 31,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 32
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgIxxeZEVrk/",
+    "schedule_id": "d20261124-r2",
+    "scheduled_for": "2026-11-24T15:00:00-05:00",
+    "timestamp": "2026-11-24T20:08:33+0000"
    },
    "17968818473979808": {
     "caption_start": "Kitchener shared driveway: who pays?\n\nSome homes share a driveway with a neighbour. Ask if the driveway is shared, ask for any written agree",
@@ -13193,13 +15120,13 @@
      "follows": 0,
      "likes": 1,
      "profile_visits": 0,
-     "reach": 12,
+     "reach": 15,
      "saved": 0,
      "shares": 0,
      "total_interactions": 2,
-     "views": 14
+     "views": 17
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df_MjZLFVeC/",
     "schedule_id": "d20261120-f2",
     "scheduled_for": "2026-11-20T21:45:00-05:00",
@@ -13212,16 +15139,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 877,
-     "ig_reels_video_view_total_time": 12283,
+     "ig_reels_avg_watch_time": 958,
+     "ig_reels_video_view_total_time": 14373,
      "likes": 0,
-     "reach": 10,
+     "reach": 11,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 11
+     "views": 12
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df7oJb5iPbp/",
     "schedule_id": "d20261119-r1",
     "scheduled_for": "2026-11-19T11:00:00-05:00",
@@ -13322,13 +15249,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 9,
+     "reach": 12,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 14
+     "views": 20
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DgBw4WqFC_7/",
     "schedule_id": "d20261121-f2",
     "scheduled_for": "2026-11-21T21:45:00-05:00",
@@ -13392,7 +15319,7 @@
      "total_interactions": 1,
      "views": 115
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df524cpkclw/",
     "schedule_id": "d20261118-r4",
     "scheduled_for": "2026-11-18T20:00:00-05:00",
@@ -13418,6 +15345,28 @@
     "schedule_id": "d20261108-s1",
     "scheduled_for": "2026-11-08T12:30:00-05:00",
     "timestamp": "2026-11-08T17:35:34+0000"
+   },
+   "17976077619162641": {
+    "caption_start": "Georgetown basement unit. Registered?\n\nThe Town of Halton Hills says no one may operate or permit the occupancy of an additional residential",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 10,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 24
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgG6nPvDN9K/",
+    "schedule_id": "d20261123-f2",
+    "scheduled_for": "2026-11-23T21:45:00-05:00",
+    "timestamp": "2026-11-24T02:47:05+0000"
    },
    "17976087821940459": {
     "caption_start": "Oakville vs Milton: September 2026 average home prices. TRREB reports an average price of $1,365,169 in Oakville (162 sales, median $1,211,5",
@@ -13448,16 +15397,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2157,
-     "ig_reels_video_view_total_time": 213619,
+     "ig_reels_avg_watch_time": 2143,
+     "ig_reels_video_view_total_time": 214357,
      "likes": 0,
-     "reach": 94,
+     "reach": 95,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 104
+     "views": 105
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfyZk-YjaPh/",
     "schedule_id": "d20261115-r6",
     "scheduled_for": "2026-11-15T22:30:00-05:00",
@@ -13479,7 +15428,7 @@
      "total_interactions": 2,
      "views": 17
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DftK2-lgGJq/",
     "schedule_id": "d20261113-f2",
     "scheduled_for": "2026-11-13T21:45:00-05:00",
@@ -13527,6 +15476,28 @@
     "schedule_id": "b01-p04",
     "scheduled_for": "2026-10-11T20:30:00-04:00",
     "timestamp": "2026-10-12T00:30:34+0000"
+   },
+   "17979874581142195": {
+    "caption_start": "Halton Hills: homes took 32 days.\n\nTRREB's Market Watch for October 2026 shows Halton Hills (including Georgetown and Acton) with 59 sales, ",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 5
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgVzdeiFC3Z/",
+    "schedule_id": "d20261129-f1",
+    "scheduled_for": "2026-11-29T16:30:00-05:00",
+    "timestamp": "2026-11-29T21:33:12+0000"
    },
    "17980117908191862": {
     "caption_start": "A detached home in the GTA averaged $1,292,016 in September 2026. A condo apartment averaged $605,257. TRREB reports 5,040 GTA home sales, d",
@@ -13635,6 +15606,28 @@
     "scheduled_for": "2026-11-09T16:30:00-05:00",
     "timestamp": "2026-11-09T21:37:16+0000"
    },
+   "17991126731878250": {
+    "caption_start": "Kitchener solar panels. Owned or leased?\n\nSeeing solar panels on a Kitchener home? Before you go firm, ask whether they are owned or leased,",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 7
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgTyyoSES1N/",
+    "schedule_id": "d20261128-f2",
+    "scheduled_for": "2026-11-28T21:45:00-05:00",
+    "timestamp": "2026-11-29T02:48:52+0000"
+   },
    "17991338463061602": {
     "caption_start": "Crisp air, changing colours and another reason to get outside. \ud83c\udf42\r\n\r\nFall has a way of making familiar places feel a little different.\r\n\r\nWha",
     "comments_count": 0,
@@ -13662,16 +15655,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1277,
-     "ig_reels_video_view_total_time": 56212,
+     "ig_reels_avg_watch_time": 1265,
+     "ig_reels_video_view_total_time": 56952,
      "likes": 0,
-     "reach": 40,
+     "reach": 41,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 47
+     "views": 48
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df-C-qDFF1f/",
     "schedule_id": "d20261120-r1",
     "scheduled_for": "2026-11-20T11:00:00-05:00",
@@ -13698,6 +15691,28 @@
     "schedule_id": "d20261108-r1",
     "scheduled_for": "2026-11-08T11:30:00-05:00",
     "timestamp": "2026-11-08T16:36:06+0000"
+   },
+   "17994671550064437": {
+    "caption_start": "$700K, low down payment. Hidden cost?\n\nExample only, for a $700,000 home with the minimum down payment:\n1) Minimum down payment: 5% of the f",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1711,
+     "ig_reels_video_view_total_time": 94122,
+     "likes": 0,
+     "reach": 54,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 57
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgJMjUWAjVl/",
+    "schedule_id": "d20261124-r3",
+    "scheduled_for": "2026-11-24T19:00:00-05:00",
+    "timestamp": "2026-11-25T00:02:36+0000"
    },
    "17995170039050265": {
     "caption_start": "$700K home. How long to save the minimum down payment for a Brampton buyer?\n\nExample only, simple arithmetic:\n1) 5% of the first $500,000 = ",
@@ -13737,7 +15752,7 @@
      "total_interactions": 0,
      "views": 117
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfvct3fF73y/",
     "schedule_id": "d20261114-r3",
     "scheduled_for": "2026-11-14T19:00:00-05:00",
@@ -13786,6 +15801,28 @@
     "scheduled_for": "2026-11-03T22:30:00-05:00",
     "timestamp": "2026-11-04T03:32:56+0000"
    },
+   "17996711421066935": {
+    "caption_start": "Brampton condo rules. Your plans allowed?\n\nBuying a condo in Brampton? Before you go firm, ask these questions: 1) Ask for the condo's decla",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1354,
+     "ig_reels_video_view_total_time": 40627,
+     "likes": 0,
+     "reach": 28,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 35
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgTnYpMM5Xh/",
+    "schedule_id": "d20261128-r4",
+    "scheduled_for": "2026-11-28T20:00:00-05:00",
+    "timestamp": "2026-11-29T01:09:25+0000"
+   },
    "17997042897031229": {
     "caption_start": "Pre-construction in Whitby. Whitby Meadows by Great Gulf: 36' and 40' detached homes from $1,101,990 (HST included) per the builder price li",
     "comments_count": 2,
@@ -13818,13 +15855,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 0,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 0
+     "views": 14
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DgGXLchGhlq/",
     "schedule_id": "d20261123-f1",
     "scheduled_for": "2026-11-23T16:30:00-05:00",
@@ -13868,11 +15905,33 @@
      "total_interactions": 0,
      "views": 15
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df5UideDCYS/",
     "schedule_id": "d20261118-r2",
     "scheduled_for": "2026-11-18T15:00:00-05:00",
     "timestamp": "2026-11-18T20:04:29+0000"
+   },
+   "18001171613830665": {
+    "caption_start": "Kitchener condo signed. Missed 10 days?\n\nMyth: once you sign for a new condo, you are locked in. Fact: under section 73(2) of Ontario's Cond",
+    "comments_count": 1,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 1,
+     "ig_reels_avg_watch_time": 2394,
+     "ig_reels_video_view_total_time": 102970,
+     "likes": 0,
+     "reach": 42,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 1,
+     "views": 46
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgJavjIo4wU/",
+    "schedule_id": "d20261124-r5",
+    "scheduled_for": "2026-11-24T21:00:00-05:00",
+    "timestamp": "2026-11-25T02:06:37+0000"
    },
    "18001464678032376": {
     "caption_start": "Rural Halton Hills home? Septic inspected?\n\nIf the home has a septic system, ask for pump-out and repair records, ask for a septic inspectio",
@@ -13890,7 +15949,7 @@
      "total_interactions": 0,
      "views": 12
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Dfk4_NYFFjf/",
     "schedule_id": "d20261110-f1",
     "scheduled_for": "2026-11-10T16:30:00-05:00",
@@ -13903,16 +15962,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1267,
-     "ig_reels_video_view_total_time": 67175,
+     "ig_reels_avg_watch_time": 1254,
+     "ig_reels_video_view_total_time": 67755,
      "likes": 0,
-     "reach": 49,
+     "reach": 50,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 49
+     "views": 50
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df0KwmzHE56/",
     "schedule_id": "d20261116-r2",
     "scheduled_for": "2026-11-16T15:00:00-05:00",
@@ -13925,16 +15984,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1651,
-     "ig_reels_video_view_total_time": 69368,
+     "ig_reels_avg_watch_time": 1668,
+     "ig_reels_video_view_total_time": 71747,
      "likes": 0,
-     "reach": 39,
+     "reach": 40,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 43
+     "views": 45
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df8ihssCfh1/",
     "schedule_id": "d20261119-r5",
     "scheduled_for": "2026-11-19T21:00:00-05:00",
@@ -14064,7 +16123,7 @@
      "total_interactions": 0,
      "views": 23
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgDnen6ka-j/",
     "schedule_id": "d20261122-r2",
     "scheduled_for": "2026-11-22T15:00:00-05:00",
@@ -14192,7 +16251,7 @@
      "total_interactions": 0,
      "views": 55
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfxKsrflJO4/",
     "schedule_id": "d20261115-r1",
     "scheduled_for": "2026-11-15T11:00:00-05:00",
@@ -14308,6 +16367,28 @@
     "scheduled_for": "2026-11-10T15:00:00-05:00",
     "timestamp": "2026-11-10T20:06:59+0000"
    },
+   "18029004203936608": {
+    "caption_start": "GTA prices fell 4.3%. Still waiting?\n\nTRREB's October 2026 figures (released November 4, 2026): the MLS HPI Composite benchmark price for th",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2877,
+     "ig_reels_video_view_total_time": 54673,
+     "likes": 0,
+     "reach": 15,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 18
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgRI113Ibm0/",
+    "schedule_id": "d20261127-r5",
+    "scheduled_for": "2026-11-27T21:00:00-05:00",
+    "timestamp": "2026-11-28T02:04:05+0000"
+   },
    "18029689583867173": {
     "caption_start": "Use a priority checklist to evaluate homes right after a viewing so you can decide on an offer within hours. In the current Halton Hills mar",
     "comments_count": 0,
@@ -14338,13 +16419,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 9,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 15
+     "views": 17
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DfyUXDfm2wr/",
     "schedule_id": "d20261115-f2",
     "scheduled_for": "2026-11-15T21:45:00-05:00",
@@ -14401,16 +16482,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1924,
-     "ig_reels_video_view_total_time": 13471,
+     "ig_reels_avg_watch_time": 2475,
+     "ig_reels_video_view_total_time": 19800,
      "likes": 0,
-     "reach": 5,
+     "reach": 6,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 9
+     "views": 10
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df3R-sZCUyB/",
     "schedule_id": "d20261117-r4",
     "scheduled_for": "2026-11-17T20:00:00-05:00",
@@ -14432,7 +16513,7 @@
      "total_interactions": 0,
      "views": 34
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfs-uiFDPJN/",
     "schedule_id": "d20261113-r4",
     "scheduled_for": "2026-11-13T20:00:00-05:00",
@@ -14482,6 +16563,28 @@
     "scheduled_for": "2026-10-14T17:30:00-04:00",
     "timestamp": "2026-10-14T21:30:39+0000"
    },
+   "18035165561681902": {
+    "caption_start": "$10K more price. $176K more down.\n\nExample only, using the minimum down payment table from the Financial Consumer Agency of Canada:\n1) $1,49",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 840,
+     "ig_reels_video_view_total_time": 74777,
+     "likes": 0,
+     "reach": 86,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 90
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgGoXrxjuVa/",
+    "schedule_id": "d20261123-r3",
+    "scheduled_for": "2026-11-23T19:00:00-05:00",
+    "timestamp": "2026-11-24T00:07:54+0000"
+   },
    "18039714080854645": {
     "caption_start": "Sold in Oakville? Report it, even if no tax is owing.\n\nThe Canada Revenue Agency says the sale of a principal residence must be reported on ",
     "comments_count": 0,
@@ -14489,20 +16592,42 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2041,
-     "ig_reels_video_view_total_time": 218437,
+     "ig_reels_avg_watch_time": 2028,
+     "ig_reels_video_view_total_time": 221138,
      "likes": 0,
-     "reach": 105,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 116
+     "views": 118
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgBDMANFNxz/",
     "schedule_id": "d20261121-r2",
     "scheduled_for": "2026-11-21T15:00:00-05:00",
     "timestamp": "2026-11-21T20:06:47+0000"
+   },
+   "18040743167891289": {
+    "caption_start": "$10K bonus. Interest saved?\n\nExample only: a $500,000 mortgage in Brampton, 25-year amortization, 4.34% fixed (interest compounded semi-annu",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1136,
+     "ig_reels_video_view_total_time": 37502,
+     "likes": 0,
+     "reach": 31,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 34
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgQ73VthHhI/",
+    "schedule_id": "d20261127-r3",
+    "scheduled_for": "2026-11-27T19:00:00-05:00",
+    "timestamp": "2026-11-28T00:10:39+0000"
    },
    "18046733960602125": {
     "caption_start": "\ud83c\udfe1 GTA housing isn\u2019t one market\u2014it\u2019s six different stories.\n\nPrices are stabilizing, listings are tightening, and condos are showing signs of",
@@ -14844,16 +16969,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1787,
-     "ig_reels_video_view_total_time": 92926,
+     "ig_reels_avg_watch_time": 1779,
+     "ig_reels_video_view_total_time": 94338,
      "likes": 0,
-     "reach": 45,
+     "reach": 47,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 45
+     "views": 46
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfvqjkyjA50/",
     "schedule_id": "d20261114-r5",
     "scheduled_for": "2026-11-14T21:00:00-05:00",
@@ -14897,7 +17022,7 @@
      "total_interactions": 9,
      "views": 324
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfnrX1rB5a5/",
     "timestamp": "2026-11-11T23:37:54+0000"
    },
@@ -14930,16 +17055,16 @@
     "like_count": 2,
     "metrics": {
      "comments": 3,
-     "ig_reels_avg_watch_time": 4214,
-     "ig_reels_video_view_total_time": 476212,
+     "ig_reels_avg_watch_time": 4183,
+     "ig_reels_video_view_total_time": 476879,
      "likes": 2,
-     "reach": 107,
+     "reach": 108,
      "saved": 0,
      "shares": 0,
      "total_interactions": 6,
-     "views": 118
+     "views": 119
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df_HiCNFJ1_/",
     "schedule_id": "d20261120-r5",
     "scheduled_for": "2026-11-20T21:00:00-05:00",
@@ -14966,6 +17091,28 @@
     "schedule_id": "d20261103-f1",
     "scheduled_for": "2026-11-03T16:30:00-05:00",
     "timestamp": "2026-11-03T21:31:56+0000"
+   },
+   "18084086957734544": {
+    "caption_start": "All six banks: Dec. 9 hike?\n\nBloomberg reported on November 26, 2026 that all six of Canada's biggest banks now expect the Bank of Canada to",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2514,
+     "ig_reels_video_view_total_time": 85493,
+     "likes": 0,
+     "reach": 29,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 34
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgTuPzMOYqP/",
+    "schedule_id": "d20261128-r5",
+    "scheduled_for": "2026-11-28T21:00:00-05:00",
+    "timestamp": "2026-11-29T02:09:22+0000"
    },
    "18085312802306294": {
     "caption_start": "August 2026 GTA sold stats are in \u2014 and the story isn't the same in every city.\n\nOakville and Vaughan are holding value, Peel is seeing the ",
@@ -14994,16 +17141,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 3225,
-     "ig_reels_video_view_total_time": 361215,
+     "ig_reels_avg_watch_time": 3201,
+     "ig_reels_video_view_total_time": 361798,
      "likes": 0,
-     "reach": 109,
+     "reach": 110,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 118
+     "views": 119
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df2UP7gCE7h/",
     "schedule_id": "d20261117-r1",
     "scheduled_for": "2026-11-17T11:00:00-05:00",
@@ -15123,7 +17270,7 @@
      "total_interactions": 0,
      "views": 20
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfqrl2BCIw7/",
     "schedule_id": "d20261112-r6",
     "scheduled_for": "2026-11-12T22:30:00-05:00",
@@ -15166,16 +17313,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1602,
-     "ig_reels_video_view_total_time": 57678,
+     "ig_reels_avg_watch_time": 1581,
+     "ig_reels_video_view_total_time": 58512,
      "likes": 0,
-     "reach": 28,
+     "reach": 29,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 32
+     "views": 33
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfyPdFJghVl/",
     "schedule_id": "d20261115-r5",
     "scheduled_for": "2026-11-15T21:00:00-05:00",
@@ -15275,6 +17422,27 @@
     "permalink": "https://www.instagram.com/p/Db00y6dDhGh/",
     "timestamp": "2026-08-09T16:12:06+0000"
    },
+   "18098537963679424": {
+    "caption_start": "",
+    "comments_count": 0,
+    "kind": "story",
+    "like_count": 0,
+    "metrics": {
+     "follows": 0,
+     "navigation": 33,
+     "profile_visits": 0,
+     "reach": 30,
+     "replies": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 36
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/stories/keyswithkrishna_realtor/4041240449099625463",
+    "schedule_id": "d20261129-s1",
+    "scheduled_for": "2026-11-29T12:30:00-05:00",
+    "timestamp": "2026-11-29T17:30:50+0000"
+   },
    "18098945681664348": {
     "caption_start": "Milton: what does a 1% higher rate do to the monthly mortgage on a $700K home? Here is the math.\n\nExample only, Canadian semi-annual compoun",
     "comments_count": 0,
@@ -15282,16 +17450,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 3623,
-     "ig_reels_video_view_total_time": 246425,
+     "ig_reels_avg_watch_time": 3578,
+     "ig_reels_video_view_total_time": 246926,
      "likes": 0,
-     "reach": 65,
+     "reach": 66,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 69
+     "views": 70
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df3LMdxiIDg/",
     "schedule_id": "d20261117-r3",
     "scheduled_for": "2026-11-17T19:00:00-05:00",
@@ -15313,7 +17481,7 @@
      "total_interactions": 0,
      "views": 17
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df75dtkjNz9/",
     "schedule_id": "d20261119-r2",
     "scheduled_for": "2026-11-19T15:00:00-05:00",
@@ -15357,7 +17525,7 @@
      "total_interactions": 1,
      "views": 27
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfvBa9UgWtq/",
     "schedule_id": "d20261114-r2",
     "scheduled_for": "2026-11-14T15:00:00-05:00",
@@ -15421,7 +17589,7 @@
      "total_interactions": 0,
      "views": 42
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df45XEQkyh_/",
     "schedule_id": "d20261118-r1",
     "scheduled_for": "2026-11-18T11:00:00-05:00",
@@ -15465,7 +17633,7 @@
      "total_interactions": 0,
      "views": 8
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DftFhxoCK1n/",
     "schedule_id": "d20261113-r5",
     "scheduled_for": "2026-11-13T21:00:00-05:00",
@@ -15503,13 +17671,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 12,
+     "reach": 13,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 23
+     "views": 24
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df256znD3Kd/",
     "schedule_id": "d20261117-f1",
     "scheduled_for": "2026-11-17T16:30:00-05:00",
@@ -15522,20 +17690,42 @@
     "like_count": 1,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 3795,
-     "ig_reels_video_view_total_time": 451674,
+     "ig_reels_avg_watch_time": 3725,
+     "ig_reels_video_view_total_time": 454485,
      "likes": 1,
-     "reach": 113,
+     "reach": 115,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 114
+     "views": 117
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfyBkB0FQ2J/",
     "schedule_id": "d20261115-r3",
     "scheduled_for": "2026-11-15T19:00:00-05:00",
     "timestamp": "2026-11-16T00:04:05+0000"
+   },
+   "18102700244436624": {
+    "caption_start": "Georgetown sellers: inspect before listing?\n\nPicture this: you are getting ready to list your Georgetown home and wonder whether to order an",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1061,
+     "ig_reels_video_view_total_time": 2123,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgTEH8Zxa9K/",
+    "schedule_id": "d20261128-r2",
+    "scheduled_for": "2026-11-28T15:00:00-05:00",
+    "timestamp": "2026-11-28T20:01:18+0000"
    },
    "18103712012642304": {
     "caption_start": "$600 car payment. Could it shrink your Brampton mortgage? Here is the math.\n\nExample only, Canadian semi-annual compounding, 25-year amortiz",
@@ -15558,6 +17748,28 @@
     "schedule_id": "d20261109-r3",
     "scheduled_for": "2026-11-09T17:30:00-05:00",
     "timestamp": "2026-11-09T22:35:29+0000"
+   },
+   "18104169758641219": {
+    "caption_start": "Etobicoke keys today. Frozen pipes tonight?\n\nThe first winter night in a new home matters. The City of Toronto's tips: 1) Find the main wate",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2223,
+     "ig_reels_video_view_total_time": 235731,
+     "likes": 0,
+     "reach": 105,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 110
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgL4G1zOckK/",
+    "schedule_id": "d20261125-r4",
+    "scheduled_for": "2026-11-25T20:00:00-05:00",
+    "timestamp": "2026-11-26T01:01:38+0000"
    },
    "18104216336545603": {
     "caption_start": "Mississauga bidding war? Set your limit before offer night.\n\nDecide your top price ahead of time, know what your lender has approved, and as",
@@ -15647,7 +17859,7 @@
      "total_interactions": 1,
      "views": 21
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DflQs0oDx1F/",
     "schedule_id": "d20261110-r4",
     "scheduled_for": "2026-11-10T20:00:00-05:00",
@@ -15682,16 +17894,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1140,
-     "ig_reels_video_view_total_time": 60446,
+     "ig_reels_avg_watch_time": 1596,
+     "ig_reels_video_view_total_time": 91016,
      "likes": 0,
-     "reach": 50,
+     "reach": 53,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 54
+     "views": 61
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgDMkoujLSr/",
     "schedule_id": "d20261122-r1",
     "scheduled_for": "2026-11-22T11:00:00-05:00",
@@ -15749,13 +17961,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 5,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 9
+     "views": 13
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df-og6wFOWb/",
     "schedule_id": "d20261120-f1",
     "scheduled_for": "2026-11-20T16:30:00-05:00",
@@ -15768,16 +17980,16 @@
     "like_count": 1,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2905,
-     "ig_reels_video_view_total_time": 212105,
+     "ig_reels_avg_watch_time": 2877,
+     "ig_reels_video_view_total_time": 212934,
      "likes": 1,
-     "reach": 70,
+     "reach": 71,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 73
+     "views": 74
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df0mOgAgQJz/",
     "schedule_id": "d20261116-r3",
     "scheduled_for": "2026-11-16T19:00:00-05:00",
@@ -15819,7 +18031,7 @@
      "total_interactions": 0,
      "views": 6
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DflXxTtlIGA/",
     "schedule_id": "d20261110-r5",
     "scheduled_for": "2026-11-10T21:00:00-05:00",
@@ -15863,7 +18075,7 @@
      "total_interactions": 5,
      "views": 171
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfuwkTOJ5rc/",
     "timestamp": "2026-11-14T17:39:50+0000"
    },
@@ -15905,7 +18117,7 @@
      "total_interactions": 1,
      "views": 10
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfscYxmCtTX/",
     "schedule_id": "d20261113-r2",
     "scheduled_for": "2026-11-13T15:00:00-05:00",
@@ -15918,20 +18130,64 @@
     "like_count": 1,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1452,
-     "ig_reels_video_view_total_time": 58086,
+     "ig_reels_avg_watch_time": 1430,
+     "ig_reels_video_view_total_time": 60098,
      "likes": 1,
-     "reach": 38,
+     "reach": 40,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 42
+     "views": 44
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgERM6uASOX/",
     "schedule_id": "d20261122-r5",
     "scheduled_for": "2026-11-22T21:00:00-05:00",
     "timestamp": "2026-11-23T02:07:01+0000"
+   },
+   "18114410291621142": {
+    "caption_start": "Pretty kitchen. Wrong street.\n\nA tired kitchen can be updated; a location can't be moved. 1) The mistake: choosing a home because the kitche",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1945,
+     "ig_reels_video_view_total_time": 40853,
+     "likes": 0,
+     "reach": 19,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 26
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgG2BMRge6h/",
+    "schedule_id": "d20261123-r5",
+    "scheduled_for": "2026-11-23T21:00:00-05:00",
+    "timestamp": "2026-11-24T02:07:09+0000"
+   },
+   "18114905171578860": {
+    "caption_start": "Lower monthly mortgage. Bigger catch?\n\nExample only: a $625,000 Kitchener home with 20% down means a $500,000 mortgage. At 4.34% (interest c",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1296,
+     "ig_reels_video_view_total_time": 134785,
+     "likes": 0,
+     "reach": 104,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 106
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgLxU93t2Ay/",
+    "schedule_id": "d20261125-r3",
+    "scheduled_for": "2026-11-25T19:00:00-05:00",
+    "timestamp": "2026-11-26T00:02:25+0000"
    },
    "18115075100363622": {
     "caption_start": "",
@@ -16012,7 +18268,7 @@
      "total_interactions": 0,
      "views": 10
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DflcIIfDk__/",
     "schedule_id": "d20261110-f2",
     "scheduled_for": "2026-11-10T21:45:00-05:00",
@@ -16040,6 +18296,28 @@
     "scheduled_for": "2026-10-31T21:00:00-04:00",
     "timestamp": "2026-11-01T01:02:51+0000"
    },
+   "18116859218155954": {
+    "caption_start": "Milton: 501 homes. Whose edge?\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Milton with 128 sales, an average se",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 8,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 12
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgLhH6bgRzE/",
+    "schedule_id": "d20261125-f1",
+    "scheduled_for": "2026-11-25T16:30:00-05:00",
+    "timestamp": "2026-11-25T21:40:34+0000"
+   },
    "18117473519025818": {
     "caption_start": "$1M Brampton home. What is the monthly mortgage?\n\nExample only, computed with Canadian semi-annual compounding:\n1) 20% down on $1,000,000 = ",
     "comments_count": 0,
@@ -16047,16 +18325,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1984,
-     "ig_reels_video_view_total_time": 218314,
+     "ig_reels_avg_watch_time": 1973,
+     "ig_reels_video_view_total_time": 219061,
      "likes": 0,
-     "reach": 107,
+     "reach": 108,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 114
+     "views": 115
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgEDbdCFXUq/",
     "schedule_id": "d20261122-r3",
     "scheduled_for": "2026-11-22T19:00:00-05:00",
@@ -16106,6 +18384,50 @@
     "scheduled_for": "2026-10-19T21:00:00-04:00",
     "timestamp": "2026-10-20T01:01:01+0000"
    },
+   "18118249709336837": {
+    "caption_start": "Oakville closing. Seller still home?\n\nPicture this: you are closing on an Oakville home and the seller asks to stay a few more days. Questio",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2022,
+     "ig_reels_video_view_total_time": 20226,
+     "likes": 0,
+     "reach": 7,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 13
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgVOfZtgQ98/",
+    "schedule_id": "d20261129-r1",
+    "scheduled_for": "2026-11-29T11:00:00-05:00",
+    "timestamp": "2026-11-29T16:10:21+0000"
+   },
+   "18118376141607299": {
+    "caption_start": "Buy to impress? House-poor.\n\nA home is a place to live, not a status symbol. If the monthly mortgage, property tax, insurance, utilities and",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 8,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 17
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgMEcoejG2E/",
+    "schedule_id": "d20261125-f2",
+    "scheduled_for": "2026-11-25T21:45:00-05:00",
+    "timestamp": "2026-11-26T02:49:12+0000"
+   },
    "18118428263324584": {
     "caption_start": "Georgetown: sell first or buy first? Either order has a catch.\n\n1) Sell first and you may need somewhere to live between closing dates. 2) B",
     "comments_count": 0,
@@ -16144,7 +18466,7 @@
      "total_interactions": 0,
      "views": 15
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfnkZ_OAKrL/",
     "schedule_id": "d20261111-r3",
     "scheduled_for": "2026-11-11T17:30:00-05:00",
@@ -16179,20 +18501,42 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2035,
-     "ig_reels_video_view_total_time": 136374,
+     "ig_reels_avg_watch_time": 2042,
+     "ig_reels_video_view_total_time": 138857,
      "likes": 0,
-     "reach": 62,
+     "reach": 63,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 64
+     "views": 65
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df_AvCGCCf3/",
     "schedule_id": "d20261120-r4",
     "scheduled_for": "2026-11-20T20:00:00-05:00",
     "timestamp": "2026-11-21T01:06:58+0000"
+   },
+   "18118999289327768": {
+    "caption_start": "Old attic insulation. Asbestos risk?\n\nQuick tip: Health Canada says some vermiculite insulation may contain asbestos. If a home you are buyi",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1839,
+     "ig_reels_video_view_total_time": 198690,
+     "likes": 0,
+     "reach": 104,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 108
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgJlml0RJN-/",
+    "schedule_id": "d20261124-r6",
+    "scheduled_for": "2026-11-24T22:30:00-05:00",
+    "timestamp": "2026-11-25T03:41:27+0000"
    },
    "18119155286277823": {
     "caption_start": "Milton sellers: one surprise can sink a deal.\n\nBefore you list: 1) Consider a pre-listing inspection to see what a buyer's inspector may fin",
@@ -16215,6 +18559,28 @@
     "schedule_id": "d20261105-r2",
     "scheduled_for": "2026-11-05T15:00:00-05:00",
     "timestamp": "2026-11-05T20:06:30+0000"
+   },
+   "18119349274831401": {
+    "caption_start": "Cambridge fence on the lot line? Whose is it?\n\nSeeing a fence along the edge of a Cambridge lot? Before you go firm, ask for the survey if t",
+    "comments_count": 1,
+    "kind": "feed",
+    "like_count": 1,
+    "metrics": {
+     "comments": 1,
+     "follows": 0,
+     "likes": 1,
+     "profile_visits": 1,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 2,
+     "views": 4
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgWXnFZoNt3/",
+    "schedule_id": "d20261129-f2",
+    "scheduled_for": "2026-11-29T21:45:00-05:00",
+    "timestamp": "2026-11-30T02:49:07+0000"
    },
    "18119583506278443": {
     "caption_start": "Up to $60,000 from your own RRSP. Milton first-time buyers, read this.\n\nThe Home Buyers' Plan lets eligible first-time buyers withdraw up to",
@@ -16306,19 +18672,19 @@
     "caption_start": "Cambridge heritage home? Renos need approval?\n\nSome older homes are on a municipal heritage register, and some changes may need approval. As",
     "comments_count": 1,
     "kind": "feed",
-    "like_count": 1,
+    "like_count": 0,
     "metrics": {
      "comments": 1,
      "follows": 0,
-     "likes": 1,
+     "likes": 0,
      "profile_visits": 0,
-     "reach": 3,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 2,
-     "views": 5
+     "total_interactions": 1,
+     "views": 8
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df8oPL0FPKI/",
     "schedule_id": "d20261119-f2",
     "scheduled_for": "2026-11-19T21:45:00-05:00",
@@ -16373,16 +18739,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1225,
-     "ig_reels_video_view_total_time": 69833,
+     "ig_reels_avg_watch_time": 1345,
+     "ig_reels_video_view_total_time": 78030,
      "likes": 0,
-     "reach": 53,
+     "reach": 54,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 54
+     "views": 55
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfxmd87Albp/",
     "schedule_id": "d20261115-r2",
     "scheduled_for": "2026-11-15T15:00:00-05:00",
@@ -16419,13 +18785,13 @@
      "follows": 0,
      "likes": 1,
      "profile_visits": 0,
-     "reach": 18,
+     "reach": 19,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 27
+     "views": 28
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DfxwX2wGUod/",
     "schedule_id": "d20261115-f1",
     "scheduled_for": "2026-11-15T16:30:00-05:00",
@@ -16457,19 +18823,19 @@
     "caption_start": "Mississauga: what if you break your mortgage early?\n\nBefore you sign, ask your lender: 1) How is the early-exit penalty calculated? 2) Can I",
     "comments_count": 1,
     "kind": "reel",
-    "like_count": 1,
+    "like_count": 0,
     "metrics": {
      "comments": 1,
      "ig_reels_avg_watch_time": 1723,
      "ig_reels_video_view_total_time": 22399,
-     "likes": 1,
+     "likes": 0,
      "reach": 13,
      "saved": 0,
      "shares": 0,
-     "total_interactions": 2,
+     "total_interactions": 1,
      "views": 12
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfqadWVj1iQ/",
     "schedule_id": "d20261112-r4",
     "scheduled_for": "2026-11-12T20:00:00-05:00",
@@ -16482,16 +18848,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1145,
-     "ig_reels_video_view_total_time": 3437,
+     "ig_reels_avg_watch_time": 1019,
+     "ig_reels_video_view_total_time": 4078,
      "likes": 0,
-     "reach": 2,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 3
+     "views": 4
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgGNDoJmQ3N/",
     "schedule_id": "d20261123-r2",
     "scheduled_for": "2026-11-23T15:00:00-05:00",
@@ -16557,7 +18923,7 @@
      "total_interactions": 1,
      "views": 8
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Dfql3sJjunF/",
     "schedule_id": "d20261112-f2",
     "scheduled_for": "2026-11-12T21:45:00-05:00",
@@ -16584,6 +18950,28 @@
     "schedule_id": "d20261031-r4",
     "scheduled_for": "2026-10-31T20:00:00-04:00",
     "timestamp": "2026-11-01T00:22:35+0000"
+   },
+   "18124171598057863": {
+    "caption_start": "Oakville: sold at 95% of list.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Oakville with 191 sales, an average ",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 7,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 13
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgQqsp5GQho/",
+    "schedule_id": "d20261127-f1",
+    "scheduled_for": "2026-11-27T16:30:00-05:00",
+    "timestamp": "2026-11-27T21:40:27+0000"
    },
    "18124559560889215": {
     "caption_start": "Home office: must-have or nice-to-have? \r\n\r\nWhether it\u2019s a dedicated room or a quiet corner, having a space to work from home can make a big",
@@ -16615,13 +19003,13 @@
      "ig_reels_avg_watch_time": 1906,
      "ig_reels_video_view_total_time": 181079,
      "likes": 0,
-     "reach": 91,
+     "reach": 92,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
      "views": 97
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df6IA-aiOvP/",
     "schedule_id": "d20261118-r6",
     "scheduled_for": "2026-11-18T22:30:00-05:00",
@@ -16687,7 +19075,7 @@
      "total_interactions": 0,
      "views": 10
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfpgNmKD6o2/",
     "schedule_id": "d20261112-r1",
     "scheduled_for": "2026-11-12T11:30:00-05:00",
@@ -16820,6 +19208,28 @@
     "scheduled_for": "2026-10-30T16:30:00-04:00",
     "timestamp": "2026-10-30T20:31:23+0000"
    },
+   "18128775184892386": {
+    "caption_start": "Brampton new build. Second tax bill?\n\nWhen you buy a newly built home, a supplementary tax bill may follow after you move in. 1) Early tax b",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2629,
+     "ig_reels_video_view_total_time": 273440,
+     "likes": 0,
+     "reach": 105,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 114
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgIWS3ZmDLU/",
+    "schedule_id": "d20261124-r1",
+    "scheduled_for": "2026-11-24T11:00:00-05:00",
+    "timestamp": "2026-11-24T16:08:28+0000"
+   },
    "18128908684864143": {
     "caption_start": "Oakville closing: no insurance may mean no keys.\n\nBefore closing day: 1) Your lender may require proof of home insurance. 2) Ask for a polic",
     "comments_count": 0,
@@ -16842,6 +19252,28 @@
     "scheduled_for": "2026-11-02T20:00:00-05:00",
     "timestamp": "2026-11-03T01:04:05+0000"
    },
+   "18129168197482449": {
+    "caption_start": "Older Mississauga home. Insurance denied?\n\nThe Electrical Safety Authority (ESA) says knob-and-tube wiring was used in homes in the early 19",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1039,
+     "ig_reels_video_view_total_time": 16638,
+     "likes": 0,
+     "reach": 15,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 16
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgGwevPCHpU/",
+    "schedule_id": "d20261123-r4",
+    "scheduled_for": "2026-11-23T20:00:00-05:00",
+    "timestamp": "2026-11-24T01:18:49+0000"
+   },
    "18129727669861727": {
     "caption_start": "Caledon acreage: where is the boundary?\n\nOn a larger property, fences and sheds do not always sit on the line. Ask your lawyer whether a sur",
     "comments_count": 0,
@@ -16852,13 +19284,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 7,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 8
+     "views": 14
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df3efKlDEc6/",
     "schedule_id": "d20261117-f2",
     "scheduled_for": "2026-11-17T21:45:00-05:00",
@@ -16954,7 +19386,7 @@
      "total_interactions": 0,
      "views": 111
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfvjj0EgMOL/",
     "schedule_id": "d20261114-r4",
     "scheduled_for": "2026-11-14T20:00:00-05:00",
@@ -16989,20 +19421,42 @@
     "like_count": 0,
     "metrics": {
      "comments": 1,
-     "ig_reels_avg_watch_time": 1829,
-     "ig_reels_video_view_total_time": 27435,
+     "ig_reels_avg_watch_time": 1756,
+     "ig_reels_video_view_total_time": 28097,
      "likes": 0,
-     "reach": 12,
+     "reach": 13,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 12
+     "views": 13
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df3jGA3jSJc/",
     "schedule_id": "d20261117-r6",
     "scheduled_for": "2026-11-17T22:30:00-05:00",
     "timestamp": "2026-11-18T03:33:05+0000"
+   },
+   "18132995260744910": {
+    "caption_start": "Milton movers: quote changed mid-move?\n\nMoving into a new Milton home? Before you book movers, ask these questions: 1) Get the quote in writ",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1934,
+     "ig_reels_video_view_total_time": 13541,
+     "likes": 0,
+     "reach": 5,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 8
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgSp5QCgQkK/",
+    "schedule_id": "d20261128-r1",
+    "scheduled_for": "2026-11-28T11:00:00-05:00",
+    "timestamp": "2026-11-28T16:12:07+0000"
    },
    "18133847995793888": {
     "caption_start": "Ontario voted on October 26. Your new councillor could change your street. \ud83d\uddf3\ufe0f\ud83c\udfe0\n\nBefore you buy, look up the ward councillor who just won and",
@@ -17053,16 +19507,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1389,
-     "ig_reels_video_view_total_time": 70869,
+     "ig_reels_avg_watch_time": 1387,
+     "ig_reels_video_view_total_time": 72164,
      "likes": 0,
-     "reach": 47,
+     "reach": 48,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 53
+     "views": 54
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df00DxzEaP7/",
     "schedule_id": "d20261116-r5",
     "scheduled_for": "2026-11-16T21:00:00-05:00",
@@ -17106,7 +19560,7 @@
      "total_interactions": 0,
      "views": 16
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfn8apXjmUu/",
     "schedule_id": "d20261111-r5",
     "scheduled_for": "2026-11-11T21:00:00-05:00",
@@ -17119,16 +19573,16 @@
     "like_count": 1,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1672,
-     "ig_reels_video_view_total_time": 98648,
+     "ig_reels_avg_watch_time": 1668,
+     "ig_reels_video_view_total_time": 103434,
      "likes": 1,
-     "reach": 56,
+     "reach": 59,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 59
+     "views": 62
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgEKZZAjN4A/",
     "schedule_id": "d20261122-r4",
     "scheduled_for": "2026-11-22T20:00:00-05:00",
@@ -17141,16 +19595,16 @@
     "like_count": 1,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1684,
-     "ig_reels_video_view_total_time": 188623,
+     "ig_reels_avg_watch_time": 1682,
+     "ig_reels_video_view_total_time": 190126,
      "likes": 1,
-     "reach": 107,
+     "reach": 108,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 118
+     "views": 119
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df0-gDiAqAI/",
     "schedule_id": "d20261116-r6",
     "scheduled_for": "2026-11-16T22:30:00-05:00",
@@ -17194,7 +19648,7 @@
      "total_interactions": 0,
      "views": 7
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dflh5XUEc7s/",
     "schedule_id": "d20261110-r6",
     "scheduled_for": "2026-11-10T22:30:00-05:00",
@@ -17219,6 +19673,28 @@
     "metrics_at": "2026-11-16T21:02:23+00:00",
     "permalink": "https://www.instagram.com/reel/DfJJiBmp0mN/",
     "timestamp": "2026-10-31T03:07:54+0000"
+   },
+   "18139873846576998": {
+    "caption_start": "Caledon home. Is the water safe?\n\nBuying a rural home in Caledon? Questions to ask before you go firm: 1) Does the home have a well and sept",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1277,
+     "ig_reels_video_view_total_time": 10217,
+     "likes": 0,
+     "reach": 5,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 6
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgRCfjIo_u6/",
+    "schedule_id": "d20261127-r4",
+    "scheduled_for": "2026-11-27T20:00:00-05:00",
+    "timestamp": "2026-11-28T01:08:37+0000"
    },
    "18140231914537886": {
     "caption_start": "4 first-home mistakes to avoid in Waterloo Region.\n\n1) Shopping before you have a mortgage pre-approval. 2) Skipping the home inspection to ",
@@ -17252,13 +19728,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 8,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 7
+     "views": 9
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df5e0woiTeN/",
     "schedule_id": "d20261118-f1",
     "scheduled_for": "2026-11-18T16:30:00-05:00",
@@ -17362,13 +19838,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 5,
+     "reach": 7,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 7
+     "views": 13
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DgBNX-cIx-8/",
     "schedule_id": "d20261121-f1",
     "scheduled_for": "2026-11-21T16:30:00-05:00",
@@ -17382,15 +19858,15 @@
     "metrics": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1634,
-     "ig_reels_video_view_total_time": 174851,
+     "ig_reels_video_view_total_time": 176578,
      "likes": 1,
-     "reach": 104,
+     "reach": 105,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 114
+     "views": 115
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df_R9JwGWNH/",
     "schedule_id": "d20261120-r6",
     "scheduled_for": "2026-11-20T22:30:00-05:00",
@@ -17403,16 +19879,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1170,
-     "ig_reels_video_view_total_time": 28090,
+     "ig_reels_avg_watch_time": 1326,
+     "ig_reels_video_view_total_time": 33153,
      "likes": 0,
-     "reach": 20,
+     "reach": 21,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 25
+     "views": 26
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df8byYsAObM/",
     "schedule_id": "d20261119-r4",
     "scheduled_for": "2026-11-19T20:00:00-05:00",
@@ -17434,7 +19910,7 @@
      "total_interactions": 2,
      "views": 17
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfv0sViGCTf/",
     "schedule_id": "d20261114-r6",
     "scheduled_for": "2026-11-14T22:30:00-05:00",
@@ -17506,6 +19982,28 @@
     "scheduled_for": "2026-11-08T15:00:00-05:00",
     "timestamp": "2026-11-08T20:06:40+0000"
    },
+   "18155357866533279": {
+    "caption_start": "Caledon benchmark price: down 8.2%.\n\nTRREB's Market Watch for October 2026 (released November 4, 2026) shows Caledon with 74 sales, an avera",
+    "comments_count": 0,
+    "kind": "feed",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "follows": 0,
+     "likes": 0,
+     "profile_visits": 0,
+     "reach": 10,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 12
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/p/DgI8Gv0n71P/",
+    "schedule_id": "d20261124-f1",
+    "scheduled_for": "2026-11-24T16:30:00-05:00",
+    "timestamp": "2026-11-24T21:38:31+0000"
+   },
    "18157273705468113": {
     "caption_start": "Hidden title problems can become yours.\n\nBuying in Peel? Title insurance is a one-time fee at closing that can help cover certain title prob",
     "comments_count": 1,
@@ -17535,16 +20033,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1202,
-     "ig_reels_video_view_total_time": 7215,
+     "ig_reels_avg_watch_time": 2965,
+     "ig_reels_video_view_total_time": 50405,
      "likes": 0,
-     "reach": 4,
+     "reach": 15,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 4
+     "views": 17
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgFxoiqmTrU/",
     "schedule_id": "d20261123-r1",
     "scheduled_for": "2026-11-23T11:00:00-05:00",
@@ -17639,7 +20137,7 @@
      "total_interactions": 1,
      "views": 24
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Df05nUSDE9G/",
     "schedule_id": "d20261116-f2",
     "scheduled_for": "2026-11-16T21:45:00-05:00",
@@ -17655,13 +20153,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 0,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 0
+     "views": 9
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DgDyQNkjyUQ/",
     "schedule_id": "d20261122-f1",
     "scheduled_for": "2026-11-22T16:30:00-05:00",
@@ -17683,7 +20181,7 @@
      "total_interactions": 0,
      "views": 3
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DfndhMYgViQ/",
     "schedule_id": "d20261111-f1",
     "scheduled_for": "2026-11-11T16:30:00-05:00",
@@ -17777,6 +20275,28 @@
     "scheduled_for": "2026-11-07T20:00:00-05:00",
     "timestamp": "2026-11-08T01:05:47+0000"
    },
+   "18186153100425077": {
+    "caption_start": "Listing agreement. Can you walk away?\n\nPicture this: you are about to sign a listing agreement for your Mississauga home. Questions to ask f",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1925,
+     "ig_reels_video_view_total_time": 21184,
+     "likes": 0,
+     "reach": 11,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 13
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgVpDlTJQPR/",
+    "schedule_id": "d20261129-r2",
+    "scheduled_for": "2026-11-29T15:00:00-05:00",
+    "timestamp": "2026-11-29T20:02:30+0000"
+   },
    "18189393106424958": {
     "caption_start": "Older Mississauga home: money pit? Don't judge it by the year alone.\n\n1) Condition and upkeep matter, not just the year it was built. 2) Hav",
     "comments_count": 0,
@@ -17815,7 +20335,7 @@
      "total_interactions": 0,
      "views": 18
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Dfk_hihio_R/",
     "schedule_id": "d20261110-r3",
     "scheduled_for": "2026-11-10T17:30:00-05:00",
@@ -17850,16 +20370,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1700,
-     "ig_reels_video_view_total_time": 62923,
+     "ig_reels_avg_watch_time": 1719,
+     "ig_reels_video_view_total_time": 67067,
      "likes": 0,
-     "reach": 33,
+     "reach": 35,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 37
+     "views": 39
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df-5rrdAE4O/",
     "schedule_id": "d20261120-r3",
     "scheduled_for": "2026-11-20T19:00:00-05:00",
@@ -17881,7 +20401,7 @@
      "total_interactions": 2,
      "views": 27
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfzvSfpD3lN/",
     "schedule_id": "d20261116-r1",
     "scheduled_for": "2026-11-16T11:00:00-05:00",
@@ -17919,13 +20439,13 @@
      "follows": 0,
      "likes": 2,
      "profile_visits": 0,
-     "reach": 15,
+     "reach": 16,
      "saved": 0,
      "shares": 0,
      "total_interactions": 2,
-     "views": 27
+     "views": 28
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/Dfsmni9lkig/",
     "schedule_id": "d20261113-f1",
     "scheduled_for": "2026-11-13T16:30:00-05:00",
@@ -17938,16 +20458,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 3041,
-     "ig_reels_video_view_total_time": 170299,
+     "ig_reels_avg_watch_time": 2966,
+     "ig_reels_video_view_total_time": 172083,
      "likes": 0,
-     "reach": 49,
+     "reach": 50,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 55
+     "views": 57
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfyIbJCglzB/",
     "schedule_id": "d20261115-r4",
     "scheduled_for": "2026-11-15T20:00:00-05:00",
@@ -18012,7 +20532,7 @@
      "total_interactions": 0,
      "views": 39
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DftP7RIEbNw/",
     "schedule_id": "d20261113-r6",
     "scheduled_for": "2026-11-13T22:30:00-05:00",
@@ -18025,16 +20545,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 1635,
-     "ig_reels_video_view_total_time": 148797,
+     "ig_reels_avg_watch_time": 1624,
+     "ig_reels_video_view_total_time": 149458,
      "likes": 0,
      "reach": 87,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 92
+     "views": 93
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df59zdFFJ2J/",
     "schedule_id": "d20261118-r5",
     "scheduled_for": "2026-11-18T21:00:00-05:00",
@@ -18083,6 +20603,28 @@
     "schedule_id": "d20261104-r5",
     "scheduled_for": "2026-11-04T21:00:00-05:00",
     "timestamp": "2026-11-05T02:03:51+0000"
+   },
+   "18291507874295814": {
+    "caption_start": "Kitchener smoke alarm. Expired?\n\nQuick tip: the Government of Ontario's Fire Safety Guidebook says every home must have a working smoke alar",
+    "comments_count": 1,
+    "kind": "reel",
+    "like_count": 1,
+    "metrics": {
+     "comments": 1,
+     "ig_reels_avg_watch_time": 2498,
+     "ig_reels_video_view_total_time": 157410,
+     "likes": 1,
+     "reach": 61,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 2,
+     "views": 66
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgHAbtXgBPb/",
+    "schedule_id": "d20261123-r6",
+    "scheduled_for": "2026-11-23T22:30:00-05:00",
+    "timestamp": "2026-11-24T03:38:11+0000"
    },
    "18340291771272719": {
     "caption_start": "Moving day in Mississauga and nothing turns on? Do these four things first.\n\nMoving into your new Mississauga home? 1) Book hydro, water and",
@@ -18187,7 +20729,7 @@
      "total_interactions": 0,
      "views": 23
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfqJUdTkvD_/",
     "schedule_id": "d20261112-r3",
     "scheduled_for": "2026-11-12T17:30:00-05:00",
@@ -18215,6 +20757,28 @@
     "scheduled_for": "2026-11-04T11:30:00-05:00",
     "timestamp": "2026-11-04T16:34:39+0000"
    },
+   "18356292880268412": {
+    "caption_start": "Caledon showing. Check the bathroom?\n\nQuick tip: at your next Caledon showing, run the shower and the fan, then look for stains under the si",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1963,
+     "ig_reels_video_view_total_time": 9818,
+     "likes": 0,
+     "reach": 4,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 5
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgWc2IaPrul/",
+    "schedule_id": "d20261129-r6",
+    "scheduled_for": "2026-11-29T22:30:00-05:00",
+    "timestamp": "2026-11-30T03:35:03+0000"
+   },
    "18357108469168754": {
     "caption_start": "Before you buy a rural Caledon home, read this. 1) Ask for a recent water test, and test the well yourself. 2) Ask how old the well and sept",
     "comments_count": 0,
@@ -18236,6 +20800,28 @@
     "schedule_id": "d20261018-r1",
     "scheduled_for": "2026-10-18T12:00:00-04:00",
     "timestamp": "2026-10-18T16:01:06+0000"
+   },
+   "18357139969267221": {
+    "caption_start": "Bought first. Old home unsold?\n\nPicture this: you found your next home in Georgetown, but your current home has not sold yet. Questions to a",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 983,
+     "ig_reels_video_view_total_time": 1966,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 3
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgQgLVrBz5q/",
+    "schedule_id": "d20261127-r2",
+    "scheduled_for": "2026-11-27T15:00:00-05:00",
+    "timestamp": "2026-11-27T20:08:43+0000"
    },
    "18358635814169399": {
     "caption_start": "Cambridge closing: skip this step and the problem may be yours.\n\nBefore you close: 1) Book the walkthrough for right before closing. 2) Test",
@@ -18281,6 +20867,28 @@
     "scheduled_for": "2026-11-01T21:00:00-05:00",
     "timestamp": "2026-11-02T02:03:46+0000"
    },
+   "18374380768245290": {
+    "caption_start": "Georgetown December closing. Snowed in?\n\nA winter closing adds a few questions to ask early. 1) Closing near the holidays? Ask your lawyer a",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2403,
+     "ig_reels_video_view_total_time": 84137,
+     "likes": 0,
+     "reach": 32,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 35
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgK9ZDyRuei/",
+    "schedule_id": "d20261125-r1",
+    "scheduled_for": "2026-11-25T11:00:00-05:00",
+    "timestamp": "2026-11-25T16:28:32+0000"
+   },
    "18387376786233885": {
     "caption_start": "Brampton: $500K mortgage. What does an extra $200 a month do?\n\nExample only, computed with Canadian semi-annual compounding:\n1) $500,000 mor",
     "comments_count": 0,
@@ -18288,16 +20896,16 @@
     "like_count": 1,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2582,
-     "ig_reels_video_view_total_time": 296961,
+     "ig_reels_avg_watch_time": 2567,
+     "ig_reels_video_view_total_time": 297853,
      "likes": 1,
-     "reach": 113,
+     "reach": 114,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 122
+     "views": 123
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgBe0glgMb4/",
     "schedule_id": "d20261121-r3",
     "scheduled_for": "2026-11-21T19:00:00-05:00",
@@ -18330,16 +20938,16 @@
     "like_count": 1,
     "metrics": {
      "comments": 1,
-     "ig_reels_avg_watch_time": 1469,
-     "ig_reels_video_view_total_time": 155748,
+     "ig_reels_avg_watch_time": 1465,
+     "ig_reels_video_view_total_time": 156831,
      "likes": 1,
-     "reach": 103,
+     "reach": 104,
      "saved": 0,
      "shares": 0,
      "total_interactions": 2,
-     "views": 114
+     "views": 115
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgB2m3KgW2Z/",
     "schedule_id": "d20261121-r6",
     "scheduled_for": "2026-11-21T22:30:00-05:00",
@@ -18383,7 +20991,7 @@
      "total_interactions": 0,
      "views": 31
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df-eWlzgXc-/",
     "schedule_id": "d20261120-r2",
     "scheduled_for": "2026-11-20T15:00:00-05:00",
@@ -18438,16 +21046,16 @@
     "like_count": 0,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2082,
-     "ig_reels_video_view_total_time": 145775,
+     "ig_reels_avg_watch_time": 2052,
+     "ig_reels_video_view_total_time": 147809,
      "likes": 0,
-     "reach": 63,
+     "reach": 66,
      "saved": 0,
      "shares": 0,
      "total_interactions": 0,
-     "views": 73
+     "views": 76
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/Df8s0rxD9XP/",
     "schedule_id": "d20261119-r6",
     "scheduled_for": "2026-11-19T22:30:00-05:00",
@@ -18778,6 +21386,28 @@
     "scheduled_for": "2026-10-23T21:00:00-04:00",
     "timestamp": "2026-10-24T01:01:57+0000"
    },
+   "18581370148078909": {
+    "caption_start": "$10K card. Smaller mortgage?\n\nExample only, in Mississauga terms: you carry a $10,000 credit card balance and want to buy.\n1) CMHC's debt-se",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1339,
+     "ig_reels_video_view_total_time": 28133,
+     "likes": 0,
+     "reach": 21,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 20
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgTg-U7hFJN/",
+    "schedule_id": "d20261128-r3",
+    "scheduled_for": "2026-11-28T19:00:00-05:00",
+    "timestamp": "2026-11-29T00:13:29+0000"
+   },
    "18626617249014642": {
     "caption_start": "The down payment is not the only cheque you write. Save this closing cost checklist: land transfer tax, legal fees, title insurance, adjustm",
     "comments_count": 0,
@@ -18860,7 +21490,7 @@
      "total_interactions": 0,
      "views": 11
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DfoGwGugYzJ/",
     "schedule_id": "d20261111-r6",
     "scheduled_for": "2026-11-11T22:30:00-05:00",
@@ -18895,16 +21525,16 @@
     "like_count": 1,
     "metrics": {
      "comments": 0,
-     "ig_reels_avg_watch_time": 2021,
-     "ig_reels_video_view_total_time": 214244,
+     "ig_reels_avg_watch_time": 2013,
+     "ig_reels_video_view_total_time": 215415,
      "likes": 1,
-     "reach": 104,
+     "reach": 105,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
-     "views": 110
+     "views": 111
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/reel/DgAnpWxAsU_/",
     "schedule_id": "d20261121-r1",
     "scheduled_for": "2026-11-21T11:00:00-05:00",
@@ -18942,13 +21572,13 @@
      "follows": 0,
      "likes": 0,
      "profile_visits": 0,
-     "reach": 6,
+     "reach": 7,
      "saved": 0,
      "shares": 0,
      "total_interactions": 1,
      "views": 10
     },
-    "metrics_at": "2026-11-23T22:45:00+00:00",
+    "metrics_at": "2026-11-30T14:12:31+00:00",
     "permalink": "https://www.instagram.com/p/DfoBVGWkV7V/",
     "schedule_id": "d20261111-f2",
     "scheduled_for": "2026-11-11T21:45:00-05:00",
@@ -18974,8 +21604,30 @@
     "schedule_id": "d20261122-s1",
     "scheduled_for": "2026-11-22T12:30:00-05:00",
     "timestamp": "2026-11-22T17:42:51+0000"
+   },
+   "18654995722049229": {
+    "caption_start": "Missed mortgage payments: highest since 2013.\n\nEquifax Canada's Q3 2026 report (released November 24, 2026) says the national 90+ day mortga",
+    "comments_count": 0,
+    "kind": "reel",
+    "like_count": 0,
+    "metrics": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1151,
+     "ig_reels_video_view_total_time": 127801,
+     "likes": 0,
+     "reach": 107,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 117
+    },
+    "metrics_at": "2026-11-30T14:12:31+00:00",
+    "permalink": "https://www.instagram.com/reel/DgMAAXXuEJe/",
+    "schedule_id": "d20261125-r5",
+    "scheduled_for": "2026-11-25T21:00:00-05:00",
+    "timestamp": "2026-11-26T02:10:41+0000"
    }
   }
  },
- "updated_at": "2026-11-23T22:45:00+00:00"
+ "updated_at": "2026-11-30T14:12:31+00:00"
 }
