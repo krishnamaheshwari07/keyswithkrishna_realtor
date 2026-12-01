@@ -307,7 +307,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-11-30T19:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Etobicoke, year one. Mostly interest?\n\nExample only, in Etobicoke terms: a $700,000 home with 20% down.\n1) 20% x $700,000 = $140,000 down payment, leaving a $560,000 mortgage.\n2) Example rate 4.34%: the lowest advertised 5-year fixed rate on Ratehub.ca as of Nov 29, 2026, with a 25-year amortization and interest compounded semi-annually.\n3) Monthly mortgage: about $3,050, before property tax, heat and insurance.\n4) Over the first 12 months you pay about $36,598, and about $23,838 of that is interest. Only about $12,760 lowers what you owe.\nYour rate will differ and uninsured rates can be higher. Lenders set their own rules.\n\nPlanning a move in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSource: Ratehub.ca best 5-year fixed rates (4.34%, as of Nov 29, 2026), checked Nov 30, 2026. Calculations by Krishna Rander using the Canadian semi-annual compounding method.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #mortgagetips #keyswithkrishna",
@@ -437,7 +437,14 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-11-30/d20261130-r3-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-11-30/d20261130-r3-tt46371.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-11-30/d20261130-r3-yt46466.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-11-30/d20261130-r3-yt46466.mp4",
+    "ig_media_id": "18023461424953121",
+    "fb_thumb": "set",
+    "fb_id": "1171779052169257",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "Hd0Nlyegw84",
+    "yt_status": "UPLOADED_PUBLIC"
   },
   {
     "id": "d20261130-r4",
