@@ -269,7 +269,7 @@
     "type": "feed",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-01T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Halton Region: 2,485 homes for sale.\n\nTRREB's Market Watch for October 2026 shows Halton Region with 592 sales, an average selling price of $1,138,684 (median $953,750), 1,361 new listings and 2,485 active listings. Homes sold for an average of 96% of list price after an average of 34 listing days on market. One month is not a trend and every home is different, so ask your Realtor\u00ae for recent sold prices near you.\nSource: Toronto Regional Real Estate Board (TRREB), Market Watch, October 2026 (trreb.ca), checked Dec 1, 2026.\n\nBuying or selling in Halton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#haltonregion #gtarealestate #keyswithkrishna",
@@ -278,7 +278,10 @@
     "photo": "p229.jpg",
     "format": "market update",
     "hook_pattern": "3 number that demands explanation",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18079862447752561",
+    "fb_id": "122126962977311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261201-s2",
