@@ -681,7 +681,7 @@
     "type": "feed",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-11-30T21:45:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "A bigger Caledon house. Better life?\n\nMemories are made by what you do in a home, not by the stuff in it. Before you fall for the extra square footage, ask how your family will actually use each room, and what the extra space may cost you each month. Buy for the life you want to live, and your Realtor\u00ae can help you work out what that looks like in Caledon. This is something to think about, not a rule: every family is different.\n\nHouse hunting in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #homebuyingtips #keyswithkrishna",
@@ -692,7 +692,10 @@
     "hook_pattern": "4 direct address with a stake",
     "audience": "buyer",
     "series": "timeless",
-    "idea": 10
+    "idea": 10,
+    "ig_media_id": "17995043060863199",
+    "fb_id": "122126896827311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261130-r6",
