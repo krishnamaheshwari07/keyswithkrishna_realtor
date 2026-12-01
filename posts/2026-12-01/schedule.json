@@ -1,0 +1,658 @@
+[
+ {
+  "id": "d20261201-r1",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Milton keys. Who else has one?\n\nPicture this: closing day in Milton, keys in hand. Ideas for move-in day: 1) Change the locks, because you can't know who else holds copies of the old keys. 2) Test every smoke and carbon monoxide alarm and replace weak batteries. 3) Photograph every room and your meter readings, for your own records. 4) Confirm your home insurance and utilities start on closing day. These are planning ideas, not rules, and every closing is different. Ask your lawyer about your own closing.\n\nBuying in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-01/d20261201-r1-frames/f01.png",
+    "say": "Milton keys. Who else has one?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r1-frames/f02.png",
+    "say": "First, change the locks the day you get your keys, since you can't know who else holds copies.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r1-frames/f03.png",
+    "say": "Now the twist. Next, test every smoke and carbon monoxide alarm, and swap out any weak batteries.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r1-frames/f04.png",
+    "say": "Then, photograph every room and your meter readings on move-in day, for your own records.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r1-frames/f05.png",
+    "say": "Finally, confirm your home insurance and utilities start on closing day.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Milton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "MILTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Milton keys. *Who else has one?",
+     "kick": "BEFORE MOVE-IN",
+     "prop": "keys"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "keys",
+     "text": "Change the locks the day you get your keys.",
+     "short": "Change locks"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Test every smoke and carbon monoxide alarm. Replace weak batteries.",
+     "short": "Test alarms"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "search",
+     "text": "Photograph every room and your meter readings on move-in day.",
+     "short": "Photos, readings"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "shield",
+     "text": "Confirm your home insurance and utilities start on closing day.",
+     "short": "Insurance on",
+     "note": "Planning ideas. Ask your lawyer about your own closing."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Milton buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "unease about strangers holding keys, relief from a short list",
+  "share_reason": "a friend closing in the next few weeks",
+  "format": "step-by-step (move-in day)",
+  "hook_pattern": "7 specific scene cold open",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261201-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Renovate before you list? Wait.\n\nNew Reel on my page this afternoon: questions Oakville sellers can ask before spending on a renovation.\n\nSelling? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#sellingyourhome #oakvillerealestate #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-s1.mp4",
+  "brand_corner": "photo",
+  "photo": "p231.jpg",
+  "format": "reel-teaser",
+  "hook_pattern": "7 scene (teases today's Reel)",
+  "audience": "seller"
+ },
+ {
+  "id": "d20261201-r2",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T15:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Oakville reno before selling. Worth it?\n\nSay you're selling in Oakville and thinking about a renovation first. Questions to ask: 1) Ask your Realtor® which recent sales near you look like your home. 2) Get written quotes before you spend anything. 3) Ask whether safety items and obvious repairs should come before any big renovation. 4) Remember a renovation may not return what it costs, so ask before you start. These are planning questions, not rules, and results vary by home.\n\nWant the full step-by-step list? Comment CHECKLIST for my free seller checklist.\n\nGeneral information only. Not legal, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #sellingyourhome #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-01/d20261201-r2-frames/f01.png",
+    "say": "Oakville reno before selling. Worth it?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r2-frames/f02.png",
+    "say": "First, ask your Realtor which recent sales near you look like your home.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r2-frames/f03.png",
+    "say": "Now the twist. Next, get written quotes first, so you know what each project costs before you start.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r2-frames/f04.png",
+    "say": "Then, ask whether safety items and obvious repairs should come before any big renovation.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r2-frames/f05.png",
+    "say": "Finally, remember a renovation may not return what it costs, so ask before you start.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r2-frames/f06.png",
+    "say": "Like, comment and share this with someone selling in Oakville. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "SELLER TIPS",
+   "area": "OAKVILLE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Oakville reno before selling. *Worth it?",
+     "kick": "ASK FIRST",
+     "prop": "house"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "search",
+     "text": "Ask your Realtor® which recent Oakville sales look like your home.",
+     "short": "Compare sales"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Get written quotes before you spend a dollar on any project.",
+     "short": "Get quotes"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Ask if safety items and obvious repairs should come before big renovations.",
+     "short": "Fix the basics"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "house",
+     "text": "A renovation may not return what it costs. Ask before you start.",
+     "short": "No promises",
+     "note": "Planning questions, not advice. Results vary by home."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Oakville seller",
+     "fine": "General information only. Not legal, tax or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "worry about wasting money before a sale",
+  "share_reason": "a neighbour planning to sell",
+  "format": "questions to ask (renovating before you sell)",
+  "hook_pattern": "2 cost of a mistake + open question",
+  "audience": "seller",
+  "trial": true
+ },
+ {
+  "id": "d20261201-f1",
+  "type": "feed",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Halton Region: 2,485 homes for sale.\n\nTRREB's Market Watch for October 2026 shows Halton Region with 592 sales, an average selling price of $1,138,684 (median $953,750), 1,361 new listings and 2,485 active listings. Homes sold for an average of 96% of list price after an average of 34 listing days on market. One month is not a trend and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: Toronto Regional Real Estate Board (TRREB), Market Watch, October 2026 (trreb.ca), checked Dec 1, 2026.\n\nBuying or selling in Halton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#haltonregion #gtarealestate #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-f1.png",
+  "brand_corner": "photo",
+  "photo": "p229.jpg",
+  "format": "market update",
+  "hook_pattern": "3 number that demands explanation",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261201-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "A $600K mortgage. Total interest?\n\nNew Reel on my page tonight: what an example mortgage adds up to over 25 years, worked out step by step. Take a guess first.\n\nPlanning a move? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-s2.mp4",
+  "brand_corner": "photo",
+  "photo": "p232.jpg",
+  "format": "reel-teaser",
+  "hook_pattern": "11 interactive guess (teases today's Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261201-r3",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "$600K mortgage. What's the real cost?\n\nExample only, in Mississauga terms: a $750,000 home with 20% down.\n1) 20% x $750,000 = $150,000 down payment, leaving a $600,000 mortgage.\n2) Example rate 4.34%: the lowest advertised 5-year fixed rate on Ratehub.ca as of Dec 1, 2026, with a 25-year amortization and interest compounded semi-annually.\n3) Monthly mortgage: about $3,268, before property tax, heat and insurance.\n4) Over 25 years (300 monthly mortgages) you pay about $980,303 in total, which is about $380,303 of interest on top of the $600,000 borrowed.\nThis assumes 4.34% for all 25 years. In real life you renew every few years, so your rate and total will differ. Lenders set their own rules.\n\nPlanning a move in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSource: Ratehub.ca best 5-year fixed rates (4.34%, as of Dec 1, 2026), checked Dec 1, 2026. Calculations by Krishna Rander using the Canadian semi-annual compounding method.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-01/d20261201-r3-frames/f01.png",
+    "say": "Six hundred thousand dollar mortgage. Real cost?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r3-frames/f02.png",
+    "say": "First, say you're buying a seven hundred fifty thousand dollar home in Mississauga.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r3-frames/f03.png",
+    "say": "Next, with twenty percent down, you borrow six hundred thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r3-frames/f04.png",
+    "say": "Then, at four point three four percent over twenty-five years, that's about three thousand, two hundred sixty-eight dollars a month.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r3-frames/f05.png",
+    "say": "Now the twist. Finally, over twenty-five years you pay about nine hundred eighty thousand, three hundred three dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r3-frames/f06.png",
+    "say": "So the interest alone is about three hundred eighty thousand dollars, if the rate never changed.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r3-frames/f07.png",
+    "say": "Like, comment and share this with someone buying in Mississauga. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "MONEY MATH",
+   "area": "MISSISSAUGA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "$600K mortgage. What's the *real cost?",
+     "kick": "OVER 25 YEARS",
+     "prop": "calculator"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Example home price",
+     "value": "$750,000",
+     "formula": "example price only",
+     "running": "$750,000 home"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 4,
+     "prop": "piggy",
+     "text": "Mortgage after 20% down",
+     "value": "$600,000",
+     "formula": "$750,000 - $150,000 down",
+     "running": "$600,000 to borrow"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 4,
+     "prop": "chart",
+     "text": "Monthly mortgage, about",
+     "value": "$3,268",
+     "formula": "4.34% fixed, 25 years",
+     "running": "$3,268 a month"
+    },
+    {
+     "kind": "calc",
+     "n": 4,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Paid over 25 years",
+     "value": "$980,303",
+     "formula": "300 monthly mortgages, exact schedule",
+     "running": "$980,303 in total"
+    },
+    {
+     "kind": "total",
+     "text": "Interest alone, about",
+     "value": "$380,303",
+     "sub": "About 63% on top of the $600,000 you borrowed.",
+     "note": "Example only: $750,000 home, 20% down, $600,000 mortgage, 4.34% fixed for all 25 years, interest compounded semi-annually, totals from the payment schedule. In real life you renew every few years, so your rate and total will differ. Source: Ratehub.ca lowest advertised 5-year fixed (as of Dec 1, 2026). Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Mississauga buyer",
+     "fine": "Example only. Not mortgage, tax or legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "shock at the total interest over 25 years",
+  "share_reason": "a friend about to sign a mortgage",
+  "format": "money-math (everyday, total cost of a 25-year mortgage)",
+  "hook_pattern": "3 number that demands explanation",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261201-r4",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Waterloo offer. One signature. Binding?\n\nAn accepted agreement of purchase and sale is generally a legally binding contract, which is why the details matter. Ideas before you sign: 1) List exactly what's included, like appliances, fixtures and anything you were promised, so it is in the agreement. 2) Ask your Realtor® to explain every condition and every deadline. 3) Ask your lender whether your financing still works at this exact price. 4) Know your deposit amount and exactly when it's due. These are planning ideas, not rules, and every agreement is different. Ask your lawyer about your own agreement.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#waterlooregion #kitchenerwaterloo #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-01/d20261201-r4-frames/f01.png",
+    "say": "Waterloo offer. One signature. Binding?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r4-frames/f02.png",
+    "say": "First, list exactly what's included, like appliances, fixtures and anything you were promised, so it's in the agreement.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r4-frames/f03.png",
+    "say": "Now the twist. Next, ask your Realtor to explain every condition and every deadline before you sign.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r4-frames/f04.png",
+    "say": "Then, ask your lender whether your financing still works at this exact price.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r4-frames/f05.png",
+    "say": "Finally, know your deposit amount and exactly when it's due.",
+    "min": 4.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r4-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Waterloo. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "WATERLOO",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Waterloo offer. One signature. *Binding?",
+     "kick": "BEFORE YOU SIGN",
+     "prop": "handshake"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "search",
+     "text": "List what's included: appliances, fixtures, anything you were promised.",
+     "short": "What's included"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Ask your Realtor® to explain every condition and its deadline.",
+     "short": "Conditions"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "mortgage",
+     "text": "Ask your lender if your financing still works at this exact price.",
+     "short": "Lender check"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Know your deposit amount and when it's due.",
+     "short": "Deposit",
+     "note": "Planning ideas. The terms and dates in your agreement rule."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Waterloo buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a binding mistake, relief from a pre-signing checklist",
+  "share_reason": "the partner you're buying with",
+  "format": "step-by-step (before you sign an offer)",
+  "hook_pattern": "6 tease + reveal",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261201-r5",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Brampton first home. $4,000 unclaimed?\n\nOntario's land transfer tax refund for first-time home buyers is up to $4,000 on eligible purchases (per ontario.ca). Things to know: 1) You generally must never have owned an eligible home anywhere in the world, and you must be a Canadian citizen or permanent resident. 2) If a co-buyer has owned before, your refund may be reduced in proportion to their interest. 3) You must move in within nine months of the transfer. 4) Ask your lawyer to claim the refund for you. If it was missed, you may be able to apply within 18 months of registration. Eligibility rules apply, so confirm yours with your lawyer.\n\nBuying your first home in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal, tax or mortgage advice.\nSource: Ontario Ministry of Finance, Land Transfer Tax Refunds for First-Time Homebuyers (ontario.ca), checked Dec 1, 2026.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #firsttimehomebuyer #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-01/d20261201-r5-frames/f01.png",
+    "say": "Brampton first home. Four thousand dollars unclaimed?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r5-frames/f02.png",
+    "say": "First, never owned a home anywhere in the world? You may qualify for up to four thousand dollars.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r5-frames/f03.png",
+    "say": "Now the twist. Next, buying with someone who owned before? Your refund may shrink.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r5-frames/f04.png",
+    "say": "Then, move in within nine months of closing.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r5-frames/f05.png",
+    "say": "Finally, ask your lawyer to claim it. Missed it? You may apply within eighteen months.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r5-frames/f06.png",
+    "say": "Like, comment and share this with a first-time buyer in Brampton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "FIRST-TIME BUYER",
+   "area": "BRAMPTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Brampton first home. *$4,000 unclaimed?",
+     "kick": "ONTARIO REFUND",
+     "prop": "piggy"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "house",
+     "text": "Never owned a home anywhere in the world? You may qualify.",
+     "short": "Who qualifies",
+     "note": "Source: ontario.ca, checked Dec 1, 2026. Eligibility rules apply."
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "handshake",
+     "text": "Buying with someone who owned before? Your refund may shrink.",
+     "short": "Co-buyer rule"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "keys",
+     "text": "You must move in within nine months of closing.",
+     "short": "Move in"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Ask your lawyer to claim it. Missed it? You may apply within 18 months.",
+     "short": "Claim it",
+     "note": "Rules apply. Ask your lawyer about your own purchase."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a first-time buyer",
+     "fine": "General information only. Not legal, tax or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of leaving money on the table, relief from clear rules",
+  "share_reason": "a friend buying their first home",
+  "format": "myth vs fact (Ontario first-time buyer land transfer tax refund)",
+  "hook_pattern": "2 cost of a mistake (sourced figure)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261201-f2",
+  "type": "feed",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T21:45:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Pre-approved. Georgetown. Still denied?\n\nA mortgage pre-approval is not a final approval. Before closing, a lender may check your income, your credit and the home itself again, so ask your lender what could change the answer and how long your rate is held (for example 90 or 120 days). Georgetown buyers: ask these questions before you write an offer. This is something to ask, not a rule: every lender is different.\n\nHouse hunting in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-f2.png",
+  "brand_corner": "photo",
+  "photo": "p230.jpg",
+  "format": "educational (pre-approval limits)",
+  "hook_pattern": "6 tease + reveal",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261201-r6",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-01T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Etobicoke home. Hidden monthly bill?\n\nQuick tip: before you make an offer on an Etobicoke home, ask for last year's heating and hydro bills, so you know what to expect each month. Bills vary by household, so treat them as a guide. This is a question to ask, not a rule: every home is different.\n\nHouse hunting in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r6.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-01/d20261201-r6-frames/f01.png",
+    "say": "Etobicoke home. Hidden monthly bill?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r6-frames/f02.png",
+    "say": "Quick tip: before you make an offer on an Etobicoke home, ask for last year's heating and hydro bills, so you know what to expect each month.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-01/d20261201-r6-frames/f03.png",
+    "say": "Like, comment and share this with someone touring homes. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "QUICK TIP",
+   "area": "ETOBICOKE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Etobicoke home. *Hidden monthly bill?",
+     "kick": "10-SECOND CEHCK",
+     "prop": "calculator"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "calculator",
+     "text": "Ask for last year's heating and hydro bills before you offer.",
+     "short": "Ask for bills",
+     "note": "A question to ask, not a rule. Bills vary by household."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with someone touring homes",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "relief from spotting a hidden cost early",
+  "share_reason": "a friend touring homes this weekend",
+  "format": "quick-tip (heating and hydro bills)",
+  "hook_pattern": "4 direct address",
+  "audience": "buyer",
+  "series": "honest-mistake",
+  "mistake": "gold sticker reads '10-SECOND CEHCK' (C and H swapped) on the hook frame"
+ }
+]
