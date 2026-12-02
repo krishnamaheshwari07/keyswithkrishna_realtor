@@ -307,7 +307,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-01T19:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "$600K mortgage. What's the real cost?\n\nExample only, in Mississauga terms: a $750,000 home with 20% down.\n1) 20% x $750,000 = $150,000 down payment, leaving a $600,000 mortgage.\n2) Example rate 4.34%: the lowest advertised 5-year fixed rate on Ratehub.ca as of Dec 1, 2026, with a 25-year amortization and interest compounded semi-annually.\n3) Monthly mortgage: about $3,268, before property tax, heat and insurance.\n4) Over 25 years (300 monthly mortgages) you pay about $980,303 in total, which is about $380,303 of interest on top of the $600,000 borrowed.\nThis assumes 4.34% for all 25 years. In real life you renew every few years, so your rate and total will differ. Lenders set their own rules.\n\nPlanning a move in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSource: Ratehub.ca best 5-year fixed rates (4.34%, as of Dec 1, 2026), checked Dec 1, 2026. Calculations by Krishna Rander using the Canadian semi-annual compounding method.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #mortgagetips #keyswithkrishna",
@@ -437,7 +437,14 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r3-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r3-tt30035.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r3-yt30164.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r3-yt30164.mp4",
+    "ig_media_id": "18364724596218522",
+    "fb_thumb": "set",
+    "fb_id": "2126526481333338",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "DKCeOrQG2Nc",
+    "yt_status": "UPLOADED_PUBLIC"
   },
   {
     "id": "d20261201-r4",
