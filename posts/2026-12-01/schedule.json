@@ -715,7 +715,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-01T22:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Etobicoke home. Hidden monthly bill?\n\nQuick tip: before you make an offer on an Etobicoke home, ask for last year's heating and hydro bills, so you know what to expect each month. Bills vary by household, so treat them as a guide. This is a question to ask, not a rule: every home is different.\n\nHouse hunting in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #homebuyingtips #keyswithkrishna",
@@ -783,6 +783,13 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r6-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r6-tt31595.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r6-yt31654.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-01/d20261201-r6-yt31654.mp4",
+    "ig_media_id": "18089606909549400",
+    "fb_thumb": "set",
+    "fb_id": "2549566795552239",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "VXomgb26OdI",
+    "yt_status": "UPLOADED_PUBLIC"
   }
 ]
