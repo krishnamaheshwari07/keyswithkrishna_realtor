@@ -140,7 +140,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-03T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "$500K renewal. Monthly jump?\n\nNew Reel on my page tonight: what an example $500,000 mortgage could cost each month after a renewal, worked out step by step. Take a guess first.\n\nRenewing soon? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #mortgagetips #keyswithkrishna",
@@ -149,7 +149,10 @@
     "photo": "p240.jpg",
     "format": "reel-teaser",
     "hook_pattern": "11 interactive guess (teases tonight's Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18125154092094376",
+    "fb_id": "2374513603301142",
+    "fb_status": "posted"
   },
   {
     "id": "d20261203-f1",
