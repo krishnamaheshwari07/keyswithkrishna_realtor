@@ -1,0 +1,536 @@
+[
+ {
+  "id": "d20261203-r1",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-03T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Mississauga condo. Pay before you own?\n\nBuying a new condo in Mississauga? Before the unit is registered you may be in interim occupancy. What to know: 1) You pay the builder a monthly interim occupancy fee, whether you move in or not. 2) It is built from interest on your unpaid balance, estimated municipal taxes and projected condo (common expense) fees. 3) Tarion says these fees are not credited toward your final purchase price. 4) You do not own the unit until the condo is registered; interim occupancy can last from a few weeks to a year or more. 5) Tarion says your warranty starts when interim occupancy begins, so register for MyHome early. Your agreement and your lawyer's advice rule for your own purchase.\nSources: Tarion (What to expect if you have interim occupancy of your condominium unit) and Condo Authority of Ontario (pre-construction condos), checked Dec 3, 2026.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #newcondo #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-03/d20261203-r1-frames/f01.png",
+    "say": "Mississauga new condo. Pay before you own?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r1-frames/f02.png",
+    "say": "First, once interim occupancy starts, you pay the builder a monthly fee, whether you move in or not.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r1-frames/f03.png",
+    "say": "Next, that fee is built from interest on your unpaid balance, plus estimated property tax and condo fees.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r1-frames/f04.png",
+    "say": "Now the twist. Then, those fees aren't credited toward your final price, according to Tarion.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r1-frames/f05.png",
+    "say": "After that, you don't own the unit until the condo is registered, which can take from a few weeks to a year or more.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r1-frames/f06.png",
+    "say": "Finally, your Tarion warranty starts when interim occupancy begins, so register for MyHome early.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r1-frames/f07.png",
+    "say": "Like, comment and share this with someone buying a new condo in Mississauga. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "MISSISSAUGA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Mississauga condo. *Pay before you own?",
+     "kick": "BEFORE YOU OWN",
+     "prop": "keys"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 5,
+     "prop": "calendar",
+     "text": "Interim occupancy starts: you pay the builder monthly, moving in or not.",
+     "short": "Monthly fee"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 5,
+     "prop": "calculator",
+     "text": "It's built from interest on your unpaid balance, estimated tax and condo fees.",
+     "short": "What it's made of"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 5,
+     "prop": "cheque",
+     "text": "Those fees aren't credited toward your final price, per Tarion.",
+     "short": "Not credited",
+     "note": "Source: Tarion and Condo Authority of Ontario, checked Dec 3, 2026."
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 5,
+     "prop": "house",
+     "text": "Ownership waits for registration, from a few weeks to a year or more.",
+     "short": "You don't own yet"
+    },
+    {
+     "kind": "point",
+     "n": 5,
+     "of": 5,
+     "prop": "shield",
+     "text": "Your Tarion warranty starts when interim occupancy does. Register for MyHome early.",
+     "short": "Warranty clock"
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a condo buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise at fees before ownership, relief from a short list",
+  "share_reason": "a friend buying a new condo",
+  "format": "step-by-step (new condo, interim occupancy)",
+  "hook_pattern": "2 cost of a mistake (no figure)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261203-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-03T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "$500K renewal. Monthly jump?\n\nNew Reel on my page tonight: what an example $500,000 mortgage could cost each month after a renewal, worked out step by step. Take a guess first.\n\nRenewing soon? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-s1.mp4",
+  "brand_corner": "photo",
+  "photo": "p240.jpg",
+  "format": "reel-teaser",
+  "hook_pattern": "11 interactive guess (teases tonight's Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261203-f1",
+  "type": "feed",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-03T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Brampton: 1,617 homes. 435 sold.\n\nTRREB's Market Watch for October 2026 shows Brampton with 435 sales, an average selling price of $825,183 (median $800,000), 960 new listings and 1,617 active listings. Homes sold for an average of 98% of list price after an average of 30 listing days on market. One month is not a trend and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: Toronto Regional Real Estate Board (TRREB), Market Watch, October 2026 (trreb.ca), checked Dec 3, 2026.\n\nBuying or selling in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #gtarealestate #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-f1.png",
+  "brand_corner": "photo",
+  "photo": "p239.jpg",
+  "format": "market update",
+  "hook_pattern": "3 number that demands explanation",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261203-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-03T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Inspection report in hand? Wait.\n\nNew Reel on my page tonight: four ideas for what to do with your home inspection report before your condition deadline.\n\nBuying? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #homeinspection #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-s2.mp4",
+  "brand_corner": "photo",
+  "photo": "p241.jpg",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261203-r2",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-03T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "$500K renewal. Monthly mortgage jumps?\n\nExample only, in Etobicoke terms: a $500,000 mortgage balance renewing with 20 years left.\n1) Example old rate 2.25% (an assumption, not a quote): about $2,587 a month.\n2) Example new rate 4.34%: the lowest advertised 5-year fixed rate on Ratehub.ca as of Dec 2, 2026 (checked Dec 3, 2026): about $3,110 a month.\n3) The difference: $3,110 - $2,587 = $523 more every month, about $6,276 more a year.\nCanadian fixed-rate maths (interest compounded semi-annually), figures rounded to the dollar, before property tax, heat and insurance. Your renewal rate and balance will differ, and lenders set their own rates and rules.\n\nRenewing soon? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSource: Ratehub.ca best 5-year fixed rates (4.34%, as of Dec 2, 2026). Calculations by Krishna Rander.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-03/d20261203-r2-frames/f01.png",
+    "say": "Etobicoke, five hundred thousand renewal. Monthly mortgage jumps?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r2-frames/f02.png",
+    "say": "First, say you're renewing five hundred thousand dollars in Etobicoke, with twenty years left.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r2-frames/f03.png",
+    "say": "Next, at an example old rate of two point two five percent, that's about two thousand, five hundred eighty-seven dollars a month.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r2-frames/f04.png",
+    "say": "Now the twist. Finally, at four point three four percent, that same mortgage is about three thousand, one hundred ten dollars a month.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r2-frames/f05.png",
+    "say": "So that's about five hundred twenty-three dollars more every month, roughly six thousand, two hundred seventy-six dollars a year.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r2-frames/f06.png",
+    "say": "Like, comment and share this with someone renewing their mortgage. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "MONEY MATH",
+   "area": "ETOBICOKE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "$500K renewal. Monthly mortgage *jumps?",
+     "kick": "RENEWAL SHOCK",
+     "prop": "calculator"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 3,
+     "prop": "calculator",
+     "text": "Balance at renewal",
+     "value": "$500,000",
+     "formula": "example only, 20 years left",
+     "running": "$500,000 to renew"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 3,
+     "prop": "mortgage",
+     "text": "Monthly mortgage at 2.25%",
+     "value": "$2,587",
+     "formula": "example old rate, fixed",
+     "running": "$2,587 a month"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 3,
+     "prop": "chart",
+     "text": "Monthly mortgage at 4.34%",
+     "value": "$3,110",
+     "formula": "4.34% fixed, 20 years",
+     "running": "$3,110 a month"
+    },
+    {
+     "kind": "total",
+     "text": "More every month, about",
+     "value": "$523",
+     "sub": "$3,110 - $2,587. About $6,276 more a year.",
+     "note": "Example only: $500,000 balance, 20 years left, 2.25% example old rate vs 4.34% (lowest advertised 5-year fixed, Ratehub.ca, as of Dec 2, 2026), interest compounded semi-annually, rounded to the dollar. Your renewal rate and balance will differ. Source: Ratehub.ca. Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a renewing owner",
+     "fine": "Example only. Not mortgage, tax or legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise at the renewal jump",
+  "share_reason": "a friend renewing next year",
+  "format": "money-math (everyday, renewal jump on a $500K mortgage)",
+  "hook_pattern": "3 number that demands explanation",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261203-r3",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-03T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Georgetown inspection report. Panic or negotiate?\n\nThe inspection report is in and the condition deadline is ticking. Ideas for your next steps: 1) Sort every finding into urgent, soon or cosmetic. 2) Ask the inspector which items need a specialist, like an electrician or roofer. 3) Get a written quote for the big items before your condition deadline. 4) Ask your Realtor® what options your conditions give you. These are planning ideas, not rules; the terms and dates in your agreement rule.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #homeinspection #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-03/d20261203-r3-frames/f01.png",
+    "say": "Georgetown inspection report. Panic or negotiate?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r3-frames/f02.png",
+    "say": "First, sort every finding in the report into urgent, soon or cosmetic.",
+    "min": 3.75
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r3-frames/f03.png",
+    "say": "Next, ask the inspector which items need a specialist, like an electrician or a roofer.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r3-frames/f04.png",
+    "say": "Now the twist. Then, get a written quote for the big items before your condition deadline passes.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r3-frames/f05.png",
+    "say": "Finally, ask your Realtor what options your conditions give you, before the deadline.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r3-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Georgetown. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "GEORGETOWN",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Georgetown inspection report. *Panic or negotiate?",
+     "kick": "BEFORE CONDITIONS END",
+     "prop": "clipboard"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Sort every finding: urgent, soon or cosmetic.",
+     "short": "Sort the findings"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "search",
+     "text": "Ask which items need a specialist, like an electrician or roofer.",
+     "short": "Ask for specialists"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Get a written quote for big items before your condition deadline.",
+     "short": "Get written quotes"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "handshake",
+     "text": "Ask your Realtor® what options your conditions give you.",
+     "short": "Know your options",
+     "note": "Planning ideas. Your agreement's terms and dates rule."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Georgetown buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of what the report found, relief from a plan",
+  "share_reason": "the partner you're buying with",
+  "format": "step-by-step (after the home inspection report)",
+  "hook_pattern": "4 direct address with a stake",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261203-r4",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-03T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Kitchener bidding war. Offer exposed?\n\nCompeting offers on a Kitchener home? What RECO tells buyers: 1) Once you have submitted a written offer, the seller's real estate agent must tell you the number of competing offers. 2) Don't expect the price of other offers to be shared; sellers decide what, if anything, is shared. 3) The content of your own offer might be shared with other buyers, and your Realtor® can tell you the steps to avoid that. 4) Pre-qualifying for a mortgage does not replace a financing condition, and skipping a home inspection is a significant risk. Ask your Realtor® about your own situation.\nSource: RECO (Competing offers, information for buyers), checked Dec 3, 2026.\n\nBuying in Kitchener or Waterloo? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerrealestate #waterlooregion #biddingwar #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-03/d20261203-r4-frames/f01.png",
+    "say": "Kitchener bidding war. Who sees your offer?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r4-frames/f02.png",
+    "say": "First, once you've submitted a written offer, the seller's real estate agent must tell you how many competing offers there are.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r4-frames/f03.png",
+    "say": "Next, don't expect to see the other offers' prices, because sellers decide what, if anything, gets shared.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r4-frames/f04.png",
+    "say": "Now the twist. Then, your own offer might be shared with other buyers, so ask your Realtor how to avoid that.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r4-frames/f05.png",
+    "say": "Finally, remember pre-qualifying doesn't replace a financing condition, and skipping an inspection is a significant risk.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r4-frames/f06.png",
+    "say": "Like, comment and share this with someone bidding in Kitchener. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "KITCHENER",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Kitchener bidding war. *Offer exposed?",
+     "kick": "KNOW THE RULES",
+     "prop": "handshake"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "search",
+     "text": "After a written offer, the seller's side must tell you how many offers compete.",
+     "short": "Count of offers",
+     "note": "Source: RECO, checked Dec 3, 2026."
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Don't expect other offers' prices to be shared. Sellers decide.",
+     "short": "Prices stay private"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "shield",
+     "text": "Your offer might be shared with other buyers. Ask your Realtor® about avoiding that.",
+     "short": "Your offer, shown?"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Pre-qualifying doesn't replace a financing condition. Skipping an inspection is a significant risk.",
+     "short": "Keep protections",
+     "note": "Planning ideas. Ask your Realtor® about your own offer."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Kitchener buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of losing a bidding war, relief from clear rules",
+  "share_reason": "a friend about to make an offer",
+  "format": "step-by-step (bidding war, RECO guidance for buyers)",
+  "hook_pattern": "6 tease + reveal",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261203-r5",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-03T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Caledon home. Insurance surprise?\n\nQuick tip: before you waive conditions on a Caledon home, get an insurance quote for the exact address. Things like the distance to a fire hall can matter, and insurers decide for themselves. This is a question to ask your insurance broker, not advice.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #homeinsurance #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-03/d20261203-r5-frames/f01.png",
+    "say": "Caledon home. Insurance surprise?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r5-frames/f02.png",
+    "say": "Quick tip: before you waive conditions on a Caledon home, get an insurance quote for the exact address, since distance to a fire hall can matter.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-03/d20261203-r5-frames/f03.png",
+    "say": "Like, comment and share this with someone buying in Caledon. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "QUICK TIP",
+   "area": "CALEDON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Caledon home. Insurance *surprise?",
+     "kick": "ASK BEFORE OFFER",
+     "prop": "shield"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "shield",
+     "text": "Get an insurance quote on the exact address. Distance to a fire hall can matter.",
+     "short": "Quote first",
+     "note": "A question to ask your insurance broker, not advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Caledon buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "relief from spotting a hidden cost early",
+  "share_reason": "a friend looking at rural homes",
+  "format": "quick-tip (home insurance quote before waiving conditions)",
+  "hook_pattern": "10 too-honest call-out",
+  "audience": "buyer"
+ }
+]
