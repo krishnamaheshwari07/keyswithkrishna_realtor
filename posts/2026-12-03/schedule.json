@@ -570,7 +570,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-03T22:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Caledon home. Insurance surprise?\n\nQuick tip: before you waive conditions on a Caledon home, get an insurance quote for the exact address. Things like the distance to a fire hall can matter, and insurers decide for themselves. This is a question to ask your insurance broker, not advice.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #homeinsurance #keyswithkrishna",
@@ -636,6 +636,13 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r5-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r5-tt3490.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r5-yt3535.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-03/d20261203-r5-yt3535.mp4",
+    "ig_media_id": "17991118839107880",
+    "fb_thumb": "set",
+    "fb_id": "1710348477295205",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "MffUxbgNcic",
+    "yt_status": "UPLOADED_PUBLIC"
   }
 ]
