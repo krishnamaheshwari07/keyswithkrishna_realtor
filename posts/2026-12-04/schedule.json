@@ -141,7 +141,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-04T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Basement rent. Real mortgage?\n\nNew Reel on my page tonight: what an example $900,000 Brampton home could cost each month once an example legal basement rent is counted, worked out step by step.\n\nThinking about a home with a basement unit? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #mortgagetips #keyswithkrishna",
@@ -150,7 +150,10 @@
     "photo": "p248.jpg",
     "format": "reel-teaser",
     "hook_pattern": "3 number that demands explanation (teases tonight's Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18204458188339792",
+    "fb_id": "1631649934777637",
+    "fb_status": "posted"
   },
   {
     "id": "d20261204-f1",
