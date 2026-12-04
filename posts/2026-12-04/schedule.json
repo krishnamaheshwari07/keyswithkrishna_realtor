@@ -1,551 +1,620 @@
 [
- {
-  "id": "d20261204-r1",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-04T11:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Milton first-time buyer. Dec. 31 matters.\n\nSaving for a first home in Milton? What the Canada Revenue Agency says about the First Home Savings Account (FHSA): 1) In the first year you open an FHSA, your participation room is $8,000. 2) The lifetime FHSA limit is $40,000. 3) Contributions are generally deductible and can reduce your tax. 4) Unlike an RRSP, contributions made in the first 60 days of the year cannot be deducted on the previous year's return, so only contributions made by Dec 31 count for the 2026 return. 5) A qualifying withdrawal to buy a first home is tax-free if you meet the conditions: you must be a first-time home buyer, have a written agreement to buy or build, and intend to live there within a year. Eligibility rules apply.\nSource: Canada Revenue Agency, First Home Savings Account pages (canada.ca), checked Dec 4, 2026.\n\nSaving for a first home? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #fhsa #firsttimebuyer #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r1.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-04/d20261204-r1-frames/f01.png",
-    "say": "Milton first-time buyer. December thirty-first matters.",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r1-frames/f02.png",
-    "say": "First, open a First Home Savings Account. In your first year, your room is eight thousand dollars.",
-    "min": 4.0
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r1-frames/f03.png",
-    "say": "Next, across all your accounts, the lifetime limit is forty thousand dollars.",
-    "min": 3.5
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r1-frames/f04.png",
-    "say": "Then, your contributions are generally deductible, which can lower the tax you owe.",
-    "min": 4.25
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r1-frames/f05.png",
-    "say": "Now the twist. Unlike an RRSP, contributions in the first sixty days of next year can't be deducted on this year's return.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r1-frames/f06.png",
-    "say": "Finally, taking money out to buy a qualifying first home can be tax-free, if you meet the conditions.",
-    "min": 3.75
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r1-frames/f07.png",
-    "say": "Like, comment and share this with someone saving for a first home. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "FIRST-TIME BUYER",
-   "area": "MILTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Milton first-time buyer. *Dec. 31 matters.",
-     "kick": "TAX YEAR ENDS",
-     "prop": "calendar"
+  {
+    "id": "d20261204-r1",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-04T11:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Milton first-time buyer. Dec. 31 matters.\n\nSaving for a first home in Milton? What the Canada Revenue Agency says about the First Home Savings Account (FHSA): 1) In the first year you open an FHSA, your participation room is $8,000. 2) The lifetime FHSA limit is $40,000. 3) Contributions are generally deductible and can reduce your tax. 4) Unlike an RRSP, contributions made in the first 60 days of the year cannot be deducted on the previous year's return, so only contributions made by Dec 31 count for the 2026 return. 5) A qualifying withdrawal to buy a first home is tax-free if you meet the conditions: you must be a first-time home buyer, have a written agreement to buy or build, and intend to live there within a year. Eligibility rules apply.\nSource: Canada Revenue Agency, First Home Savings Account pages (canada.ca), checked Dec 4, 2026.\n\nSaving for a first home? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal, tax or mortgage advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #fhsa #firsttimebuyer #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r1-vo86924.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-04/d20261204-r1-frames/f01.png",
+        "say": "Milton first-time buyer. December thirty-first matters.",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r1-frames/f02.png",
+        "say": "First, open a First Home Savings Account. In your first year, your room is eight thousand dollars.",
+        "min": 4.0
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r1-frames/f03.png",
+        "say": "Next, across all your accounts, the lifetime limit is forty thousand dollars.",
+        "min": 3.5
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r1-frames/f04.png",
+        "say": "Then, your contributions are generally deductible, which can lower the tax you owe.",
+        "min": 4.25
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r1-frames/f05.png",
+        "say": "Now the twist. After that, unlike an RRSP, contributions in the first sixty days of next year can't be deducted on this year's return.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r1-frames/f06.png",
+        "say": "Finally, taking money out to buy a qualifying first home can be tax-free, if you meet the conditions.",
+        "min": 3.75
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r1-frames/f07.png",
+        "say": "Like, comment and share this with someone saving for a first home. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "FIRST-TIME BUYER",
+      "area": "MILTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Milton first-time buyer. *Dec. 31 matters.",
+          "kick": "TAX YEAR ENDS",
+          "prop": "calendar"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 5,
+          "prop": "piggy",
+          "text": "Open an FHSA. Your first-year room is $8,000.",
+          "short": "Open the account",
+          "note": "Source: CRA, canada.ca, checked Dec 4, 2026."
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 5,
+          "prop": "chart",
+          "text": "The lifetime FHSA limit is $40,000.",
+          "short": "Lifetime limit"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 5,
+          "prop": "calculator",
+          "text": "Contributions are generally deductible, which can lower your tax.",
+          "short": "Tax deduction"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 5,
+          "prop": "calendar",
+          "text": "Unlike RRSPs, the first 60 days of 2027 can't be deducted for 2026.",
+          "short": "Dec. 31 cut-off"
+        },
+        {
+          "kind": "point",
+          "n": 5,
+          "of": 5,
+          "prop": "house",
+          "text": "Qualifying first-home withdrawals are tax-free. Conditions apply.",
+          "short": "Tax-free withdrawal",
+          "note": "Eligibility rules apply. Not tax advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a first-time buyer",
+          "fine": "General information only. Not legal, tax or mortgage advice."
+        }
+      ],
+      "photo": "p250.jpg"
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 5,
-     "prop": "piggy",
-     "text": "Open an FHSA. Your first-year room is $8,000.",
-     "short": "Open the account",
-     "note": "Source: CRA, canada.ca, checked Dec 4, 2026."
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 5,
-     "prop": "chart",
-     "text": "The lifetime FHSA limit is $40,000.",
-     "short": "Lifetime limit"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 5,
-     "prop": "calculator",
-     "text": "Contributions are generally deductible, which can lower your tax.",
-     "short": "Tax deduction"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 5,
-     "prop": "calendar",
-     "text": "Unlike RRSPs, the first 60 days of 2027 can't be deducted for 2026.",
-     "short": "Dec. 31 cut-off"
-    },
-    {
-     "kind": "point",
-     "n": 5,
-     "of": 5,
-     "prop": "house",
-     "text": "Qualifying first-home withdrawals are tax-free. Conditions apply.",
-     "short": "Tax-free withdrawal",
-     "note": "Eligibility rules apply. Not tax advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a first-time buyer",
-     "fine": "General information only. Not legal, tax or mortgage advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "real deadline: a tax-year cut-off the viewer can still act on",
+    "share_reason": "the friend saving for a first home",
+    "format": "step-by-step (first-time buyer program: FHSA and the Dec 31 cut-off)",
+    "hook_pattern": "4 direct address with a stake (timing, Dec 31)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 30.3,
+    "vo_frame_seconds": [
+      2.64,
+      4.44,
+      3.4,
+      3.85,
+      6.03,
+      4.76,
+      5.21
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r1-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r1-tt86937.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r1-yt87039.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "real deadline: a tax-year cut-off the viewer can still act on",
-  "share_reason": "the friend saving for a first home",
-  "format": "step-by-step (first-time buyer program: FHSA and the Dec 31 cut-off)",
-  "hook_pattern": "4 direct address with a stake (timing, Dec 31)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261204-s1",
-  "type": "story",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-04T12:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Basement rent. Real mortgage?\n\nNew Reel on my page tonight: what an example $900,000 Brampton home could cost each month once an example legal basement rent is counted, worked out step by step.\n\nThinking about a home with a basement unit? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #mortgagetips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-s1.mp4",
-  "brand_corner": "photo",
-  "photo": "p248.jpg",
-  "format": "reel-teaser",
-  "hook_pattern": "3 number that demands explanation (teases tonight's Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261204-f1",
-  "type": "feed",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-04T16:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Condo date moved again? Know the rules.\n\nBuying a new condo in Waterloo Region and the occupancy date keeps moving? What Tarion says: dates must be calendar dates, not floating dates; the Final Tentative Occupancy Date must be set within 30 days of roof completion; the builder may extend one more time, by up to 120 days, by setting a Firm Occupancy Date with 90 days' written notice. Tarion also lists compensation for delays ($150 a day for living expenses, up to a maximum of $7,500 with other costs) and a right to terminate past the Outside Occupancy Date. Your agreement and addendum rule, so check yours.\nSource: Tarion, condo coverage, occupancy dates, delays and cancellations (tarion.com), checked Dec 4, 2026.\n\nBuying new in Kitchener, Waterloo or Cambridge? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#waterlooregion #kitchenerwaterloo #newcondo #tarion #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-f1.png",
-  "brand_corner": "photo",
-  "photo": "p247.jpg",
-  "format": "educational (new condo occupancy dates, Tarion)",
-  "hook_pattern": "4 direct address with a stake",
-  "audience": "buyer"
- },
- {
-  "id": "d20261204-s2",
-  "type": "story",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-04T17:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Builder delayed closing? Read this.\n\nNew Reel on my page tonight: five things to know if your new-build closing date moves, from the Tarion rules.\n\nBuying new? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #newbuild #tarion #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-s2.mp4",
-  "brand_corner": "photo",
-  "photo": "p249.jpg",
-  "format": "reel-teaser",
-  "hook_pattern": "4 direct address (teases tonight's Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261204-r2",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-04T19:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Brampton basement. $1,600 rent. Real mortgage?\n\nExample only, in Brampton terms: a $900,000 home with 20% down ($180,000) is a $720,000 mortgage.\n1) At 4.34%, the lowest advertised 5-year fixed rate on Ratehub.ca as of Dec 2, 2026 (checked Dec 3, 2026), over 25 years: about $3,921 a month.\n2) Example rent from a LEGAL basement unit (permitted and up to code): $1,600 a month (an example; actual rents vary).\n3) Net: $3,921 - $1,600 = about $2,321 a month.\nCanadian fixed-rate maths (interest compounded semi-annually), rounded to the dollar, before property tax, heat, insurance and tenant-related costs. Lenders count rental income differently when you qualify, and never count on rent to afford a home. An unpermitted unit is not an option: check the rules with your city.\n\nThinking about a home with a basement unit? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSource: Ratehub.ca best 5-year fixed rates (4.34%, as of Dec 2, 2026). Calculations by Krishna Rander.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #mortgagetips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-04/d20261204-r2-frames/f01.png",
-    "say": "Brampton basement. Sixteen hundred rent. Real monthly mortgage?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r2-frames/f02.png",
-    "say": "First, a nine hundred thousand dollar Brampton home with twenty percent down means a seven hundred twenty thousand dollar mortgage.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r2-frames/f03.png",
-    "say": "Next, at four point three four percent over twenty-five years, that's about three thousand, nine hundred twenty-one dollars a month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r2-frames/f04.png",
-    "say": "Now the twist. Then, add a legal basement unit at an example rent of sixteen hundred dollars a month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r2-frames/f05.png",
-    "say": "So the net monthly mortgage cost drops to about two thousand, three hundred twenty-one dollars, before property tax, heat and insurance.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r2-frames/f06.png",
-    "say": "Like, comment and share this with someone eyeing a home with a basement unit. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "MONEY MATH",
-   "area": "BRAMPTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Brampton basement. $1,600 rent. *Real mortgage?",
-     "kick": "LEGAL UNIT ONLY",
-     "prop": "mortgage"
-    },
-    {
-     "kind": "calc",
-     "n": 1,
-     "of": 3,
-     "prop": "calculator",
-     "text": "Mortgage after 20% down",
-     "value": "$720,000",
-     "formula": "$900,000 - $180,000 down",
-     "running": "$720,000 mortgage"
-    },
-    {
-     "kind": "calc",
-     "n": 2,
-     "of": 3,
-     "prop": "mortgage",
-     "text": "Monthly mortgage at 4.34%",
-     "value": "$3,921",
-     "formula": "25 years, fixed, example rate",
-     "running": "$3,921 a month"
-    },
-    {
-     "kind": "calc",
-     "n": 3,
-     "of": 3,
-     "prop": "house",
-     "text": "Example legal basement rent",
-     "value": "-$1,600",
-     "formula": "example rent, $1,600/month; actual rents vary",
-     "running": "$2,321 a month net"
-    },
-    {
-     "kind": "total",
-     "text": "Net monthly mortgage cost, about",
-     "value": "$2,321",
-     "sub": "$3,921 - $1,600. Before property tax, heat, insurance and tenant costs.",
-     "note": "Example only: $900,000 home, 20% down, 25-year amortization, 4.34% (lowest advertised 5-year fixed, Ratehub.ca, as of Dec 2, 2026), interest compounded semi-annually. Assumes a legal second unit (permitted and up to code). Lenders count rental income differently. Not mortgage, tax or legal advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Brampton buyer",
-     "fine": "Example only. Not mortgage, tax or legal advice."
-    }
-   ]
+  {
+    "id": "d20261204-s1",
+    "type": "story",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-04T12:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Basement rent. Real mortgage?\n\nNew Reel on my page tonight: what an example $900,000 Brampton home could cost each month once an example legal basement rent is counted, worked out step by step.\n\nThinking about a home with a basement unit? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #mortgagetips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-s1.mp4",
+    "brand_corner": "photo",
+    "photo": "p248.jpg",
+    "format": "reel-teaser",
+    "hook_pattern": "3 number that demands explanation (teases tonight's Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise at how much a legal unit changes the monthly cost",
-  "share_reason": "a friend eyeing a home with a basement unit",
-  "format": "money-math (everyday, legal basement rent on a $900K home)",
-  "hook_pattern": "8 price anchor (example amounts)",
-  "audience": "buyer",
-  "series": "money-math",
-  "math_level": "everyday"
- },
- {
-  "id": "d20261204-r3",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-04T20:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Caledon builder delayed. Owed money?\n\nBuying a new freehold home in Caledon and the closing date moved? What Tarion says: 1) If the builder misses your firm closing date, it must set a delayed closing date and you may be entitled to compensation. 2) Living expenses (meals and accommodation) are a fixed $150 a day of delay, with no receipts needed. 3) Other direct costs, like moving and storage, are covered with receipts, up to a maximum of $7,500. 4) Claim to your builder within 180 days; if it does not pay, claim to Tarion. 5) If the home is not ready by the Outside Closing Date, you have a 30-day period to terminate and get a refund of your money plus interest. Details depend on your agreement and addendum, so check yours.\nSource: Tarion, delayed closing for freehold homes (tarion.com), checked Dec 4, 2026.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #newbuild #tarion #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r3.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-04/d20261204-r3-frames/f01.png",
-    "say": "Caledon builder delayed your closing. Owed money?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r3-frames/f02.png",
-    "say": "First, if the builder misses your firm closing date, it must set a delayed closing date, and compensation may be owed.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r3-frames/f03.png",
-    "say": "Next, for meals and accommodation, Tarion sets a fixed one hundred fifty dollars for each day of delay, with no receipts needed.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r3-frames/f04.png",
-    "say": "Now the twist. Then, other direct costs like moving and storage count too, with receipts, and the maximum is seventy-five hundred dollars.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r3-frames/f05.png",
-    "say": "After that, claim to your builder within one hundred eighty days, and go to Tarion if it doesn't pay.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r3-frames/f06.png",
-    "say": "Finally, if the home isn't ready by the outside closing date, you have thirty days to cancel and get your money back with interest.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r3-frames/f07.png",
-    "say": "Like, comment and share this with someone buying a new home in Caledon. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYING PROCESS",
-   "area": "CALEDON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Caledon builder delayed. *Owed money?",
-     "kick": "CLOSING MOVED AGAIN",
-     "prop": "calendar"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 5,
-     "prop": "calendar",
-     "text": "Miss the firm closing date? The builder must set a delayed closing date.",
-     "short": "Missed closing date"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 5,
-     "prop": "cheque",
-     "text": "Meals and accommodation: $150 a day of delay, no receipts needed.",
-     "short": "$150 a day",
-     "note": "Source: Tarion (freehold delayed closing), checked Dec 4, 2026. Your agreement rules."
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 5,
-     "prop": "clipboard",
-     "text": "Moving and storage count too, with receipts. The maximum is $7,500.",
-     "short": "Other costs"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 5,
-     "prop": "shield",
-     "text": "Claim to your builder within 180 days. Tarion is next if unpaid.",
-     "short": "Claim in time"
-    },
-    {
-     "kind": "point",
-     "n": 5,
-     "of": 5,
-     "prop": "keys",
-     "text": "Past the outside closing date: 30 days to terminate, refund plus interest.",
-     "short": "Outside date",
-     "note": "Rules depend on your agreement and addendum."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a new-build buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261204-f1",
+    "type": "feed",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-04T16:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Condo date moved again? Know the rules.\n\nBuying a new condo in Waterloo Region and the occupancy date keeps moving? What Tarion says: dates must be calendar dates, not floating dates; the Final Tentative Occupancy Date must be set within 30 days of roof completion; the builder may extend one more time, by up to 120 days, by setting a Firm Occupancy Date with 90 days' written notice. Tarion also lists compensation for delays ($150 a day for living expenses, up to a maximum of $7,500 with other costs) and a right to terminate past the Outside Occupancy Date. Your agreement and addendum rule, so check yours.\nSource: Tarion, condo coverage, occupancy dates, delays and cancellations (tarion.com), checked Dec 4, 2026.\n\nBuying new in Kitchener, Waterloo or Cambridge? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#waterlooregion #kitchenerwaterloo #newcondo #tarion #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-f1.png",
+    "brand_corner": "photo",
+    "photo": "p247.jpg",
+    "format": "educational (new condo occupancy dates, Tarion)",
+    "hook_pattern": "4 direct address with a stake",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of paying for a builder's delay, relief at knowing the compensation steps",
-  "share_reason": "the partner buying a new build with you",
-  "format": "step-by-step (new build: builder delayed your closing, Tarion)",
-  "hook_pattern": "4 direct address with a stake (pain point: the builder delayed our closing again)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261204-r4",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-04T21:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Cambridge appraisal came in low. Now what?\n\nThe lender's appraisal came in below your price in Cambridge? Ideas for your next steps: 1) Ask your lender for the appraised value, in writing. 2) Lenders typically lend based on the lower of the purchase price and the appraised value, so you may need to cover the gap yourself; ask your lender how theirs works. 3) Check whether your agreement has a financing condition and know its deadline. 4) Ask your Realtor® about your options, such as renegotiating or a bigger down payment, based on your own conditions. These are planning ideas, not rules; your agreement and your lender's terms rule.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#cambridgeontario #waterlooregion #mortgagetips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r4.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-04/d20261204-r4-frames/f01.png",
-    "say": "Cambridge appraisal came in low. Now what?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r4-frames/f02.png",
-    "say": "First, ask your lender for the appraised value, and ask for it in writing.",
-    "min": 4.25
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r4-frames/f03.png",
-    "say": "Next, lenders typically lend based on the lower of the price and the appraisal, so you may need to cover the gap.",
-    "min": 5.75
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r4-frames/f04.png",
-    "say": "Now the twist. Then, check whether your agreement has a financing condition, and know its deadline.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r4-frames/f05.png",
-    "say": "Finally, ask your Realtor what your options are, like renegotiating or a bigger down payment, based on your conditions.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r4-frames/f06.png",
-    "say": "Like, comment and share this with someone about to buy in Cambridge. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "CAMBRIDGE",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Cambridge appraisal came in low. *Now?",
-     "kick": "GAP TO COVER?",
-     "prop": "mortgage"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "mortgage",
-     "text": "Ask your lender for the appraised value, in writing.",
-     "short": "Get the number"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "calculator",
-     "text": "Lenders typically lend on the lower of price or appraisal. You may cover the gap.",
-     "short": "The gap"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Does your agreement have a financing condition? Know its deadline.",
-     "short": "Your condition"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "handshake",
-     "text": "Ask your Realtor® about renegotiating, more down payment or your conditions.",
-     "short": "Your options",
-     "note": "Planning ideas. Your agreement and lender's terms rule."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Cambridge buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261204-s2",
+    "type": "story",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-04T17:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Builder delayed closing? Read this.\n\nNew Reel on my page tonight: five things to know if your new-build closing date moves, from the Tarion rules.\n\nBuying new? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #newbuild #tarion #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-s2.mp4",
+    "brand_corner": "photo",
+    "photo": "p249.jpg",
+    "format": "reel-teaser",
+    "hook_pattern": "4 direct address (teases tonight's Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of an unexpected cash gap, relief from a clear order of steps",
-  "share_reason": "the friend about to buy",
-  "format": "step-by-step (buying process, appraisal comes in low)",
-  "hook_pattern": "5 timing / pain-point (our appraisal came in low)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261204-r5",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-04T22:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Perfect kitchen. Failing roof?\n\nQuick tip for Oakville buyers: a kitchen or bathroom is easy to redo later, but the roof, foundation, wiring and location are the costly or impossible parts. Before you fall for a pretty kitchen, ask how old the roof and wiring are, and have the foundation checked by a home inspector. This is a question to ask your inspector, not advice.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #homeinspection #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r5.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-04/d20261204-r5-frames/f01.png",
-    "say": "Perfect kitchen. Failing roof?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r5-frames/f02.png",
-    "say": "Quick tip: before you fall for a pretty Oakville kitchen, ask how old the roof and wiring are, and get the foundation inspected.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-04/d20261204-r5-frames/f03.png",
-    "say": "Like, comment and share this with someone house hunting in Oakville. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "QUICK TIP",
-   "area": "OAKVILLE",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Perfect kitchen. *Failing roof?",
-     "kick": "BUY THE BONES",
-     "prop": "house"
+  {
+    "id": "d20261204-r2",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-04T19:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Brampton basement. $1,600 rent. Real mortgage?\n\nExample only, in Brampton terms: a $900,000 home with 20% down ($180,000) is a $720,000 mortgage.\n1) At 4.34%, the lowest advertised 5-year fixed rate on Ratehub.ca as of Dec 2, 2026 (checked Dec 3, 2026), over 25 years: about $3,921 a month.\n2) Example rent from a LEGAL basement unit (permitted and up to code): $1,600 a month (an example; actual rents vary).\n3) Net: $3,921 - $1,600 = about $2,321 a month.\nCanadian fixed-rate maths (interest compounded semi-annually), rounded to the dollar, before property tax, heat, insurance and tenant-related costs. Lenders count rental income differently when you qualify, and never count on rent to afford a home. An unpermitted unit is not an option: check the rules with your city.\n\nThinking about a home with a basement unit? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSource: Ratehub.ca best 5-year fixed rates (4.34%, as of Dec 2, 2026). Calculations by Krishna Rander.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #mortgagetips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2-vo87557.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-04/d20261204-r2-frames/f01.png",
+        "say": "Brampton basement. Sixteen hundred rent. Real monthly mortgage?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r2-frames/f02.png",
+        "say": "First, a nine hundred thousand dollar Brampton home with twenty percent down means a seven hundred twenty thousand dollar mortgage.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r2-frames/f03.png",
+        "say": "Next, at four point three four percent over twenty-five years, that's about three thousand, nine hundred twenty-one dollars a month.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r2-frames/f04.png",
+        "say": "Now the twist. Finally, add a legal basement unit at an example rent of sixteen hundred dollars a month.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r2-frames/f05.png",
+        "say": "So the net monthly mortgage cost drops to about two thousand, three hundred twenty-one dollars, before property tax, heat and insurance.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r2-frames/f06.png",
+        "say": "Like, comment and share this with someone eyeing a home with a basement unit. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "MONEY MATH",
+      "area": "BRAMPTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Brampton basement. $1,600 rent. *Real mortgage?",
+          "kick": "LEGAL UNIT ONLY",
+          "prop": "mortgage"
+        },
+        {
+          "kind": "calc",
+          "n": 1,
+          "of": 3,
+          "prop": "calculator",
+          "text": "Mortgage after 20% down",
+          "value": "$720,000",
+          "formula": "$900,000 - $180,000 down",
+          "running": "$720,000 mortgage"
+        },
+        {
+          "kind": "calc",
+          "n": 2,
+          "of": 3,
+          "prop": "mortgage",
+          "text": "Monthly mortgage at 4.34%",
+          "value": "$3,921",
+          "formula": "25 years, fixed, example rate",
+          "running": "$3,921 a month"
+        },
+        {
+          "kind": "calc",
+          "n": 3,
+          "of": 3,
+          "prop": "house",
+          "text": "Example legal basement rent",
+          "value": "-$1,600",
+          "formula": "example rent, $1,600/month; actual rents vary",
+          "running": "$2,321 a month net"
+        },
+        {
+          "kind": "total",
+          "text": "Net monthly mortgage cost, about",
+          "value": "$2,321",
+          "sub": "$3,921 - $1,600. Before property tax, heat, insurance and tenant costs.",
+          "note": "Example only: $900,000 home, 20% down, 25-year amortization, 4.34% (lowest advertised 5-year fixed, Ratehub.ca, as of Dec 2, 2026), interest compounded semi-annually. Assumes a legal second unit (permitted and up to code). Lenders count rental income differently. Not mortgage, tax or legal advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Brampton buyer",
+          "fine": "Example only. Not mortgage, tax or legal advice."
+        }
+      ],
+      "photo": "p251.jpg"
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 1,
-     "prop": "house",
-     "text": "Kitchens and baths are easy to redo. Roof, foundation, wiring and location are not.",
-     "short": "Bones first",
-     "note": "A question for your inspector, not advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with an Oakville buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "surprise at how much a legal unit changes the monthly cost",
+    "share_reason": "a friend eyeing a home with a basement unit",
+    "format": "money-math (everyday, legal basement rent on a $900K home)",
+    "hook_pattern": "8 price anchor (example amounts)",
+    "audience": "buyer",
+    "series": "money-math",
+    "math_level": "everyday",
+    "vo_status": "done",
+    "vo_seconds": 31.0,
+    "vo_frame_seconds": [
+      4.3,
+      4.96,
+      5.13,
+      4.87,
+      6.08,
+      5.69
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2-tt87570.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2-yt87677.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "relief from avoiding a costly surprise",
-  "share_reason": "a friend falling for a staged kitchen",
-  "format": "quick-tip (timeless idea 7: the kitchen can change, the bones can't)",
-  "hook_pattern": "1 contrarian (buy the ugly kitchen, check the bones)",
-  "audience": "buyer",
-  "series": "timeless"
- }
+  {
+    "id": "d20261204-r3",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-04T20:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Caledon builder delayed. Owed money?\n\nBuying a new freehold home in Caledon and the closing date moved? What Tarion says: 1) If the builder misses your firm closing date, it must set a delayed closing date and you may be entitled to compensation. 2) Living expenses (meals and accommodation) are a fixed $150 a day of delay, with no receipts needed. 3) Other direct costs, like moving and storage, are covered with receipts, up to a maximum of $7,500. 4) Claim to your builder within 180 days; if it does not pay, claim to Tarion. 5) If the home is not ready by the Outside Closing Date, you have a 30-day period to terminate and get a refund of your money plus interest. Details depend on your agreement and addendum, so check yours.\nSource: Tarion, delayed closing for freehold homes (tarion.com), checked Dec 4, 2026.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #newbuild #tarion #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r3-vo88261.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-04/d20261204-r3-frames/f01.png",
+        "say": "Caledon builder delayed your closing. Owed money?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r3-frames/f02.png",
+        "say": "First, if the builder misses your firm closing date, it must set a delayed closing date, and compensation may be owed.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r3-frames/f03.png",
+        "say": "Next, for meals and accommodation, Tarion sets a fixed one hundred fifty dollars for each day of delay, with no receipts needed.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r3-frames/f04.png",
+        "say": "Now the twist. Then, other direct costs like moving and storage count too, with receipts, and the maximum is seventy-five hundred dollars.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r3-frames/f05.png",
+        "say": "After that, claim to your builder within one hundred eighty days, and go to Tarion if it doesn't pay.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r3-frames/f06.png",
+        "say": "Finally, if the home isn't ready by the outside closing date, you have thirty days to cancel and get your money back with interest.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r3-frames/f07.png",
+        "say": "Like, comment and share this with someone buying a new home in Caledon. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYING PROCESS",
+      "area": "CALEDON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Caledon builder delayed. *Owed money?",
+          "kick": "CLOSING MOVED AGAIN",
+          "prop": "calendar"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 5,
+          "prop": "calendar",
+          "text": "Miss the firm closing date? The builder must set a delayed closing date.",
+          "short": "Missed closing date"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 5,
+          "prop": "cheque",
+          "text": "Meals and accommodation: $150 a day of delay, no receipts needed.",
+          "short": "$150 a day",
+          "note": "Source: Tarion (freehold delayed closing), checked Dec 4, 2026. Your agreement rules."
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 5,
+          "prop": "clipboard",
+          "text": "Moving and storage count too, with receipts. The maximum is $7,500.",
+          "short": "Other costs"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 5,
+          "prop": "shield",
+          "text": "Claim to your builder within 180 days. Tarion is next if unpaid.",
+          "short": "Claim in time"
+        },
+        {
+          "kind": "point",
+          "n": 5,
+          "of": 5,
+          "prop": "keys",
+          "text": "Past the outside closing date: 30 days to terminate, refund plus interest.",
+          "short": "Outside date",
+          "note": "Rules depend on your agreement and addendum."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a new-build buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ],
+      "photo": "p252.jpg"
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of paying for a builder's delay, relief at knowing the compensation steps",
+    "share_reason": "the partner buying a new build with you",
+    "format": "step-by-step (new build: builder delayed your closing, Tarion)",
+    "hook_pattern": "4 direct address with a stake (pain point: the builder delayed our closing again)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 34.1,
+    "vo_frame_seconds": [
+      2.91,
+      5.42,
+      5.12,
+      5.9,
+      4.31,
+      5.02,
+      5.4
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r3-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r3-tt88275.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r3-yt88395.mp4"
+  },
+  {
+    "id": "d20261204-r4",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-04T21:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Cambridge appraisal came in low. Now what?\n\nThe lender's appraisal came in below your price in Cambridge? Ideas for your next steps: 1) Ask your lender for the appraised value, in writing. 2) Lenders typically lend based on the lower of the purchase price and the appraised value, so you may need to cover the gap yourself; ask your lender how theirs works. 3) Check whether your agreement has a financing condition and know its deadline. 4) Ask your Realtor\u00ae about your options, such as renegotiating or a bigger down payment, based on your own conditions. These are planning ideas, not rules; your agreement and your lender's terms rule.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#cambridgeontario #waterlooregion #mortgagetips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r4-vo88835.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-04/d20261204-r4-frames/f01.png",
+        "say": "Cambridge appraisal came in low. Now what?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r4-frames/f02.png",
+        "say": "First, ask your lender for the appraised value, and ask for it in writing.",
+        "min": 4.25
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r4-frames/f03.png",
+        "say": "Next, lenders typically lend based on the lower of the price and the appraisal, so you may need to cover the gap.",
+        "min": 5.75
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r4-frames/f04.png",
+        "say": "Now the twist. Then, check whether your agreement has a financing condition, and know its deadline.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r4-frames/f05.png",
+        "say": "Finally, ask your Realtor what your options are, like renegotiating or a bigger down payment, based on your conditions.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r4-frames/f06.png",
+        "say": "Like, comment and share this with someone about to buy in Cambridge. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "CAMBRIDGE",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Cambridge appraisal came in low. *Now?",
+          "kick": "GAP TO COVER?",
+          "prop": "mortgage"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "mortgage",
+          "text": "Ask your lender for the appraised value, in writing.",
+          "short": "Get the number"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "calculator",
+          "text": "Lenders typically lend on the lower of price or appraisal. You may cover the gap.",
+          "short": "The gap"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Does your agreement have a financing condition? Know its deadline.",
+          "short": "Your condition"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "handshake",
+          "text": "Ask your Realtor\u00ae about renegotiating, more down payment or your conditions.",
+          "short": "Your options",
+          "note": "Planning ideas. Your agreement and lender's terms rule."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Cambridge buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ],
+      "photo": "p253.jpg"
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of an unexpected cash gap, relief from a clear order of steps",
+    "share_reason": "the friend about to buy",
+    "format": "step-by-step (buying process, appraisal comes in low)",
+    "hook_pattern": "5 timing / pain-point (our appraisal came in low)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 25.8,
+    "vo_frame_seconds": [
+      2.35,
+      3.17,
+      4.94,
+      4.73,
+      5.51,
+      5.06
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r4-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r4-tt88846.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r4-yt88938.mp4"
+  },
+  {
+    "id": "d20261204-r5",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-04T22:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Perfect kitchen. Failing roof?\n\nQuick tip for Oakville buyers: a kitchen or bathroom is easy to redo later, but the roof, foundation, wiring and location are the costly or impossible parts. Before you fall for a pretty kitchen, ask how old the roof and wiring are, and have the foundation checked by a home inspector. This is a question to ask your inspector, not advice.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #homeinspection #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r5-vo89174.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-04/d20261204-r5-frames/f01.png",
+        "say": "Perfect kitchen. Failing roof?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r5-frames/f02.png",
+        "say": "Quick tip: before you fall for a pretty Oakville kitchen, ask how old the roof and wiring are, and get the foundation inspected.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-04/d20261204-r5-frames/f03.png",
+        "say": "Like, comment and share this with someone house hunting in Oakville. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "QUICK TIP",
+      "area": "OAKVILLE",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Perfect kitchen. *Failing roof?",
+          "kick": "BUY THE BONES",
+          "prop": "house"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 1,
+          "prop": "house",
+          "text": "Kitchens and baths are easy to redo. Roof, foundation, wiring and location are not.",
+          "short": "Bones first",
+          "note": "A question for your inspector, not advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with an Oakville buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ],
+      "photo": "p254.jpg"
+    },
+    "brand_corner": "logo",
+    "trigger": "relief from avoiding a costly surprise",
+    "share_reason": "a friend falling for a staged kitchen",
+    "format": "quick-tip (timeless idea 7: the kitchen can change, the bones can't)",
+    "hook_pattern": "1 contrarian (buy the ugly kitchen, check the bones)",
+    "audience": "buyer",
+    "series": "timeless",
+    "vo_status": "done",
+    "vo_seconds": 13.3,
+    "vo_frame_seconds": [
+      2.2,
+      5.47,
+      5.63
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r5-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r5-tt89179.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r5-yt89225.mp4"
+  }
 ]
