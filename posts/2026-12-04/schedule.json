@@ -198,7 +198,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-04T19:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Brampton basement. $1,600 rent. Real mortgage?\n\nExample only, in Brampton terms: a $900,000 home with 20% down ($180,000) is a $720,000 mortgage.\n1) At 4.34%, the lowest advertised 5-year fixed rate on Ratehub.ca as of Dec 2, 2026 (checked Dec 3, 2026), over 25 years: about $3,921 a month.\n2) Example rent from a LEGAL basement unit (permitted and up to code): $1,600 a month (an example; actual rents vary).\n3) Net: $3,921 - $1,600 = about $2,321 a month.\nCanadian fixed-rate maths (interest compounded semi-annually), rounded to the dollar, before property tax, heat, insurance and tenant-related costs. Lenders count rental income differently when you qualify, and never count on rent to afford a home. An unpermitted unit is not an option: check the rules with your city.\n\nThinking about a home with a basement unit? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSource: Ratehub.ca best 5-year fixed rates (4.34%, as of Dec 2, 2026). Calculations by Krishna Rander.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #mortgagetips #keyswithkrishna",
@@ -312,7 +312,14 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2-tt87570.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2-yt87677.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-04/d20261204-r2-yt87677.mp4",
+    "ig_media_id": "17901229092683300",
+    "fb_thumb": "set",
+    "fb_id": "2917282785305117",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "kD1-r1_PgO4",
+    "yt_status": "UPLOADED_PUBLIC"
   },
   {
     "id": "d20261204-r3",
