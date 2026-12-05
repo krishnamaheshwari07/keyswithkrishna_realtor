@@ -145,7 +145,7 @@
     "type": "feed",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-05T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Prices falling in 2026. 2027?\n\nWhat a Reuters poll of 10 property analysts (reported Dec 4, 2026) expects for national home prices: down 1.8% in 2026 and up 1.1% in 2027. It is a forecast, not a promise, and local markets such as Peel and Halton can differ from the national picture.\nSource: Reuters poll, via Kitco, Dec 4, 2026.\n\nPlanning a move in Peel or Halton? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#realestatecanada #housingmarket #GTArealestate #keyswithkrishna",
@@ -154,7 +154,10 @@
     "photo": "p255.jpg",
     "format": "market (Reuters analyst poll on 2026 and 2027 home prices)",
     "hook_pattern": "5 timing objection (waiting for prices?)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18140267272762783",
+    "fb_id": "122127320031311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261205-s2",
