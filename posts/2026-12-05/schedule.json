@@ -164,7 +164,7 @@
     "type": "story",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-05T17:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "GTA sales down 9.9%. Your move?\n\nNew Reel on my page tonight: what the Canadian Press reports on TRREB's November numbers, and what fewer buyers could mean for you.\n\nWant help reading the numbers for your price range? Comment INFO to get full details, or call 905-452-4298.\n\nOpinions can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#GTArealestate #housingmarket #keyswithkrishna",
@@ -173,7 +173,10 @@
     "photo": "p257.jpg",
     "format": "reel-teaser",
     "hook_pattern": "3 number that demands explanation (teases tonight's Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "17995485242859628",
+    "fb_id": "1162544909519071",
+    "fb_status": "posted"
   },
   {
     "id": "d20261205-r2",
