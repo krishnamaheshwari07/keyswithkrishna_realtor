@@ -126,7 +126,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-05T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "New car. Smaller mortgage?\n\nNew Reel on my page tonight: how an example $700 a month car payment could shrink the mortgage a $100,000 household may qualify for, worked out step by step.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #mortgagetips #keyswithkrishna",
@@ -135,7 +135,10 @@
     "photo": "p256.jpg",
     "format": "reel-teaser",
     "hook_pattern": "4 direct address (teases tonight's Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18090338186709782",
+    "fb_id": "1197759506269046",
+    "fb_status": "posted"
   },
   {
     "id": "d20261205-f1",
