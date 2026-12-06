@@ -126,7 +126,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-06T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Raise coming? Mortgage room?\n\nNew Reel on my page tonight at 7 p.m.: how much more mortgage room a $20,000 raise could add on an example income, worked out step by step.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mortgagetips #homebuyingtips #keyswithkrishna",
@@ -134,7 +134,10 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18099644912690748",
+    "fb_id": "29518917157770964",
+    "fb_status": "posted"
   },
   {
     "id": "d20261206-f1",
