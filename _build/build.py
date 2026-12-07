@@ -54,14 +54,14 @@ def static_page(piece,H):  # feed(1350) / story(1920) with photo card
     rule,f1,f2=(1760,1784,1838) if story else (1190,1214,1268)
     h1top=290 if story else 244
     fs=100 if story else 84
-    bfs=38 if story else 30; bwid=380 if story else 440
+    bfs=38 if story else 30; bwid=780 if story else 440
     items="".join(f'<div class="b" style="position:static;font-size:{bfs}px;width:{bwid+34}px">{html.escape(t)}</div>' for t in piece['bullets'])
     bul=f'<div style="position:absolute;left:80px;top:{880 if story else 580}px;display:flex;flex-direction:column;gap:{26 if story else 18}px">{items}</div>'
     finetop=(rule-110) if story else (rule-85)
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{css(piece['theme'],H)}
 h1{{top:{h1top}px;font-size:{fs}px}}.wedge{{top:{wt}px;width:{ 600 if story else 500}px;height:{wh}px}}
 .brand{{right:36px;top:{bt}px;height:{bh}px;width:{bw}px}}.fine{{top:{finetop}px;width:{430 if story else 440}px}}
-</style></head><body><div class="wedge"></div><img class="brand" src="../../posts/assets/krishna/photos/{piece['photo']}">
+</style></head><body><div class="ring" style="top:{(rt:=(1330 if story else 770))}px;right:{(70 if story else 60)}px;width:{(340 if story else 420)}px;height:{(340 if story else 420)}px"></div><img class="logo" style="top:{rt+(12 if story else 12)}px;right:{(82 if story else 72)}px;width:{(316 if story else 396)}px;height:{(316 if story else 396)}px" src="../../posts/assets/logo-640.png">
 {head(piece['pill'],piece['area'])}<h1>{hl1(piece['h1'])}</h1>{bul}<div class="fine">{html.escape(piece['fine'])}</div>{footer(H,rule,f1,f2)}</body></html>"""
 def reel_page(r,sc):
     H=1920; k=sc['kind']; th=r['theme']; body=""
