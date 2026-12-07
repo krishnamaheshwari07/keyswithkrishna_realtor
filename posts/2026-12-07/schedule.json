@@ -1,539 +1,602 @@
 [
- {
-  "id": "d20261207-r1",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-07T11:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Oakville closing. Lights off day one?\n\nClosing in Oakville? Four ideas to line up before you get the keys, and to confirm with your real estate lawyer: 1) Confirm the exact closing date, then ask your providers to start service from that day. 2) Call your hydro, gas and water providers to open accounts in your name. 3) Ask your lawyer to request final meter readings for closing day, so the seller's last bills are settled on their side. 4) Book internet early, since installs can take days or even weeks. Providers, timelines and what is adjusted on closing vary by deal.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #homebuyingtips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r1.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-07/d20261207-r1-frames/f01.png",
-    "say": "Oakville closing day. Lights off already?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r1-frames/f02.png",
-    "say": "First, confirm the exact closing date with your lawyer, and ask your providers to start service from that day.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r1-frames/f03.png",
-    "say": "Next, call your hydro, gas and water providers and open the accounts in your name.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r1-frames/f04.png",
-    "say": "Now the twist. Then, ask your lawyer to request final meter readings for closing day, so the seller's last bills stay with the seller.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r1-frames/f05.png",
-    "say": "Finally, book your internet early, because installs can take days or even weeks.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r1-frames/f06.png",
-    "say": "Like, comment and share this with someone closing in Oakville. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "OAKVILLE",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Oakville closing. *Lights off day one?",
-     "kick": "CALL BEFORE KEYS",
-     "prop": "movingbox"
+  {
+    "id": "d20261207-r1",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-07T11:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Oakville closing. Lights off day one?\n\nClosing in Oakville? Four ideas to line up before you get the keys, and to confirm with your real estate lawyer: 1) Confirm the exact closing date, then ask your providers to start service from that day. 2) Call your hydro, gas and water providers to open accounts in your name. 3) Ask your lawyer to request final meter readings for closing day, so the seller's last bills are settled on their side. 4) Book internet early, since installs can take days or even weeks. Providers, timelines and what is adjusted on closing vary by deal.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #homebuyingtips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r1-vo46602.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-07/d20261207-r1-frames/f01.png",
+        "say": "Oakville closing day. Lights off already?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r1-frames/f02.png",
+        "say": "First, confirm the exact closing date with your lawyer, and ask your providers to start service from that day.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r1-frames/f03.png",
+        "say": "Next, call your hydro, gas and water providers and open the accounts in your name.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r1-frames/f04.png",
+        "say": "Now the twist. Then, ask your lawyer to request final meter readings for closing day, so the seller's last bills stay with the seller.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r1-frames/f05.png",
+        "say": "Finally, book your internet early, because installs can take days or even weeks.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r1-frames/f06.png",
+        "say": "Like, comment and share this with someone closing in Oakville. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "OAKVILLE",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Oakville closing. *Lights off day one?",
+          "kick": "CALL BEFORE KEYS",
+          "prop": "movingbox"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "calendar",
+          "text": "Confirm your closing date with your lawyer. Start utilities from that day.",
+          "short": "Start date"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "movingbox",
+          "text": "Call your hydro, gas and water providers to open accounts in your name.",
+          "short": "Open accounts"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Ask your lawyer to request final meter readings for closing day.",
+          "short": "Final readings"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "calendar",
+          "text": "Book internet early. Installs can take days or even weeks.",
+          "short": "Internet install",
+          "note": "Providers and timelines vary."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with an Oakville buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "calendar",
-     "text": "Confirm your closing date with your lawyer. Start utilities from that day.",
-     "short": "Start date"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "movingbox",
-     "text": "Call your hydro, gas and water providers to open accounts in your name.",
-     "short": "Open accounts"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Ask your lawyer to request final meter readings for closing day.",
-     "short": "Final readings"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "calendar",
-     "text": "Book internet early. Installs can take days or even weeks.",
-     "short": "Internet install",
-     "note": "Providers and timelines vary."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with an Oakville buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "fear of a dark, cold first night, relief from a simple call list",
+    "share_reason": "the partner buying with you",
+    "format": "step-by-step (buying process: utilities and internet before closing day)",
+    "hook_pattern": "7 specific scene cold open (closing day, no power)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 27.2,
+    "vo_frame_seconds": [
+      2.76,
+      4.9,
+      3.91,
+      5.58,
+      4.46,
+      5.56
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r1-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r1-tt46612.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r1-yt46694.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of a dark, cold first night, relief from a simple call list",
-  "share_reason": "the partner buying with you",
-  "format": "step-by-step (buying process: utilities and internet before closing day)",
-  "hook_pattern": "7 specific scene cold open (closing day, no power)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261207-s1",
-  "type": "story",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-07T12:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Lower rate. Smaller mortgage?\n\nNew Reel on my page tonight at 8 p.m.: on an example $600,000 mortgage, which saves more each month, a lower rate or borrowing less, worked out step by step.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mortgagetips #homebuyingtips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-s1.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261207-f1",
-  "type": "feed",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-07T16:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Peel Region: 4.8 months of supply.\n\nTRREB's November 2026 figures for Peel Region, as published by Zoocasa on Dec 3, 2026: 791 sales (down 22.2% from October, not seasonally adjusted), 1,750 new listings (down 28.9% from October), 3,894 active listings (down 10.9% from October), 4.8 months of inventory and an average selling price of $915,528. One month is not a trend and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: TRREB November 2026 data via Zoocasa (zoocasa.com/blog/trreb-november-2026), published Dec 3, 2026, checked Dec 7, 2026.\n\nBuying or selling in Mississauga, Brampton or Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#peelregion #mississaugarealestate #bramptonrealestate #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-f1.png",
-  "brand_corner": "logo",
-  "format": "single post, market stats (Peel Region, Nov 2026)",
-  "hook_pattern": "3 number that demands explanation (4.8 months)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261207-s2",
-  "type": "story",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-07T17:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Dec. 9 rate call. Your mortgage?\n\nNew Reel on my page tonight at 7 p.m.: what economists polled by Reuters expect from the Bank of Canada on Dec. 9, and what a quarter-point move could mean on an example mortgage.\n\nWant help planning around your renewal? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-s2.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "3 number/countdown (teases tonight's Market Watch Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261207-r2",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-07T19:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "24 of 30: Dec. 9 hike.\n\nReuters polled economists (reported Dec 4, 2026): 24 of 30 expect the Bank of Canada to raise its overnight rate by 25 basis points to 2.75% on December 9. In the same poll, 15 of 28 economists predict at least one more hike in the first half of 2027, while Desjardins' economists (Dec 4, 2026) expect the Bank to be on hold throughout 2027. Sources disagree, and forecasts can change.\n\nWhat a 0.25% move could mean, per $1,000,000 borrowed (example only): at 4.50%, 25-year amortization, the monthly mortgage is about $5,535; at 4.75% it is about $5,675, about $140 more a month. Variable-rate mortgages follow the Bank's rate; fixed rates follow bond yields, not the Bank's rate directly. The rates are examples, not a quote.\n\nHike or hold? Comment your guess. Want help planning around your renewal? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\nSources: Reuters poll via Kitco, Dec 4, 2026; Desjardins, Bank of Canada Preview, Dec 4, 2026; nesto.ca, Bank of Canada policy rate 2.50% as of Dec 4, 2026. Calculation (Canadian semi-annual compounding) by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #canadarealestate #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r2.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-07/d20261207-r2-frames/f01.png",
-    "say": "Twenty-four of thirty economists expect December ninth hike.",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r2-frames/f02.png",
-    "say": "Reuters polled economists. Twenty-four of thirty expect the Bank of Canada to hike a quarter point on December ninth.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r2-frames/f03.png",
-    "say": "First, variable-rate mortgages may feel it first, because they follow the Bank's rate.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r2-frames/f04.png",
-    "say": "Now the twist. Next, on every million dollars borrowed, a move from four point five to four point seven five percent adds about one hundred forty dollars a month.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r2-frames/f05.png",
-    "say": "Then, fixed rates follow bond yields, not the Bank's rate directly, so they can move differently.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r2-frames/f06.png",
-    "say": "Finally, Reuters says fifteen of twenty-eight see another hike in early twenty twenty-seven, while Desjardins expects the Bank to hold.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r2-frames/f07.png",
-    "say": "Hike or hold? Like, comment and share this with someone with a mortgage. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "MARKET WATCH",
-   "area": "CANADA",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "24 of 30: *Dec. 9 hike.",
-     "kick": "RATE DECISION",
-     "prop": "chart",
-     "clip": {
-      "source": "Reuters poll",
-      "date": "Dec 4, 2026",
-      "headline": "24 of 30 economists *expect Dec. 9 hike"
-     }
-    },
-    {
-     "kind": "news",
-     "source": "Reuters poll",
-     "date": "Dec 4, 2026",
-     "text": "24 of 30 economists expect a quarter-point hike to 2.75%."
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "mortgage",
-     "text": "Variable-rate mortgages may feel it first, since they follow the Bank's rate.",
-     "short": "Variable first"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "calculator",
-     "text": "Per $1,000,000, an example 4.50% to 4.75% adds about $140 a month.",
-     "short": "Per $1 million",
-     "note": "Example rates, 25-year amortization. Not a forecast."
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "chart",
-     "text": "Fixed rates follow bond yields, not the Bank's rate directly.",
-     "short": "Fixed rates"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "calendar",
-     "text": "Reuters: 15 of 28 see another hike in early 2027. Desjardins expects a hold.",
-     "short": "What's next",
-     "note": "Forecasts can change. Not financial or mortgage advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a mortgage owner",
-     "fine": "General information only. Not financial or mortgage advice."
-    }
-   ]
+  {
+    "id": "d20261207-s1",
+    "type": "story",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-07T12:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Lower rate. Smaller mortgage?\n\nNew Reel on my page tonight at 8 p.m.: on an example $600,000 mortgage, which saves more each month, a lower rate or borrowing less, worked out step by step.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mortgagetips #homebuyingtips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-s1.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "anxiety about the Dec 9 decision, relief from a clear per-$1M number",
-  "share_reason": "the friend with a mortgage or a renewal coming",
-  "format": "market watch (Bank of Canada Dec 9 decision preview: Reuters poll, Desjardins, per $1M example)",
-  "hook_pattern": "3 number that demands explanation (24 of 30) + countdown to a dated event",
-  "audience": "buyer",
-  "series": "market-watch",
-  "music_mood": "tense"
- },
- {
-  "id": "d20261207-r3",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-07T20:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Milton, $600K mortgage. Chase the rate?\n\nExample only, in Milton terms: a $600,000 mortgage, 25-year amortization, interest compounded semi-annually.\n1) At 4.85%: about $3,439 a month.\n2) A rate 0.5% lower (4.35%): about $3,271 a month, which saves about $168 a month.\n3) Borrowing $50,000 less ($550,000) at 4.85%: about $3,152 a month, which saves about $287 a month.\nBorrowing $50,000 less saves about $119 a month more than the 0.5% lower rate. Borrowing less means a bigger down payment or a lower price, and a lower rate can still matter, so compare both with your lender. Lenders also apply the stress test and debt ratios. Rounded to the dollar.\n\nPlanning a purchase in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSources: nesto.ca, uninsured 5-year fixed 4.85% (as of Dec 4, 2026, checked Dec 7, 2026); OSFI minimum qualifying rate guideline. Calculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #mortgagetips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r3.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-07/d20261207-r3-frames/f01.png",
-    "say": "Milton. Six hundred thousand mortgage. Chase the rate?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r3-frames/f02.png",
-    "say": "First, a six hundred thousand dollar mortgage at four point eight five percent over twenty-five years is about thirty-four thirty-nine a month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r3-frames/f03.png",
-    "say": "Next, shop down half a percent, to four point three five, and you save about one hundred sixty-eight dollars a month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r3-frames/f04.png",
-    "say": "Now the twist. Then, borrow fifty thousand dollars less at the same rate, and you save about two hundred eighty-seven dollars a month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r3-frames/f05.png",
-    "say": "So all in, borrowing less saved about one hundred nineteen dollars more a month than the lower rate.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r3-frames/f06.png",
-    "say": "Like, comment and share this with someone comparing mortgage rates. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "MONEY MATH",
-   "area": "MILTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Milton, $600K mortgage. *Chase the rate?",
-     "kick": "0.5% VS $50K",
-     "prop": "calculator"
-    },
-    {
-     "kind": "calc",
-     "n": 1,
-     "of": 3,
-     "prop": "mortgage",
-     "text": "Monthly mortgage, $600K",
-     "value": "$3,439",
-     "formula": "$600,000 at 4.85%, 25 years",
-     "running": "$3,439 a month"
-    },
-    {
-     "kind": "calc",
-     "n": 2,
-     "of": 3,
-     "prop": "chart",
-     "text": "A rate 0.5% lower",
-     "value": "$168",
-     "formula": "$3,439 - $3,271 at 4.35%",
-     "running": "Saves $168 a month"
-    },
-    {
-     "kind": "calc",
-     "n": 3,
-     "of": 3,
-     "prop": "piggy",
-     "text": "Borrow $50K less",
-     "value": "$287",
-     "formula": "$3,439 - $3,152 on $550,000",
-     "running": "Saves $287 a month"
-    },
-    {
-     "kind": "total",
-     "text": "Extra saved by borrowing less, about",
-     "value": "$119",
-     "sub": "$287 saved vs $168 saved, every month",
-     "note": "Example only: $600,000 vs $550,000 mortgage, 4.85% (nesto.ca uninsured 5-year fixed, as of Dec 4, 2026) vs 4.35%, 25 years, semi-annual compounding. Borrowing less needs a bigger down payment or a lower price. Not mortgage, tax or legal advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Milton buyer",
-     "fine": "Example only. Not mortgage, tax or legal advice."
-    }
-   ]
+  {
+    "id": "d20261207-f1",
+    "type": "feed",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-07T16:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Peel Region: 4.8 months of supply.\n\nTRREB's November 2026 figures for Peel Region, as published by Zoocasa on Dec 3, 2026: 791 sales (down 22.2% from October, not seasonally adjusted), 1,750 new listings (down 28.9% from October), 3,894 active listings (down 10.9% from October), 4.8 months of inventory and an average selling price of $915,528. One month is not a trend and every home is different, so ask your Realtor\u00ae for recent sold prices near you.\nSource: TRREB November 2026 data via Zoocasa (zoocasa.com/blog/trreb-november-2026), published Dec 3, 2026, checked Dec 7, 2026.\n\nBuying or selling in Mississauga, Brampton or Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#peelregion #mississaugarealestate #bramptonrealestate #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-f1.png",
+    "brand_corner": "logo",
+    "format": "single post, market stats (Peel Region, Nov 2026)",
+    "hook_pattern": "3 number that demands explanation (4.8 months)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise that borrowing less can beat a lower rate",
-  "share_reason": "the friend rate shopping for a mortgage",
-  "format": "money-math (everyday, $50K less borrowed vs a 0.5% lower rate on a $600K mortgage; timeless idea 3)",
-  "hook_pattern": "5 timing objection / 4 direct address with a stake (rate vs amount borrowed)",
-  "audience": "buyer",
-  "series": "money-math",
-  "math_level": "everyday",
-  "idea": 3
- },
- {
-  "id": "d20261207-r4",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-07T21:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Georgetown mortgage. Penalty shock?\n\nBuying in Georgetown? Four questions to ask your lender or mortgage professional before you sign: 1) How is the penalty calculated if you break the mortgage early: three months' interest or the interest rate differential? 2) How much extra can you pay each year without a penalty? 3) Can the mortgage move to a new home, and what does it cost? 4) When do renewal offers arrive, and can you compare other lenders at renewal? Terms vary by lender, so read your mortgage documents.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #mortgagetips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r4.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-07/d20261207-r4-frames/f01.png",
-    "say": "Georgetown mortgage. Break it early. Penalty shock?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r4-frames/f02.png",
-    "say": "First, ask how the penalty is calculated: three months' interest, or an interest rate differential.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r4-frames/f03.png",
-    "say": "Next, ask how much extra you can pay each year without a penalty.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r4-frames/f04.png",
-    "say": "Now the twist. Then, ask whether you can move the mortgage to a new home, and what it costs.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r4-frames/f05.png",
-    "say": "Finally, ask when renewal offers arrive, because at renewal you can compare other lenders.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r4-frames/f06.png",
-    "say": "Like, comment and share this with someone about to sign a mortgage. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYING PROCESS",
-   "area": "HALTON HILLS (GEORGETOWN)",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Georgetown mortgage. *Penalty shock?",
-     "kick": "BREAK IT EARLY",
-     "prop": "mortgage"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "calculator",
-     "text": "Ask how the penalty is calculated: three months' interest or rate differential.",
-     "short": "Penalty method"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "piggy",
-     "text": "Ask how much extra you can pay each year without a penalty.",
-     "short": "Prepayment room"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "house",
-     "text": "Ask if you can move the mortgage to a new home, and the fees.",
-     "short": "Moving it"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "calendar",
-     "text": "Ask when renewal offers arrive. At renewal you can compare other lenders.",
-     "short": "Renewal offers",
-     "note": "Terms vary by lender. Read your mortgage documents."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Georgetown buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261207-s2",
+    "type": "story",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-07T17:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Dec. 9 rate call. Your mortgage?\n\nNew Reel on my page tonight at 7 p.m.: what economists polled by Reuters expect from the Bank of Canada on Dec. 9, and what a quarter-point move could mean on an example mortgage.\n\nWant help planning around your renewal? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-s2.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "3 number/countdown (teases tonight's Market Watch Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of an unexpected penalty, relief from four clear questions",
-  "share_reason": "the partner signing the mortgage with you",
-  "format": "step-by-step (buying process: questions to ask your lender before you sign the mortgage)",
-  "hook_pattern": "2 cost of a mistake (penalty shock, no figure shown)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261207-r5",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-07T22:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Caledon wood stove. Insurance trouble?\n\nQuick tip for Caledon buyers: if a home has a wood stove or a fireplace insert, ask whether it has a WETT (Wood Energy Technology Transfer) inspection report, and call your insurer before you waive conditions, since insurers' requirements vary. Your home inspector or a WETT-certified inspector can explain what applies. This is a question to ask, not advice.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #homebuyingtips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r5.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-07/d20261207-r5-frames/f01.png",
-    "say": "Caledon wood stove. Insurance trouble?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r5-frames/f02.png",
-    "say": "Quick tip: if that Caledon home has a wood stove or fireplace insert, ask for its WETT inspection report, and call your insurer before you waive conditions.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-07/d20261207-r5-frames/f03.png",
-    "say": "Like, comment and share this with someone house hunting in Caledon. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "QUICK TIP",
-   "area": "CALEDON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Caledon wood stove. *Insurance trouble?",
-     "kick": "WETT REPORT?",
-     "prop": "shield"
+  {
+    "id": "d20261207-r2",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-07T19:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "24 of 30: Dec. 9 hike.\n\nReuters polled economists (reported Dec 4, 2026): 24 of 30 expect the Bank of Canada to raise its overnight rate by 25 basis points to 2.75% on December 9. In the same poll, 15 of 28 economists predict at least one more hike in the first half of 2027, while Desjardins' economists (Dec 4, 2026) expect the Bank to be on hold throughout 2027. Sources disagree, and forecasts can change.\n\nWhat a 0.25% move could mean, per $1,000,000 borrowed (example only): at 4.50%, 25-year amortization, the monthly mortgage is about $5,535; at 4.75% it is about $5,675, about $140 more a month. Variable-rate mortgages follow the Bank's rate; fixed rates follow bond yields, not the Bank's rate directly. The rates are examples, not a quote.\n\nHike or hold? Comment your guess. Want help planning around your renewal? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\nSources: Reuters poll via Kitco, Dec 4, 2026; Desjardins, Bank of Canada Preview, Dec 4, 2026; nesto.ca, Bank of Canada policy rate 2.50% as of Dec 4, 2026. Calculation (Canadian semi-annual compounding) by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #canadarealestate #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r2-vo47165.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-07/d20261207-r2-frames/f01.png",
+        "say": "Twenty-four of thirty economists expect December ninth hike.",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r2-frames/f02.png",
+        "say": "Reuters polled economists. Twenty-four of thirty expect the Bank of Canada to hike a quarter point on December ninth.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r2-frames/f03.png",
+        "say": "First, variable-rate mortgages may feel it first, because they follow the Bank's rate.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r2-frames/f04.png",
+        "say": "Now the twist. Next, on every million dollars borrowed, a move from four point five to four point seven five percent adds about one hundred forty dollars a month.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r2-frames/f05.png",
+        "say": "Then, fixed rates follow bond yields, not the Bank's rate directly, so they can move differently.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r2-frames/f06.png",
+        "say": "Finally, reuters says fifteen of twenty-eight see another hike in early twenty twenty-seven, while Desjardins expects the Bank to hold.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r2-frames/f07.png",
+        "say": "Hike or hold? Like, comment and share this with someone with a mortgage. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "MARKET WATCH",
+      "area": "CANADA",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "24 of 30: *Dec. 9 hike.",
+          "kick": "RATE DECISION",
+          "prop": "chart",
+          "clip": {
+            "source": "Reuters poll",
+            "date": "Dec 4, 2026",
+            "headline": "24 of 30 economists *expect Dec. 9 hike"
+          }
+        },
+        {
+          "kind": "news",
+          "source": "Reuters poll",
+          "date": "Dec 4, 2026",
+          "text": "24 of 30 economists expect a quarter-point hike to 2.75%."
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "mortgage",
+          "text": "Variable-rate mortgages may feel it first, since they follow the Bank's rate.",
+          "short": "Variable first"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "calculator",
+          "text": "Per $1,000,000, an example 4.50% to 4.75% adds about $140 a month.",
+          "short": "Per $1 million",
+          "note": "Example rates, 25-year amortization. Not a forecast."
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "chart",
+          "text": "Fixed rates follow bond yields, not the Bank's rate directly.",
+          "short": "Fixed rates"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "calendar",
+          "text": "Reuters: 15 of 28 see another hike in early 2027. Desjardins expects a hold.",
+          "short": "What's next",
+          "note": "Forecasts can change. Not financial or mortgage advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a mortgage owner",
+          "fine": "General information only. Not financial or mortgage advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 1,
-     "prop": "shield",
-     "text": "Wood stove or insert? Ask for its WETT report, and call your insurer.",
-     "short": "Ask first",
-     "note": "Insurer rules vary. A question to ask, not advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Caledon buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "anxiety about the Dec 9 decision, relief from a clear per-$1M number",
+    "share_reason": "the friend with a mortgage or a renewal coming",
+    "format": "market watch (Bank of Canada Dec 9 decision preview: Reuters poll, Desjardins, per $1M example)",
+    "hook_pattern": "3 number that demands explanation (24 of 30) + countdown to a dated event",
+    "audience": "buyer",
+    "series": "market-watch",
+    "music_mood": "tense",
+    "vo_status": "done",
+    "vo_seconds": 33.3,
+    "vo_frame_seconds": [
+      2.96,
+      5.04,
+      3.94,
+      6.05,
+      4.53,
+      5.63,
+      5.14
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r2-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r2-tt47177.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r2-yt47277.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "relief from avoiding an insurance surprise",
-  "share_reason": "a friend touring country homes in Caledon",
-  "format": "quick-tip (wood stove or fireplace insert: WETT inspection and insurance)",
-  "hook_pattern": "6 tease + reveal (ask before you waive)",
-  "audience": "buyer"
- }
+  {
+    "id": "d20261207-r3",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-07T20:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Milton, $600K mortgage. Chase the rate?\n\nExample only, in Milton terms: a $600,000 mortgage, 25-year amortization, interest compounded semi-annually.\n1) At 4.85%: about $3,439 a month.\n2) A rate 0.5% lower (4.35%): about $3,271 a month, which saves about $168 a month.\n3) Borrowing $50,000 less ($550,000) at 4.85%: about $3,152 a month, which saves about $287 a month.\nBorrowing $50,000 less saves about $119 a month more than the 0.5% lower rate. Borrowing less means a bigger down payment or a lower price, and a lower rate can still matter, so compare both with your lender. Lenders also apply the stress test and debt ratios. Rounded to the dollar.\n\nPlanning a purchase in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSources: nesto.ca, uninsured 5-year fixed 4.85% (as of Dec 4, 2026, checked Dec 7, 2026); OSFI minimum qualifying rate guideline. Calculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #mortgagetips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r3-vo47693.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-07/d20261207-r3-frames/f01.png",
+        "say": "Milton. Six hundred thousand mortgage. Chase the rate?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r3-frames/f02.png",
+        "say": "First, a six hundred thousand dollar mortgage at four point eight five percent over twenty-five years is about thirty-four thirty-nine a month.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r3-frames/f03.png",
+        "say": "Next, shop down half a percent, to four point three five, and you save about one hundred sixty-eight dollars a month.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r3-frames/f04.png",
+        "say": "Now the twist. Finally, borrow fifty thousand dollars less at the same rate, and you save about two hundred eighty-seven dollars a month.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r3-frames/f05.png",
+        "say": "So all in, borrowing less saved about one hundred nineteen dollars more a month than the lower rate.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r3-frames/f06.png",
+        "say": "Like, comment and share this with someone comparing mortgage rates. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "MONEY MATH",
+      "area": "MILTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Milton, $600K mortgage. *Chase the rate?",
+          "kick": "0.5% VS $50K",
+          "prop": "calculator"
+        },
+        {
+          "kind": "calc",
+          "n": 1,
+          "of": 3,
+          "prop": "mortgage",
+          "text": "Monthly mortgage, $600K",
+          "value": "$3,439",
+          "formula": "$600,000 at 4.85%, 25 years",
+          "running": "$3,439 a month"
+        },
+        {
+          "kind": "calc",
+          "n": 2,
+          "of": 3,
+          "prop": "chart",
+          "text": "A rate 0.5% lower",
+          "value": "$168",
+          "formula": "$3,439 - $3,271 at 4.35%",
+          "running": "Saves $168 a month"
+        },
+        {
+          "kind": "calc",
+          "n": 3,
+          "of": 3,
+          "prop": "piggy",
+          "text": "Borrow $50K less",
+          "value": "$287",
+          "formula": "$3,439 - $3,152 on $550,000",
+          "running": "Saves $287 a month"
+        },
+        {
+          "kind": "total",
+          "text": "Extra saved by borrowing less, about",
+          "value": "$119",
+          "sub": "$287 saved vs $168 saved, every month",
+          "note": "Example only: $600,000 vs $550,000 mortgage, 4.85% (nesto.ca uninsured 5-year fixed, as of Dec 4, 2026) vs 4.35%, 25 years, semi-annual compounding. Borrowing less needs a bigger down payment or a lower price. Not mortgage, tax or legal advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Milton buyer",
+          "fine": "Example only. Not mortgage, tax or legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "surprise that borrowing less can beat a lower rate",
+    "share_reason": "the friend rate shopping for a mortgage",
+    "format": "money-math (everyday, $50K less borrowed vs a 0.5% lower rate on a $600K mortgage; timeless idea 3)",
+    "hook_pattern": "5 timing objection / 4 direct address with a stake (rate vs amount borrowed)",
+    "audience": "buyer",
+    "series": "money-math",
+    "math_level": "everyday",
+    "idea": 3,
+    "vo_status": "done",
+    "vo_seconds": 29.5,
+    "vo_frame_seconds": [
+      3.21,
+      5.09,
+      5.07,
+      5.54,
+      4.85,
+      5.74
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r3-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r3-tt47703.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r3-yt47792.mp4"
+  },
+  {
+    "id": "d20261207-r4",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-07T21:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Georgetown mortgage. Penalty shock?\n\nBuying in Georgetown? Four questions to ask your lender or mortgage professional before you sign: 1) How is the penalty calculated if you break the mortgage early: three months' interest or the interest rate differential? 2) How much extra can you pay each year without a penalty? 3) Can the mortgage move to a new home, and what does it cost? 4) When do renewal offers arrive, and can you compare other lenders at renewal? Terms vary by lender, so read your mortgage documents.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #mortgagetips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r4-vo48167.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-07/d20261207-r4-frames/f01.png",
+        "say": "Georgetown mortgage. Break it early. Penalty shock?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r4-frames/f02.png",
+        "say": "First, ask how the penalty is calculated: three months' interest, or an interest rate differential.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r4-frames/f03.png",
+        "say": "Next, ask how much extra you can pay each year without a penalty.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r4-frames/f04.png",
+        "say": "Now the twist. Then, ask whether you can move the mortgage to a new home, and what it costs.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r4-frames/f05.png",
+        "say": "Finally, ask when renewal offers arrive, because at renewal you can compare other lenders.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r4-frames/f06.png",
+        "say": "Like, comment and share this with someone about to sign a mortgage. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYING PROCESS",
+      "area": "HALTON HILLS (GEORGETOWN)",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Georgetown mortgage. *Penalty shock?",
+          "kick": "BREAK IT EARLY",
+          "prop": "mortgage"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "calculator",
+          "text": "Ask how the penalty is calculated: three months' interest or rate differential.",
+          "short": "Penalty method"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "piggy",
+          "text": "Ask how much extra you can pay each year without a penalty.",
+          "short": "Prepayment room"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "house",
+          "text": "Ask if you can move the mortgage to a new home, and the fees.",
+          "short": "Moving it"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "calendar",
+          "text": "Ask when renewal offers arrive. At renewal you can compare other lenders.",
+          "short": "Renewal offers",
+          "note": "Terms vary by lender. Read your mortgage documents."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Georgetown buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of an unexpected penalty, relief from four clear questions",
+    "share_reason": "the partner signing the mortgage with you",
+    "format": "step-by-step (buying process: questions to ask your lender before you sign the mortgage)",
+    "hook_pattern": "2 cost of a mistake (penalty shock, no figure shown)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 25.9,
+    "vo_frame_seconds": [
+      3.13,
+      4.43,
+      3.41,
+      4.71,
+      4.8,
+      5.4
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r4-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r4-tt48177.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r4-yt48255.mp4"
+  },
+  {
+    "id": "d20261207-r5",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-07T22:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Caledon wood stove. Insurance trouble?\n\nQuick tip for Caledon buyers: if a home has a wood stove or a fireplace insert, ask whether it has a WETT (Wood Energy Technology Transfer) inspection report, and call your insurer before you waive conditions, since insurers' requirements vary. Your home inspector or a WETT-certified inspector can explain what applies. This is a question to ask, not advice.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #homebuyingtips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r5-vo48466.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-07/d20261207-r5-frames/f01.png",
+        "say": "Caledon wood stove. Insurance trouble?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r5-frames/f02.png",
+        "say": "Quick tip: if that Caledon home has a wood stove or fireplace insert, ask for its WETT inspection report, and call your insurer before you waive conditions.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-07/d20261207-r5-frames/f03.png",
+        "say": "Like, comment and share this with someone house hunting in Caledon. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "QUICK TIP",
+      "area": "CALEDON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Caledon wood stove. *Insurance trouble?",
+          "kick": "WETT REPORT?",
+          "prop": "shield"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 1,
+          "prop": "shield",
+          "text": "Wood stove or insert? Ask for its WETT report, and call your insurer.",
+          "short": "Ask first",
+          "note": "Insurer rules vary. A question to ask, not advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Caledon buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "relief from avoiding an insurance surprise",
+    "share_reason": "a friend touring country homes in Caledon",
+    "format": "quick-tip (wood stove or fireplace insert: WETT inspection and insurance)",
+    "hook_pattern": "6 tease + reveal (ask before you waive)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 14.7,
+    "vo_frame_seconds": [
+      2.22,
+      7.11,
+      5.37
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r5-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r5-tt48472.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-07/d20261207-r5-yt48520.mp4"
+  }
 ]
