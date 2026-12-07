@@ -125,7 +125,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-07T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Lower rate. Smaller mortgage?\n\nNew Reel on my page tonight at 8 p.m.: on an example $600,000 mortgage, which saves more each month, a lower rate or borrowing less, worked out step by step.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mortgagetips #homebuyingtips #keyswithkrishna",
@@ -133,7 +133,10 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18028530227936931",
+    "fb_id": "1383422980411977",
+    "fb_status": "posted"
   },
   {
     "id": "d20261207-f1",
