@@ -1,0 +1,542 @@
+[
+ {
+  "id": "d20261208-r1",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-08T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Kitchener inspection day. Missed something?\n\nBuying in Kitchener or Waterloo? Four things to ask on inspection day, and to confirm against the conditions in your agreement: 1) Go in person and walk the whole home with the inspector. 2) Ask the inspector to show you the main water shut-off and the electrical panel. 3) Ask which issues are urgent, which can wait and which are cosmetic. 4) Ask what needs a specialist, such as a roofer or an electrician, and check it before your condition deadline. Conditions, deadlines and what an inspection covers vary by home and by agreement.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #waterlooregion #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-08/d20261208-r1-frames/f01.png",
+    "say": "Kitchener inspection day. Missed something?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r1-frames/f02.png",
+    "say": "First, go to the inspection in person and walk the whole home with the inspector.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r1-frames/f03.png",
+    "say": "Next, ask the inspector to show you the main water shut-off and the electrical panel.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r1-frames/f04.png",
+    "say": "Here's the part most buyers miss. Then, ask which issues are urgent, which can wait, and which are only cosmetic.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r1-frames/f05.png",
+    "say": "Finally, ask what needs a specialist, like a roofer or an electrician, and check it before your condition deadline.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Kitchener or Waterloo. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "KITCHENER-WATERLOO",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Kitchener inspection day. *Missed something?",
+     "kick": "ASK THE INSPECTOR",
+     "prop": "clipboard"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "search",
+     "text": "Go to the inspection in person, and walk the whole home with the inspector.",
+     "short": "Be there"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Ask the inspector to show you the main water shut-off and the electrical panel.",
+     "short": "Shut-offs"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Ask which issues are urgent, which can wait, and which are cosmetic.",
+     "short": "Rank the issues"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Ask what needs a specialist, like a roofer or electrician, before your condition deadline.",
+     "short": "Specialists",
+     "note": "Conditions and deadlines are set in your agreement."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Waterloo Region buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of missing a costly problem, relief from four simple questions",
+  "share_reason": "the partner buying with you",
+  "format": "step-by-step (buying process: inspection day questions)",
+  "hook_pattern": "7 specific scene cold open + 6 tease (inspection day)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261208-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-08T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Renting for $2,500? One number.\n\nNew Reel on my page tonight at 8 p.m.: on an example $700,000 Mississauga home, how the monthly mortgage compares with $2,500 rent, worked out step by step.\n\nThinking of buying? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mortgagetips #mississaugarealestate #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261208-f1",
+  "type": "feed",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-08T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Halton Region: new listings down 30.1%.\n\nTRREB's November 2026 figures for Halton Region, as published by Zoocasa on Dec 3, 2026: 952 new listings (down 30.1% from October), 472 sales (down 20.3% from October), 2,130 active listings (down 14.3% from October) and an average selling price of $1,102,636. Average prices in November: Oakville $1,363,757 and Milton $890,300. One month is not a trend and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: TRREB November 2026 data via Zoocasa (zoocasa.com/blog/trreb-november-2026), published Dec 3, 2026, checked Dec 8, 2026.\n\nBuying or selling in Oakville, Milton or Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#haltonregion #oakvillerealestate #miltonontario #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, market stats (Halton Region, Nov 2026)",
+  "hook_pattern": "3 number that demands explanation (new listings down 30.1%)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261208-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-08T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Renewing in 2027? Watch Dec. 9.\n\nNew Reel on my page tonight at 7 p.m.: what economists expect from the Bank of Canada on Dec. 9, and what a higher rate could mean on an example mortgage.\n\nWant help planning around your renewal? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerenewal #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "5 timing / countdown (teases tonight's Market Watch Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261208-r2",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-08T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Dec. 9: 2.75%? Renewing soon?\n\nThe Bank of Canada announces its next rate decision on Wednesday, Dec. 9, 2026 (9:45 a.m. ET, per the Bank). Desjardins' economists (Dec 4, 2026) expect a 25 basis point hike to 2.75%, then a hold throughout 2027. A Reuters poll of economists (reported Dec 4, 2026) found 15 of 28 expect at least one more hike in the first half of 2027, and Reuters reported that markets were pricing in more than three hikes, including December's, by the end of 2027. Sources disagree, and forecasts can change.\n\nWhat a higher rate could mean, per $1,000,000 borrowed (example only): at 4.50%, 25-year amortization, the monthly mortgage is about $5,535; at 5.50% it is about $6,104, about $569 more a month. Variable-rate mortgages follow the Bank's rate; fixed rates follow bond yields, not the Bank's rate directly. If you renew in 2027, ask your lender when renewal offers go out and whether you can lock a rate early. The rates are examples, not a quote.\n\nHike, hold or more? Comment your guess. Want help planning around your renewal? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\nSources: Desjardins, Bank of Canada Preview, Dec 4, 2026; Reuters poll via Kitco, Dec 4, 2026; Bank of Canada decision schedule, Dec 9, 2026; nesto.ca, policy rate 2.50% as of Dec 7, 2026. Calculation (Canadian semi-annual compounding) by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #mortgagerenewal #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-08/d20261208-r2-frames/f01.png",
+    "say": "Decision December ninth. Renewing soon?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r2-frames/f02.png",
+    "say": "Desjardins economists expect a quarter-point hike on December ninth, then a hold through twenty twenty-seven.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r2-frames/f03.png",
+    "say": "First, a Reuters poll says fifteen of twenty-eight economists see another hike in the first half of twenty twenty-seven.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r2-frames/f04.png",
+    "say": "Now the twist. Next, Reuters reports that markets were pricing in more than three hikes by the end of twenty twenty-seven.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r2-frames/f05.png",
+    "say": "Then, on every million dollars borrowed, one point higher, from four point five to five point five percent, adds about five hundred sixty-nine dollars a month.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r2-frames/f06.png",
+    "say": "Finally, if you renew in twenty twenty-seven, ask your lender when renewal offers go out, and whether you can lock a rate early.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r2-frames/f07.png",
+    "say": "Hike, hold or more? Like, comment and share this with someone renewing in twenty twenty-seven. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "MARKET WATCH",
+   "area": "CANADA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Dec. 9: 2.75%? *Renewing soon?",
+     "kick": "HIKE, THEN HOLD?",
+     "prop": "chart",
+     "clip": {
+      "source": "Desjardins",
+      "date": "Dec 4, 2026",
+      "headline": "Desjardins expects *hike, then hold"
+     }
+    },
+    {
+     "kind": "news",
+     "source": "Desjardins",
+     "date": "Dec 4, 2026",
+     "text": "Expects a quarter-point hike Dec. 9, then a hold through 2027."
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Reuters poll: 15 of 28 economists see another hike by mid-2027.",
+     "short": "Other view",
+     "note": "Economists disagree. Forecasts can change."
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "chart",
+     "text": "Reuters: markets priced in more than three hikes by end-2027.",
+     "short": "Markets",
+     "note": "As of Dec 4, 2026. Not a forecast."
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Per $1,000,000, a 1-point higher rate adds about $569 a month.",
+     "short": "Per $1 million",
+     "note": "Example rates, 25-year amortization."
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "mortgage",
+     "text": "Renewing in 2027? Ask your lender when renewal offers go out.",
+     "short": "Renewal date",
+     "note": "Terms vary by lender."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a 2027 renewer",
+     "fine": "General information only. Not financial or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "anxiety about the Dec 9 decision and a 2027 renewal, relief from one clear per-$1M number and one question to ask",
+  "share_reason": "the friend with a renewal coming in 2027",
+  "format": "market watch (Bank of Canada Dec 9 decision, hike then hold vs more hikes, per $1M example, renewals)",
+  "hook_pattern": "5 timing objection + countdown to a dated event (Dec. 9) + 4 direct address",
+  "audience": "buyer",
+  "series": "market-watch",
+  "music_mood": "tense"
+ },
+ {
+  "id": "d20261208-r3",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-08T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Mississauga: $2,500 rent. Buy instead?\n\nExample only, in Mississauga terms: a $700,000 home with 20% down, a 25-year amortization and interest compounded semi-annually.\n1) Mortgage after the $140,000 down payment: $560,000.\n2) At 4.85%: about $3,209 a month.\n3) In year one about $11,882 of mortgage payments reduce your balance, about $990 a month on average, which is equity you keep.\nThat monthly mortgage is about $709 more than $2,500 rent, and property tax, home insurance, utilities and maintenance are extra for owners. Rent of $2,500 is an example. Lenders also apply the stress test and debt ratios. Rounded to the dollar.\n\nThinking of buying in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nSources: nesto.ca, uninsured 5-year fixed 4.85% (as of Dec 7, 2026, checked Dec 8, 2026). Calculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-08/d20261208-r3-frames/f01.png",
+    "say": "Mississauga. Twenty-five hundred rent. Buy instead?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r3-frames/f02.png",
+    "say": "First, a seven hundred thousand dollar home with twenty percent down means a five hundred sixty thousand dollar mortgage.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r3-frames/f03.png",
+    "say": "Next, at four point eight five percent over twenty-five years, the monthly mortgage is about thirty-two oh nine.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r3-frames/f04.png",
+    "say": "Now the twist. Then, about nine hundred ninety dollars of that, each month in year one, pays down your balance instead of going to interest.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r3-frames/f05.png",
+    "say": "So all in, the monthly mortgage runs about seven hundred nine dollars more than that rent, before property tax, insurance, utilities and upkeep.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r3-frames/f06.png",
+    "say": "Like, comment and share this with someone renting in Mississauga. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "MONEY MATH",
+   "area": "MISSISSAUGA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Mississauga: $2,500 rent. *Buy instead?",
+     "kick": "$700K HOME",
+     "prop": "calculator"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 3,
+     "prop": "piggy",
+     "text": "Mortgage after 20% down",
+     "value": "$560,000",
+     "formula": "$700,000 - $140,000 down",
+     "running": "$560,000 mortgage"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 3,
+     "prop": "mortgage",
+     "text": "Monthly mortgage",
+     "value": "$3,209",
+     "formula": "$560,000 at 4.85%, 25 years",
+     "running": "$3,209 a month"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 3,
+     "prop": "chart",
+     "text": "Principal paid each month, year one",
+     "value": "$990",
+     "formula": "$11,882 paid down in year one / 12",
+     "running": "$990 of it builds equity"
+    },
+    {
+     "kind": "total",
+     "text": "More than $2,500 rent, about",
+     "value": "$709",
+     "sub": "$3,209 - $2,500, before property tax, insurance, utilities and upkeep",
+     "note": "Example only: $700,000 home, 20% down, 4.85% (nesto.ca uninsured 5-year fixed, as of Dec 7, 2026), 25 years, semi-annual compounding. Rent of $2,500 is an example. Property tax, insurance, utilities and maintenance are extra. Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Mississauga renter",
+     "fine": "Example only. Not mortgage, tax or legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "the nagging 'am I wasting money on rent' feeling, surprise at how much of year one goes to principal",
+  "share_reason": "the friend who is renting and wondering about buying",
+  "format": "money-math (everyday, $2,500 rent vs the monthly mortgage on a $700K home)",
+  "hook_pattern": "4 direct address with a stake + 8 price anchor (example amounts)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261208-r4",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-08T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Caledon closing. One missing document?\n\nClosing in Caledon? Four things to line up for signing day with your real estate lawyer: 1) Bring valid government photo ID, since your lawyer will verify your identity. 2) Read your mortgage documents and the statement of adjustments before you sign. 3) Ask your lawyer for the exact balance due, how to send it and by when. 4) Line up home insurance to start on closing day and ask whether your lawyer needs proof. Requirements vary by lender and lawyer, so confirm with yours.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-08/d20261208-r4-frames/f01.png",
+    "say": "Caledon closing week. One missing document?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r4-frames/f02.png",
+    "say": "First, bring valid government photo ID, because your lawyer will verify your identity.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r4-frames/f03.png",
+    "say": "Next, read your mortgage documents and the statement of adjustments before you sign anything.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r4-frames/f04.png",
+    "say": "Here's the part most buyers miss. Then, ask your lawyer the exact balance due, how to send it, and by when.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r4-frames/f05.png",
+    "say": "Finally, line up home insurance to start on closing day, and ask whether your lawyer needs proof.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r4-frames/f06.png",
+    "say": "Like, comment and share this with someone closing in Caledon. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "CALEDON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Caledon closing. *One missing document?",
+     "kick": "SIGNING DAY",
+     "prop": "lawyer"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Bring valid government photo ID. Your lawyer will ask to verify your identity.",
+     "short": "Photo ID"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Read your mortgage documents and the statement of adjustments before you sign.",
+     "short": "Read first"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Ask your lawyer the exact balance due, how to send it, and by when.",
+     "short": "Balance due"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "shield",
+     "text": "Line up home insurance to start on closing day. Ask if your lawyer needs proof.",
+     "short": "Home insurance",
+     "note": "Requirements vary by lender and lawyer."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Caledon buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a last-minute snag, relief from a four-item list",
+  "share_reason": "the partner closing with you",
+  "format": "step-by-step (buying process: signing day with your lawyer before closing)",
+  "hook_pattern": "7 specific scene cold open (closing week, one missing document)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261208-r5",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-08T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Etobicoke forever home. Stairs later?\n\nQuick tip for Etobicoke buyers: if you plan to stay a long time, think about how you will use the home in 20 years. Count the stairs, and look for a main-floor bedroom and bathroom, or space where one could go. Bungalows and homes with a main-floor layout are worth a look. This is a question to ask yourself, not advice.\n\nBuying in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-08/d20261208-r5-frames/f01.png",
+    "say": "Etobicoke forever home. Stairs later?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r5-frames/f02.png",
+    "say": "Quick tip: if you plan to stay in that Etobicoke home for twenty years, count the stairs, and look for a main-floor bedroom and bathroom.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-08/d20261208-r5-frames/f03.png",
+    "say": "Like, comment and share this with someone house hunting in Etobicoke. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "QUICK TIP",
+   "area": "ETOBICOKE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Etobicoke forever home. *Stairs later?",
+     "kick": "NEXT 20 YEARS",
+     "prop": "house"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "house",
+     "text": "Staying 20 years? Count the stairs, and look for a main-floor bedroom and bathroom.",
+     "short": "Think ahead",
+     "note": "A question to ask yourself, not advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Etobicoke buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "relief from thinking about the layout before falling in love with a home",
+  "share_reason": "a friend buying a long-term home in Etobicoke",
+  "format": "quick-tip (timeless idea 5: buy for the next 20 years, stairs and a main-floor bedroom and bathroom)",
+  "hook_pattern": "6 tease + reveal (think ahead before you buy)",
+  "audience": "buyer",
+  "series": "timeless",
+  "idea": 5
+ }
+]
