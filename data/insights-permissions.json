@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T14:05:32+00:00",
+  "checked_at": "2026-12-08T00:35:23+00:00",
   "graph_version": "v23.0",
   "instagram": {
     "probes": [
@@ -70,8 +70,8 @@
       {
         "name": "media insights: feed",
         "ok": true,
-        "posts_with_data": 120,
-        "posts_seen": 123
+        "posts_with_data": 121,
+        "posts_seen": 124
       },
       {
         "name": "media insights: carousel",
@@ -82,14 +82,14 @@
       {
         "name": "media insights: reel",
         "ok": true,
-        "posts_with_data": 272,
-        "posts_seen": 278
+        "posts_with_data": 274,
+        "posts_seen": 280
       },
       {
         "name": "media insights: story",
         "ok": true,
-        "posts_with_data": 26,
-        "posts_seen": 26
+        "posts_with_data": 28,
+        "posts_seen": 28
       },
       {
         "name": "content publishing limit",
