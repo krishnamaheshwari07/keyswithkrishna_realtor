@@ -161,7 +161,7 @@
     "type": "story",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-08T17:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Renewing in 2027? Watch Dec. 9.\n\nNew Reel on my page tonight at 7 p.m.: what economists expect from the Bank of Canada on Dec. 9, and what a higher rate could mean on an example mortgage.\n\nWant help planning around your renewal? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerenewal #keyswithkrishna",
@@ -169,7 +169,10 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "5 timing / countdown (teases tonight's Market Watch Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18138823720782747",
+    "fb_id": "1196474176246765",
+    "fb_status": "posted"
   },
   {
     "id": "d20261208-r2",
