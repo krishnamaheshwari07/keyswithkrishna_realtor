@@ -1,0 +1,521 @@
+[
+ {
+  "id": "d20261209-r1",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-09T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Self-employed Brampton buyer. Missing paperwork?\n\nBuying in Brampton and self-employed? Four things to line up before you apply, to confirm with your lender: 1) Gather two years of tax returns and Notices of Assessment from the CRA. 2) Check your CRA balance, since lenders may want proof that nothing is owing. 3) Big write-offs can lower the income a lender counts, so ask how they will count yours. 4) Ask a mortgage professional early which lenders work with self-employed buyers. Requirements vary by lender.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #selfemployed #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-09/d20261209-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-09/d20261209-r1-frames/f01.png",
+    "say": "Self-employed in Brampton? Is your paperwork ready?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r1-frames/f02.png",
+    "say": "First, gather two years of tax returns and your Notices of Assessment from the CRA.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r1-frames/f03.png",
+    "say": "Next, check your CRA balance, because lenders may want proof that you don't owe any taxes.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r1-frames/f04.png",
+    "say": "Now the twist. Then, big write-offs can lower the income a lender counts, so ask how they will count yours.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r1-frames/f05.png",
+    "say": "Finally, ask a mortgage professional early which lenders work with self-employed buyers, before you make an offer.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r1-frames/f06.png",
+    "say": "Like, comment and share this with a self-employed friend buying in Brampton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "BRAMPTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Self-employed Brampton buyer. *Missing paperwork?",
+     "kick": "TAX PAPERWORK",
+     "prop": "clipboard"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Gather two years of tax returns and Notices of Assessment from the CRA.",
+     "short": "Tax papers"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Check your CRA balance. Lenders may want proof that nothing is owing.",
+     "short": "CRA balance"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Big write-offs can lower the income lenders count. Ask how they will count yours.",
+     "short": "Write-offs"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "handshake",
+     "text": "Ask a mortgage professional early which lenders work with self-employed buyers.",
+     "short": "Ask early",
+     "note": "Requirements vary by lender."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a self-employed buyer",
+     "fine": "General information only. Not legal, tax or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear that missing paperwork delays the approval, relief from a four-item list",
+  "share_reason": "a self-employed friend who wants to buy",
+  "format": "step-by-step (buying process: self-employed buyer, mortgage paperwork)",
+  "hook_pattern": "4 direct address with a stake (self-employed Brampton buyer)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261209-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-09T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Your daily coffee. Your down payment?\n\nNew Reel on my page tonight at 8 p.m.: on an example Cambridge budget, what a daily coffee adds up to over five years, worked out step by step.\n\nSaving for a home? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not savings, mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#downpayment #cambridgeontario #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-09/d20261209-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261209-f1",
+  "type": "feed",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-09T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Mississauga: 408 sales. Most in Peel.\n\nTRREB's November 2026 figures, as published by Zoocasa on Dec 3, 2026: Mississauga had the most sales in Peel Region, with 408. For Peel Region overall: 791 sales (down 22.2% month over month), 1,750 new listings (down 28.9%), 3,894 active listings (down 10.9%) and an average selling price of $915,528. One month is not a trend and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: TRREB November 2026 data via Zoocasa (zoocasa.com/blog/trreb-november-2026), published Dec 3, 2026, checked Dec 9, 2026.\n\nBuying or selling in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #GTArealestate #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-09/d20261209-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, market stats (Mississauga and Peel Region, Nov 2026)",
+  "hook_pattern": "3 number that demands explanation (408 sales, most in Peel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261209-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-09T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Basement finished? Permit signed off?\n\nNew Reel on my page tonight at 7 p.m.: four things to ask about renovation permits before your condition deadline when buying in Georgetown.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-09/d20261209-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "6 tease + reveal (teases tonight's buying-process Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261209-r2",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-09T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Georgetown reno. Was it permitted?\n\nBuying a Georgetown home with a finished basement, deck or addition? Four things to ask before your condition deadline: 1) Ask for permits and final inspection records for any renovation. 2) Ask your lawyer whether the town will be searched for open permits and work orders. 3) A home inspection is not a permit check, so ask who is checking the permits. 4) If a permit is missing, ask what it could cost to fix. Rules and costs vary, so confirm with your lawyer.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-09/d20261209-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-09/d20261209-r2-frames/f01.png",
+    "say": "Georgetown home. Was that renovation permitted?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r2-frames/f02.png",
+    "say": "First, ask the seller's side for permits and final inspection records on any basement, deck or addition.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r2-frames/f03.png",
+    "say": "Next, ask your lawyer whether the town will be searched for open permits and work orders.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r2-frames/f04.png",
+    "say": "Now the twist. Then, remember a home inspection is not a permit check, so ask who is checking.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r2-frames/f05.png",
+    "say": "Finally, if a permit is missing, ask what it could cost to fix, before your condition deadline.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r2-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Georgetown. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "HALTON HILLS (GEORGETOWN)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Georgetown reno. *Was it permitted?",
+     "kick": "OPEN PERMITS",
+     "prop": "clipboard"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Ask for permits and final inspection records for any basement, deck or addition.",
+     "short": "Ask for permits"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Ask your lawyer whether the town will be searched for open permits and work orders.",
+     "short": "Lawyer search"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "search",
+     "text": "A home inspection is not a permit check. Ask who is checking the permits.",
+     "short": "Not a permit check"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "calculator",
+     "text": "No permit? Ask what it could cost to fix, before your condition deadline.",
+     "short": "Cost to fix",
+     "note": "Rules and costs vary. Ask your lawyer."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Georgetown buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of inheriting someone else's unpermitted work, relief from four questions to ask",
+  "share_reason": "the partner buying with you",
+  "format": "step-by-step (buying process: renovation permits before removing conditions)",
+  "hook_pattern": "7 specific scene cold open (renovated basement, permit question)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261209-r3",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-09T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Cambridge: $6 coffee. Down payment?\n\nExample only, in Cambridge terms: a $6 coffee, 5 days a week, 52 weeks a year.\n1) That is $1,560 a year.\n2) Over 5 years it is $7,800.\n3) A 5% down payment on a $500,000 home is $25,000, so five years of coffee is about 31% of it (before any interest earned).\nThe point is not to give up coffee. It is to see how small daily amounts add up when you plan a down payment. Rounded to the nearest percent.\n\nSaving for a home in Cambridge? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not savings, mortgage, tax or legal advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#cambridgeontario #kitchenerwaterloo #downpayment #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-09/d20261209-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-09/d20261209-r3-frames/f01.png",
+    "say": "Cambridge. Six dollar coffee. What does it cost your down payment?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r3-frames/f02.png",
+    "say": "First, a six dollar coffee, five days a week, all year, adds up to fifteen hundred sixty dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r3-frames/f03.png",
+    "say": "Next, keep that up for five years and it's seven thousand, eight hundred dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r3-frames/f04.png",
+    "say": "Now the twist. Then, a five percent down payment on a five hundred thousand dollar home is twenty-five thousand dollars, so that coffee is nearly a third of it.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r3-frames/f05.png",
+    "say": "So all in, five years of daily coffee is about thirty-one percent of that down payment.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r3-frames/f06.png",
+    "say": "Like, comment and share this with someone saving for a down payment in Cambridge. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "MONEY MATH",
+   "area": "CAMBRIDGE (KWC)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Cambridge: $6 coffee. *Down payment?",
+     "kick": "5 YEARS",
+     "prop": "calculator"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 3,
+     "prop": "calendar",
+     "text": "Coffee, 5 days a week, per year",
+     "value": "$1,560",
+     "formula": "$6 x 5 days x 52 weeks",
+     "running": "$1,560 a year"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 3,
+     "prop": "piggy",
+     "text": "Five years of coffee",
+     "value": "$7,800",
+     "formula": "$1,560 x 5 years",
+     "running": "$7,800 over 5 years"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 3,
+     "prop": "chart",
+     "text": "Compared with a $25,000 down payment",
+     "value": "31%",
+     "formula": "$7,800 / $25,000 = 31.2%",
+     "running": "about 31% of 5% down on $500,000"
+    },
+    {
+     "kind": "total",
+     "text": "Of a $25,000 down payment, about",
+     "value": "31%",
+     "sub": "Five years of coffee, before any interest earned",
+     "note": "Example only: a $6 coffee, 5 days a week, 52 weeks a year, for 5 years. 5% of a $500,000 home is $25,000. Rounded to the nearest percent. Not savings, mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Cambridge saver",
+     "fine": "Example only. Not mortgage, tax or legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise at how a small daily habit adds up, that's so us",
+  "share_reason": "the friend saving for a first home",
+  "format": "money-math (everyday, a daily $6 coffee vs a $25,000 down payment)",
+  "hook_pattern": "8 price anchor (example amounts, $6 coffee against a $25,000 down payment)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261209-r4",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-09T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Caledon foundation crack. Walk away?\n\nSeeing a crack in a Caledon home's foundation? Not every crack is serious, but some can be. Four steps: 1) Note where each crack is, which way it runs and how wide, and take photos. 2) If cracks are horizontal or stair-step, ask the inspector about a structural engineer. 3) Look for damp stains, white powder or a musty smell near the cracks. 4) Get a repair quote before your condition deadline, then decide with your Realtor. Every home is different, so ask a licensed professional.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #homeinspection #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-09/d20261209-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-09/d20261209-r4-frames/f01.png",
+    "say": "Caledon foundation crack. Walk away or buy?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r4-frames/f02.png",
+    "say": "First, note where each crack is, which way it runs and how wide, and take photos.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r4-frames/f03.png",
+    "say": "Not every crack is serious. Next, if they're horizontal or stair-step, ask the inspector about a structural engineer.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r4-frames/f04.png",
+    "say": "Here's the part most buyers miss. Then, look for damp stains, white powder or a musty smell near the cracks.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r4-frames/f05.png",
+    "say": "Finally, get a repair quote before your condition deadline, then decide with your Realtor.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r4-frames/f06.png",
+    "say": "Like, comment and share this with someone touring homes in Caledon. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYER TIPS",
+   "area": "CALEDON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Caledon foundation crack. *Walk away?",
+     "kick": "WHICH CRACKS?",
+     "prop": "house"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "search",
+     "text": "Note where each crack is, which way it runs and how wide. Take photos.",
+     "short": "Note the crack"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "house",
+     "text": "Horizontal or stair-step cracks? Ask the inspector about a structural engineer.",
+     "short": "Direction"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "search",
+     "text": "Look for damp stains, white powder or a musty smell near the cracks.",
+     "short": "Moisture signs"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Get a repair quote before your condition deadline, then decide with your Realtor.",
+     "short": "Repair quote",
+     "note": "Every home is different. Ask a licensed professional."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Caledon buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of buying a hidden structural problem, relief from knowing what to check",
+  "share_reason": "the partner touring homes with you",
+  "format": "mistake-then-fix (foundation cracks at a showing or inspection)",
+  "hook_pattern": "2 cost of a mistake (walk away or buy, Caledon)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261209-r5",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-09T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Milton showing. Low water pressure?\n\nQuick tip for Milton buyers: at a showing, run the shower and flush a toilet at the same time, and watch what happens to the water pressure. Low pressure can have simple causes, so if it drops, ask your inspector to take a look. A small test, not a replacement for an inspection.\n\nBuying in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-09/d20261209-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-09/d20261209-r5-frames/f01.png",
+    "say": "Milton showing. Low water pressure?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r5-frames/f02.png",
+    "say": "Quick tip: at your Milton showing, run the shower and flush a toilet at the same time, and watch what happens to the pressure.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-09/d20261209-r5-frames/f03.png",
+    "say": "Like, comment and share this with someone house hunting in Milton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "QUICK TIP",
+   "area": "MILTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Milton showing. *Low water pressure?",
+     "kick": "WATER PRESSRUE",
+     "prop": "search"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "house",
+     "text": "At the showing, run the shower and flush a toilet together. Watch the pressure.",
+     "short": "Pressure test",
+     "note": "Low pressure can have simple causes. Ask your inspector."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Milton buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "curiosity, relief from a 10-second test",
+  "share_reason": "a friend touring homes in Milton",
+  "format": "quick-tip (water pressure test at a showing)",
+  "hook_pattern": "6 tease + reveal (a quick test at the showing)",
+  "audience": "buyer",
+  "series": "honest-mistake",
+  "mistake": "The gold sticker reads WATER PRESSRUE (two swapped letters); everything else is correct."
+ }
+]
