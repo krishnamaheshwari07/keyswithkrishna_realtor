@@ -570,7 +570,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-08T22:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Etobicoke forever home. Stairs later?\n\nQuick tip for Etobicoke buyers: if you plan to stay a long time, think about how you will use the home in 20 years. Count the stairs, and look for a main-floor bedroom and bathroom, or space where one could go. Bungalows and homes with a main-floor layout are worth a look. This is a question to ask yourself, not advice.\n\nBuying in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #homebuyingtips #keyswithkrishna",
@@ -637,6 +637,13 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r5-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r5-tt35263.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r5-yt35310.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-08/d20261208-r5-yt35310.mp4",
+    "ig_media_id": "18042504629891242",
+    "fb_thumb": "set",
+    "fb_id": "1628097355264439",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "YrT2Bgrd1T4",
+    "yt_status": "UPLOADED_PUBLIC"
   }
 ]
