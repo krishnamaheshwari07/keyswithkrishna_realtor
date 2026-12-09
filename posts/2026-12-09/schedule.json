@@ -125,7 +125,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-09T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Your daily coffee. Your down payment?\n\nNew Reel on my page tonight at 8 p.m.: on an example Cambridge budget, what a daily coffee adds up to over five years, worked out step by step.\n\nSaving for a home? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not savings, mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#downpayment #cambridgeontario #keyswithkrishna",
@@ -133,7 +133,10 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18147429691610012",
+    "fb_id": "1850744169300683",
+    "fb_status": "posted"
   },
   {
     "id": "d20261209-f1",
