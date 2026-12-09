@@ -143,7 +143,7 @@
     "type": "feed",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-09T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Mississauga: 408 sales. Most in Peel.\n\nTRREB's November 2026 figures, as published by Zoocasa on Dec 3, 2026: Mississauga had the most sales in Peel Region, with 408. For Peel Region overall: 791 sales (down 22.2% month over month), 1,750 new listings (down 28.9%), 3,894 active listings (down 10.9%) and an average selling price of $915,528. One month is not a trend and every home is different, so ask your Realtor\u00ae for recent sold prices near you.\nSource: TRREB November 2026 data via Zoocasa (zoocasa.com/blog/trreb-november-2026), published Dec 3, 2026, checked Dec 9, 2026.\n\nBuying or selling in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #GTArealestate #keyswithkrishna",
@@ -151,7 +151,10 @@
     "brand_corner": "logo",
     "format": "single post, market stats (Mississauga and Peel Region, Nov 2026)",
     "hook_pattern": "3 number that demands explanation (408 sales, most in Peel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18120582452092994",
+    "fb_id": "122127671787311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261209-s2",
