@@ -1,0 +1,565 @@
+[
+ {
+  "id": "d20261210-r1",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-10T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Oakville financing condition. Waive too soon?\n\nBuying in Oakville with a financing condition? Four things to line up before your deadline, to confirm with your lender and lawyer: 1) Ask your lender for written approval, not just a verbal yes. 2) Ask whether the lender has valued the home yet, and if it matches your price. 3) If you waive the condition, you may have to close even if the loan falls through. 4) Need more time? Ask your Realtor about a signed, written extension before the deadline. Terms vary by agreement.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-10/d20261210-r1-frames/f01.png",
+    "say": "Oakville. Financing condition deadline. Waive too soon?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r1-frames/f02.png",
+    "say": "First, ask your lender for written approval, not just a verbal yes, before your deadline.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r1-frames/f03.png",
+    "say": "Next, ask whether the lender has valued the home yet, and if that number matches your price.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r1-frames/f04.png",
+    "say": "Now the twist. Then, remember that if you waive the condition, you may have to close even if the loan falls through.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r1-frames/f05.png",
+    "say": "Finally, if you need more time, ask your Realtor about a signed, written extension before the deadline.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Oakville. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "OAKVILLE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Oakville financing condition. *Waive too soon?",
+     "kick": "NOT IN WRITING?",
+     "prop": "mortgage"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "mortgage",
+     "text": "Ask your lender for written approval, not just a verbal yes, before the deadline.",
+     "short": "Written approval"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "search",
+     "text": "Ask whether the lender has valued the home yet, and if it matches your price.",
+     "short": "Appraisal"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Waive the condition and you may have to close even if the loan falls through.",
+     "short": "Waiving it"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Need more time? Ask your Realtor about a signed written extension before the deadline.",
+     "short": "Need time?",
+     "note": "Terms vary by agreement. Ask your lawyer."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Oakville buyer",
+     "fine": "General information only. Not legal, tax or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of being stuck closing without a loan, relief from four questions",
+  "share_reason": "the partner buying with you",
+  "format": "step-by-step (buying process: financing condition, written lender approval)",
+  "hook_pattern": "2 cost of a mistake (waiving the financing condition too soon, Oakville)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261210-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-10T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "A $900K home in Milton. Monthly mortgage?\n\nNew Reel on my page tonight at 8 p.m.: on an example $900,000 Milton home with 20% down, the monthly mortgage worked out step by step.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #mortgagemath #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261210-f1",
+  "type": "feed",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-10T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Toronto: 1,752 sales. Down 19.8%.\n\nTRREB's November 2026 figures, as published by Zoocasa on Dec 3, 2026: the City of Toronto had 1,752 sales (down 19.8% month over month), 3,901 new listings (down 28.4%), 8,575 active listings (down 10%), 4.6 months of inventory and an average selling price of $1,014,718. One month is not a trend and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: TRREB November 2026 data via Zoocasa (zoocasa.com/blog/trreb-november-2026), published Dec 3, 2026, checked Dec 10, 2026.\n\nBuying or selling in Toronto or Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#torontorealestate #GTArealestate #housingmarket #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, market stats (City of Toronto, Nov 2026)",
+  "hook_pattern": "3 number that demands explanation (1,752 sales, down 19.8%)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261210-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-10T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Rate hiked Dec. 9. Renewing soon?\n\nNew Reel on my page tonight at 7 p.m.: what the Bank of Canada's Dec. 9 decision could mean for variable, fixed and renewing mortgages, with an example per $1,000,000 borrowed.\n\nRenewing in 2027? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address with a stake (teases tonight's Market Watch Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261210-r2",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-10T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Dec. 9 hike. Your mortgage?\n\nThe Canadian Press reports (Dec 9, 2026) that the Bank of Canada raised its overnight rate by 0.25 percentage points to 2.75%, its second hike in a row. The next decision is Jan. 27, 2027.\nWhat it could mean (example only, per $1,000,000 borrowed, 25-year amortization, interest compounded semi-annually):\n1) Variable: MoneySense (Dec 9, 2026) reports Ratehub expects the lowest 5-year variable to go from 3.65% to 3.90%. That is about $5,072 to $5,206 a month, roughly $134 more.\n2) Fixed: rates follow Government of Canada bond yields, not the Bank's overnight rate. MoneySense reported the lowest advertised 5-year fixed at 4.39% on Dec 8, 2026.\n3) What next: the Canadian Press reports markets gave a 76% chance of a hold on Jan. 27 (LSEG); MoneySense notes a Reuters poll expecting at least one more hike. Sources disagree.\nPause or more hikes? Tell me your guess below.\n\nRenewing in 2027? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #GTArealestate #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-10/d20261210-r2-frames/f01.png",
+    "say": "Rates just rose again. Is your mortgage next?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r2-frames/f02.png",
+    "say": "The Canadian Press reports the Bank of Canada raised its rate a quarter point, to two point seven five percent.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r2-frames/f03.png",
+    "say": "First, MoneySense reports the lowest five-year variable could go from three point six five to three point nine oh percent, about one hundred thirty-four dollars more a month per million borrowed.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r2-frames/f04.png",
+    "say": "Now the twist. Next, fixed rates follow bond yields, not the Bank's rate, and the lowest five-year fixed was four point three nine percent on December eighth.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r2-frames/f05.png",
+    "say": "Finally, markets see a seventy-six percent chance of a hold on January twenty-seventh, but some economists still expect more hikes.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r2-frames/f06.png",
+    "say": "Like, comment and share this with someone renewing a mortgage next year. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "MARKET WATCH",
+   "area": "CANADA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Dec. 9 hike. *Your mortgage?",
+     "kick": "2.75% NOW",
+     "prop": "chart",
+     "clip": {
+      "source": "Canadian Press",
+      "date": "Dec 9, 2026",
+      "headline": "Bank of Canada *raises rate a quarter point to 2.75%"
+     }
+    },
+    {
+     "kind": "news",
+     "source": "Canadian Press",
+     "date": "Dec 9, 2026",
+     "text": "Rate up 0.25 points to 2.75%. Next decision Jan. 27."
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 3,
+     "prop": "calculator",
+     "text": "Lowest 5-year variable: 3.65% to 3.90%. About $134 more a month per $1,000,000.",
+     "short": "Variable rates",
+     "note": "Ratehub via MoneySense, Dec 9, 2026. 25-year amortization, example only."
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 3,
+     "prop": "chart",
+     "text": "Fixed rates follow bond yields, not the Bank. Lowest 5-year fixed: 4.39% on Dec. 8.",
+     "short": "Fixed rates",
+     "note": "Ratehub via MoneySense, Dec 8, 2026."
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 3,
+     "prop": "calendar",
+     "text": "Markets see 76% odds of a hold Jan. 27. Some economists still expect more hikes.",
+     "short": "Pause or more?",
+     "note": "Canadian Press (LSEG), MoneySense, Dec 9, 2026."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with someone renewing in 2027",
+     "fine": "Forecasts can change. Not financial or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise and worry about the second hike, relief from a clear per-$1,000,000 example",
+  "share_reason": "a friend renewing their mortgage next year",
+  "format": "Market Watch news (Bank of Canada Dec 9 decision, what it means for variable, fixed and renewing)",
+  "hook_pattern": "4 direct address with a stake + dated event (Dec. 9 decision)",
+  "audience": "buyer",
+  "series": "market-watch",
+  "music_mood": "tense"
+ },
+ {
+  "id": "d20261210-r3",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-10T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Milton. $900K home. Monthly mortgage?\n\nExample only, in Milton terms (TRREB's November 2026 average price in Milton was $890,300, via Zoocasa): a $900,000 home with 20% down.\n1) Down payment: $900,000 x 20% = $180,000.\n2) Mortgage: $900,000 - $180,000 = $720,000.\n3) Monthly mortgage at 4.39%, 25-year amortization, interest compounded semi-annually: about $3,941.\nThat is before property tax, insurance and utilities. 4.39% was the lowest advertised 5-year fixed rate on Dec 8, 2026 (Ratehub, via MoneySense); your rate will differ. Lenders also test your mortgage at a higher qualifying rate (OSFI: the greater of the contract rate plus 2% or 5.25%, so 6.39% here), which can affect what you qualify for.\n\nBuying in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #mortgagemath #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-10/d20261210-r3-frames/f01.png",
+    "say": "Milton. Nine hundred thousand dollar home. Monthly mortgage?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r3-frames/f02.png",
+    "say": "First, twenty percent down on a nine hundred thousand dollar home is one hundred eighty thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r3-frames/f03.png",
+    "say": "Next, that leaves seven hundred twenty thousand dollars to borrow.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r3-frames/f04.png",
+    "say": "Now the twist. Then, spread that over twenty-five years at four point three nine percent.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r3-frames/f05.png",
+    "say": "So all in, the monthly mortgage is about thirty-nine hundred forty-one dollars, before taxes and insurance.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r3-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Milton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "MONEY MATH",
+   "area": "MILTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Milton. $900K home. *Monthly mortgage?",
+     "kick": "20% DOWN",
+     "prop": "calculator"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 3,
+     "prop": "piggy",
+     "text": "Down payment, 20% of $900,000",
+     "value": "$180,000",
+     "formula": "$900,000 x 20%",
+     "running": "$180,000 down"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 3,
+     "prop": "house",
+     "text": "Mortgage amount",
+     "value": "$720,000",
+     "formula": "$900,000 - $180,000",
+     "running": "$720,000 to borrow"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 3,
+     "prop": "calculator",
+     "text": "Monthly mortgage at 4.39%",
+     "value": "$3,941",
+     "formula": "25 years, compounded semi-annually",
+     "running": "$3,941 a month"
+    },
+    {
+     "kind": "total",
+     "text": "Monthly mortgage, about",
+     "value": "$3,941",
+     "sub": "Before property tax, insurance and utilities",
+     "note": "Example only: $900,000 home, 20% down, 5-year fixed at 4.39% (lowest advertised rate, Ratehub via MoneySense, Dec 8, 2026), 25-year amortization, semi-annual compounding. Lenders also apply a stress test. Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Milton buyer",
+     "fine": "Example only. Not mortgage, tax or legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "curiosity and surprise at the real monthly number",
+  "share_reason": "the partner buying with you",
+  "format": "money-math (everyday, monthly mortgage on a $900K home, 20% down)",
+  "hook_pattern": "11 interactive guess / 8 price anchor ($900K Milton home, monthly mortgage)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261210-r4",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-10T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Etobicoke sellers. Surprise closing costs?\n\nSelling in Etobicoke? Four things that can come off your proceeds, so you are not surprised at closing: 1) Mortgage payout: ask your lender for a payout statement, since a penalty may apply if you break your term. 2) Legal fees and closing adjustments, like property tax and utilities. 3) Commission is negotiable, so get the terms in writing before you sign a listing agreement. 4) Ask for a net sheet before listing, a written estimate of what you would keep. Estimates only; costs vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free seller checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #sellingyourhome #torontorealestate #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-10/d20261210-r4-frames/f01.png",
+    "say": "Selling in Etobicoke? What comes off your proceeds?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r4-frames/f02.png",
+    "say": "First, ask your lender for a payout statement, since a penalty may apply if you break your term.",
+    "min": 6.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r4-frames/f03.png",
+    "say": "Next, budget for legal fees and closing adjustments, like property tax and utilities.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r4-frames/f04.png",
+    "say": "Now the twist. Then, commission is negotiable, so get the terms in writing before you sign a listing agreement.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r4-frames/f05.png",
+    "say": "Finally, ask for a net sheet before you list, a written estimate of what you'd keep.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r4-frames/f06.png",
+    "say": "Like, comment and share this with someone selling in Etobicoke. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "SELLER TIPS",
+   "area": "ETOBICOKE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Etobicoke sellers. *Surprise closing costs?",
+     "kick": "NET PROCEEDS",
+     "prop": "calculator"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Ask your lender for a payout statement. A penalty may apply if you break your term.",
+     "short": "Mortgage payout"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Budget for legal fees and closing adjustments, like property tax and utilities.",
+     "short": "Legal fees"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "handshake",
+     "text": "Commission is negotiable. Get the terms in writing before you sign a listing agreement.",
+     "short": "Commission"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Ask for a net sheet before listing: a written estimate of what you would keep.",
+     "short": "Net sheet",
+     "note": "Estimates only. Costs vary."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Etobicoke seller",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of keeping less than expected, relief from a four-item list",
+  "share_reason": "a friend getting ready to sell",
+  "format": "mistake-then-fix (seller closing costs and net proceeds)",
+  "hook_pattern": "2 cost of a mistake (surprise costs at closing, Etobicoke sellers)",
+  "audience": "seller"
+ },
+ {
+  "id": "d20261210-r5",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-10T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Waterloo move-in. Mail going missing?\n\nJust moved in Waterloo? Four address changes to line up so bills and important mail find you: 1) Set up Canada Post mail forwarding (fees and timelines vary). 2) Update your address with the CRA, your bank and your credit cards. 3) Update the address on your driver's licence and health card with ServiceOntario. 4) Tell your insurer your new address and closing date so your coverage matches.\n\nBuying in Waterloo Region? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #waterlooregion #movingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-10/d20261210-r5-frames/f01.png",
+    "say": "Moved to Waterloo? Is your mail still going to the old address?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r5-frames/f02.png",
+    "say": "First, set up Canada Post mail forwarding so your letters follow you to the new address.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r5-frames/f03.png",
+    "say": "Next, update your address with the CRA, your bank and your credit cards.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r5-frames/f04.png",
+    "say": "Here's the part people forget. Then, update the address on your driver's licence and health card with ServiceOntario.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r5-frames/f05.png",
+    "say": "Finally, tell your insurer your new address and closing date so your coverage matches.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-10/d20261210-r5-frames/f06.png",
+    "say": "Like, comment and share this with someone moving in Waterloo. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "WATERLOO (KWC)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Waterloo move-in. *Mail going missing?",
+     "kick": "OLD ADDRESS",
+     "prop": "movingbox"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "movingbox",
+     "text": "Set up Canada Post mail forwarding so letters follow you to the new address.",
+     "short": "Mail forwarding",
+     "note": "Fees and timelines vary."
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Update your address with the CRA, your bank and your credit cards.",
+     "short": "CRA and banks"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Update your driver's licence and health card address with ServiceOntario.",
+     "short": "ServiceOntario"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "shield",
+     "text": "Tell your insurer your new address and closing date so coverage matches.",
+     "short": "Insurance"
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Waterloo mover",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "worry about missed bills, relief from a four-item list",
+  "share_reason": "a friend who just got their keys",
+  "format": "step-by-step (moving in: change of address)",
+  "hook_pattern": "9 moving here / specific scene (move-in, mail going to the old address)",
+  "audience": "buyer"
+ }
+]
