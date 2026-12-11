@@ -122,7 +122,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-11T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "$2,500 a month in Kitchener. What home?\n\nNew Reel on my page tonight at 7 p.m.: working backwards from an example $2,500 monthly mortgage budget in Kitchener, and what the stress test could change.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #mortgagemath #keyswithkrishna",
@@ -130,7 +130,8 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261211-f1",
