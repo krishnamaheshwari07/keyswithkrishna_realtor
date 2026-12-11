@@ -174,7 +174,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-10T19:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Dec. 9 hike. Your mortgage?\n\nThe Canadian Press reports (Dec 9, 2026) that the Bank of Canada raised its overnight rate by 0.25 percentage points to 2.75%, its second hike in a row. The next decision is Jan. 27, 2027.\nWhat it could mean (example only, per $1,000,000 borrowed, 25-year amortization, interest compounded semi-annually):\n1) Variable: MoneySense (Dec 9, 2026) reports Ratehub expects the lowest 5-year variable to go from 3.65% to 3.90%. That is about $5,072 to $5,206 a month, roughly $134 more.\n2) Fixed: rates follow Government of Canada bond yields, not the Bank's overnight rate. MoneySense reported the lowest advertised 5-year fixed at 4.39% on Dec 8, 2026.\n3) What next: the Canadian Press reports markets gave a 76% chance of a hold on Jan. 27 (LSEG); MoneySense notes a Reuters poll expecting at least one more hike. Sources disagree.\nPause or more hikes? Tell me your guess below.\n\nRenewing in 2027? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #GTArealestate #keyswithkrishna",
@@ -288,7 +288,11 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r2-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r2-tt6061.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r2-yt6210.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r2-yt6210.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 16:09:23 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "location_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 16:09:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "audio_name_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 16:09:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261210-r3",
