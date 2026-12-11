@@ -299,7 +299,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-10T20:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Milton. $900K home. Monthly mortgage?\n\nExample only, in Milton terms (TRREB's November 2026 average price in Milton was $890,300, via Zoocasa): a $900,000 home with 20% down.\n1) Down payment: $900,000 x 20% = $180,000.\n2) Mortgage: $900,000 - $180,000 = $720,000.\n3) Monthly mortgage at 4.39%, 25-year amortization, interest compounded semi-annually: about $3,941.\nThat is before property tax, insurance and utilities. 4.39% was the lowest advertised 5-year fixed rate on Dec 8, 2026 (Ratehub, via MoneySense); your rate will differ. Lenders also test your mortgage at a higher qualifying rate (OSFI: the greater of the contract rate plus 2% or 5.25%, so 6.39% here), which can affect what you qualify for.\n\nBuying in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nCalculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #mortgagemath #keyswithkrishna",
@@ -412,7 +412,11 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r3-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r3-tt6569.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r3-yt6677.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r3-yt6677.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 17:07:08 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "location_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 17:07:08 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "audio_name_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 17:07:08 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261210-r4",
