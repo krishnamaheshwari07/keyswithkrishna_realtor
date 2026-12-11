@@ -423,7 +423,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-10T21:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Etobicoke sellers. Surprise closing costs?\n\nSelling in Etobicoke? Four things that can come off your proceeds, so you are not surprised at closing: 1) Mortgage payout: ask your lender for a payout statement, since a penalty may apply if you break your term. 2) Legal fees and closing adjustments, like property tax and utilities. 3) Commission is negotiable, so get the terms in writing before you sign a listing agreement. 4) Ask for a net sheet before listing, a written estimate of what you would keep. Estimates only; costs vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free seller checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #sellingyourhome #torontorealestate #keyswithkrishna",
@@ -530,7 +530,11 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r4-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r4-tt7057.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r4-yt7174.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-10/d20261210-r4-yt7174.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 18:06:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "location_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 18:06:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "audio_name_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 10-Dec-26 18:06:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261210-r5",
