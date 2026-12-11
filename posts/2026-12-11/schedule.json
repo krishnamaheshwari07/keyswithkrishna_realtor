@@ -1,493 +1,553 @@
 [
- {
-  "id": "d20261211-r1",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-11T11:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Mississauga condo. Hidden bill waiting?\n\nBuying a condo in Mississauga? Four things to line up before you waive your conditions, to confirm with your lawyer: 1) Ask for the condo's status certificate. 2) Check the reserve fund; a thin one may lead to special assessments later. 3) Look for lawsuits and rising monthly fees, and have your lawyer review it. 4) Order it early and ask your Realtor when your condition deadline ends. Contents and timelines vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #condobuyer #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r1.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-11/d20261211-r1-frames/f01.png",
-    "say": "Mississauga condo. Hidden bill waiting?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r1-frames/f02.png",
-    "say": "First, ask for the condo's status certificate before you waive your conditions.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r1-frames/f03.png",
-    "say": "Next, look at the reserve fund, because a thin one may lead to special assessments later.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r1-frames/f04.png",
-    "say": "Now the twist. Then, check for lawsuits and rising monthly condo fees, and have your lawyer review it.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r1-frames/f05.png",
-    "say": "Finally, order it early, and ask your Realtor when your condition deadline ends.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r1-frames/f06.png",
-    "say": "Like, comment and share this with someone buying a condo in Mississauga. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "MISSISSAUGA",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Mississauga condo. *Hidden bill waiting?",
-     "kick": "BEFORE YOU WAIVE",
-     "prop": "clipboard"
+  {
+    "id": "d20261211-r1",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-11T11:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Mississauga condo. Hidden bill waiting?\n\nBuying a condo in Mississauga? Four things to line up before you waive your conditions, to confirm with your lawyer: 1) Ask for the condo's status certificate. 2) Check the reserve fund; a thin one may lead to special assessments later. 3) Look for lawsuits and rising monthly fees, and have your lawyer review it. 4) Order it early and ask your Realtor when your condition deadline ends. Contents and timelines vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #condobuyer #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r1-vo92733.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-11/d20261211-r1-frames/f01.png",
+        "say": "Mississauga condo. Hidden bill waiting?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r1-frames/f02.png",
+        "say": "First, ask for the condo's status certificate before you waive your conditions.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r1-frames/f03.png",
+        "say": "Next, look at the reserve fund, because a thin one may lead to special assessments later.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r1-frames/f04.png",
+        "say": "Now the twist. Then, check for lawsuits and rising monthly condo fees, and have your lawyer review it.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r1-frames/f05.png",
+        "say": "Finally, order it early, and ask your Realtor when your condition deadline ends.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r1-frames/f06.png",
+        "say": "Like, comment and share this with someone buying a condo in Mississauga. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "MISSISSAUGA",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Mississauga condo. *Hidden bill waiting?",
+          "kick": "BEFORE YOU WAIVE",
+          "prop": "clipboard"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Ask for the condo's status certificate before you waive your conditions.",
+          "short": "Status certificate"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "cheque",
+          "text": "Check the reserve fund. A thin one may lead to special assessments later.",
+          "short": "Reserve fund"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "lawyer",
+          "text": "Look for lawsuits and rising monthly fees. Have your lawyer review it.",
+          "short": "Lawsuits and fees"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "calendar",
+          "text": "Order it early. Ask your Realtor when your condition deadline ends.",
+          "short": "Order early",
+          "note": "Contents and timelines vary. Ask your lawyer."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a condo buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Ask for the condo's status certificate before you waive your conditions.",
-     "short": "Status certificate"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "cheque",
-     "text": "Check the reserve fund. A thin one may lead to special assessments later.",
-     "short": "Reserve fund"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "lawyer",
-     "text": "Look for lawsuits and rising monthly fees. Have your lawyer review it.",
-     "short": "Lawsuits and fees"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "calendar",
-     "text": "Order it early. Ask your Realtor when your condition deadline ends.",
-     "short": "Order early",
-     "note": "Contents and timelines vary. Ask your lawyer."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a condo buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "fear of a surprise bill, relief from a four-step check",
+    "share_reason": "a friend buying their first condo",
+    "format": "step-by-step (buying process: condo status certificate before waiving conditions)",
+    "hook_pattern": "2 cost of a mistake (waiving before reading the status certificate, Mississauga condo)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 25.8,
+    "vo_frame_seconds": [
+      2.38,
+      3.74,
+      4.78,
+      5.26,
+      3.96,
+      5.67
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r1-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r1-tt92745.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r1-yt92842.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of a surprise bill, relief from a four-step check",
-  "share_reason": "a friend buying their first condo",
-  "format": "step-by-step (buying process: condo status certificate before waiving conditions)",
-  "hook_pattern": "2 cost of a mistake (waiving before reading the status certificate, Mississauga condo)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261211-s1",
-  "type": "story",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-11T12:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "$2,500 a month in Kitchener. What home?\n\nNew Reel on my page tonight at 7 p.m.: working backwards from an example $2,500 monthly mortgage budget in Kitchener, and what the stress test could change.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #mortgagemath #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-s1.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261211-f1",
-  "type": "feed",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-11T16:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Toronto resales: weakest since 2008.\n\nRBC Economics (Dec 7, 2026), using early local board data for November 2026: Toronto resales fell 9.2% from October and 10% from a year ago, the weakest since 2008. The MLS Home Price Index fell 0.6% from October and is down 4.4% year over year, and about 28% below the 2022 peak. RBC expects softness to persist in the near term. One month is not a trend and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: RBC Economics, \"Canada's housing markets slip further as buyers dither\", Dec 7, 2026, checked Dec 11, 2026.\n\nBuying or selling in Toronto or Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#torontorealestate #GTArealestate #housingmarket #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-f1.png",
-  "brand_corner": "logo",
-  "format": "single post, market stats (Toronto, Nov 2026, RBC)",
-  "hook_pattern": "3 number that demands explanation (weakest since 2008)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261211-s2",
-  "type": "story",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-11T17:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Closing in Georgetown? Plan the day.\n\nNew Reel on my page tonight at 8 p.m.: three things to confirm with your lawyer before closing day in Georgetown.\n\nClosing soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #closingday #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-s2.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "4 direct address with a stake (teases tonight's closing Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261211-r2",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-11T19:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Kitchener. $2,500 a month. What home?\n\nExample only: working backwards from a $2,500 monthly mortgage budget in Kitchener.\n1) At 4.39%, 25-year amortization, interest compounded semi-annually, $2,500 a month supports about $456,700 of mortgage.\n2) Add a $140,000 down payment: about $596,700 home price.\n3) Lenders also test your finances at a higher qualifying rate (OSFI: the greater of 5.25% or the contract rate plus 2%, so 6.39% here). At 6.39%, the same $2,500 a month supports about $377,000, roughly $79,700 less.\nThis is a simplified payment illustration, not a qualification: lenders look at your income and debts, and property tax, heat and other costs also count. 4.39% was the lowest advertised 5-year fixed rate on Ratehub on Dec 11, 2026; your rate will differ.\n\nBuying in Kitchener-Waterloo? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #waterlooregion #mortgagemath #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r2.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-11/d20261211-r2-frames/f01.png",
-    "say": "Kitchener. Twenty-five hundred a month. What home?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r2-frames/f02.png",
-    "say": "First, twenty-five hundred dollars a month supports about four hundred fifty-six thousand, seven hundred dollars of mortgage at four point three nine percent.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r2-frames/f03.png",
-    "say": "Next, add one hundred forty thousand dollars down, and that points to a home around five hundred ninety-six thousand, seven hundred.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r2-frames/f04.png",
-    "say": "Here's the part people miss. Then, lenders test your income at six point three nine percent, where that same twenty-five hundred supports only three hundred seventy-seven thousand dollars.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r2-frames/f05.png",
-    "say": "So all in, the stress test could cut about seventy-nine thousand, seven hundred dollars from your mortgage room.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r2-frames/f06.png",
-    "say": "Like, comment and share this with someone buying in Kitchener. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "MONEY MATH",
-   "area": "KITCHENER (KWC)",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Kitchener. $2,500 a month. *What home?",
-     "kick": "STRESS TEST",
-     "prop": "calculator"
-    },
-    {
-     "kind": "calc",
-     "n": 1,
-     "of": 3,
-     "prop": "calculator",
-     "text": "Mortgage $2,500 a month supports",
-     "value": "$456,700",
-     "formula": "4.39%, 25 years, compounded semi-annually",
-     "running": "$456,700 mortgage"
-    },
-    {
-     "kind": "calc",
-     "n": 2,
-     "of": 3,
-     "prop": "piggy",
-     "text": "Add a $140,000 down payment",
-     "value": "$596,700",
-     "formula": "$456,700 + $140,000",
-     "running": "$596,700 home price"
-    },
-    {
-     "kind": "calc",
-     "n": 3,
-     "of": 3,
-     "prop": "chart",
-     "text": "Same $2,500 at the 6.39% test rate",
-     "value": "$377,000",
-     "formula": "6.39%, 25 years, compounded semi-annually",
-     "running": "$377,000 mortgage"
-    },
-    {
-     "kind": "total",
-     "text": "Mortgage room lost at the test rate",
-     "value": "$79,700",
-     "sub": "$456,700 - $377,000. Lenders decide what you qualify for",
-     "note": "Example only: $2,500 monthly mortgage, 5-year fixed at 4.39% (lowest advertised rate, Ratehub, Dec 11, 2026), 25-year amortization, semi-annual compounding. Test rate = greater of 5.25% or contract rate + 2% (OSFI). Not mortgage, tax or legal advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Kitchener buyer",
-     "fine": "Example only. Not mortgage, tax or legal advice."
-    }
-   ]
+  {
+    "id": "d20261211-s1",
+    "type": "story",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-11T12:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "$2,500 a month in Kitchener. What home?\n\nNew Reel on my page tonight at 7 p.m.: working backwards from an example $2,500 monthly mortgage budget in Kitchener, and what the stress test could change.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #mortgagemath #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-s1.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise that the stress test shrinks the number",
-  "share_reason": "the partner you are buying with",
-  "format": "money-math (everyday, $2,500 monthly mortgage budget works backwards to a price, then the stress test)",
-  "hook_pattern": "11 interactive guess / 5 timing objection (monthly budget, stress test twist)",
-  "audience": "buyer",
-  "series": "money-math",
-  "math_level": "everyday"
- },
- {
-  "id": "d20261211-r3",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-11T20:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Georgetown closing day. No keys yet?\n\nClosing in Georgetown? Three things to confirm with your lawyer before closing day: 1) How and when to send your closing funds. 2) Keys usually come after your lawyer confirms the transfer is registered. 3) Don't book movers for first thing; ask your lawyer and Realtor about timing. Timing varies by closing.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #closingday #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r3.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-11/d20261211-r3-frames/f01.png",
-    "say": "Georgetown closing day. Where are your keys?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r3-frames/f02.png",
-    "say": "First, ask your lawyer exactly how and when to send your closing funds before closing day.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r3-frames/f03.png",
-    "say": "Now the twist. Next, keys usually come only after your lawyer confirms the transfer is registered.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r3-frames/f04.png",
-    "say": "Finally, don't book movers for first thing, and ask your lawyer and Realtor about timing.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r3-frames/f05.png",
-    "say": "Like, comment and share this with someone closing in Georgetown this year. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "HALTON HILLS (GEORGETOWN)",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Georgetown closing day. *No keys yet?",
-     "kick": "FUNDS LATE?",
-     "prop": "keys"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 3,
-     "prop": "cheque",
-     "text": "Ask your lawyer how and when to send your closing funds before closing day.",
-     "short": "Closing funds"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 3,
-     "prop": "lawyer",
-     "text": "Keys usually come after your lawyer confirms the transfer is registered.",
-     "short": "Registration"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 3,
-     "prop": "movingbox",
-     "text": "Don't book movers for first thing. Ask your lawyer and Realtor about timing.",
-     "short": "Plan the day",
-     "note": "Timing varies by closing."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with someone closing this year",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261211-f1",
+    "type": "feed",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-11T16:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Toronto resales: weakest since 2008.\n\nRBC Economics (Dec 7, 2026), using early local board data for November 2026: Toronto resales fell 9.2% from October and 10% from a year ago, the weakest since 2008. The MLS Home Price Index fell 0.6% from October and is down 4.4% year over year, and about 28% below the 2022 peak. RBC expects softness to persist in the near term. One month is not a trend and every home is different, so ask your Realtor\u00ae for recent sold prices near you.\nSource: RBC Economics, \"Canada's housing markets slip further as buyers dither\", Dec 7, 2026, checked Dec 11, 2026.\n\nBuying or selling in Toronto or Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#torontorealestate #GTArealestate #housingmarket #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-f1.png",
+    "brand_corner": "logo",
+    "format": "single post, market stats (Toronto, Nov 2026, RBC)",
+    "hook_pattern": "3 number that demands explanation (weakest since 2008)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "anxiety about moving day, relief from a clear order of events",
-  "share_reason": "a friend closing this year",
-  "format": "step-by-step (buying process: closing day funds, registration, keys)",
-  "hook_pattern": "7 specific scene cold open (closing day, no keys)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261211-r4",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-11T21:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Caledon septic system. Surprise bill?\n\nBuying a rural home in Caledon? Three checks that can help you avoid surprises, to confirm with your lawyer and inspector: 1) Make the offer conditional on a septic inspection by a qualified company. 2) On a well? Ask for a water quality test and the flow rate before you waive. 3) Ask for permits and past service records, and have your lawyer look them over. Requirements vary by property.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #ruralhome #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r4.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-11/d20261211-r4-frames/f01.png",
-    "say": "Caledon septic system. Surprise bill?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r4-frames/f02.png",
-    "say": "First, ask your Realtor to make the offer conditional on a septic inspection by a qualified company.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r4-frames/f03.png",
-    "say": "Here's the part people miss. Next, if there's a well, ask for a water quality test and the flow rate before you waive.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r4-frames/f04.png",
-    "say": "Finally, ask for permits and past service records, and have your lawyer look them over.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r4-frames/f05.png",
-    "say": "Like, comment and share this with someone buying a rural home in Caledon. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYER TIPS",
-   "area": "CALEDON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Caledon septic system. *Surprise bill?",
-     "kick": "TEST FIRST",
-     "prop": "search"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 3,
-     "prop": "clipboard",
-     "text": "Ask your Realtor to make the offer conditional on a septic inspection.",
-     "short": "Septic inspection"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 3,
-     "prop": "search",
-     "text": "On a well? Ask for a water quality test and the flow rate.",
-     "short": "Water test"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 3,
-     "prop": "lawyer",
-     "text": "Ask for permits and past service records. Have your lawyer look them over.",
-     "short": "Records",
-     "note": "Requirements vary by property."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Caledon buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261211-s2",
+    "type": "story",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-11T17:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Closing in Georgetown? Plan the day.\n\nNew Reel on my page tonight at 8 p.m.: three things to confirm with your lawyer before closing day in Georgetown.\n\nClosing soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #closingday #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-s2.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "4 direct address with a stake (teases tonight's closing Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of a costly repair, relief from a short checklist",
-  "share_reason": "a friend eyeing acreage",
-  "format": "mistake-then-fix (rural purchase: septic and well checks)",
-  "hook_pattern": "2 cost of a mistake (skipping septic and well checks, Caledon)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261211-r5",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-11T22:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Brampton bidding war. Skip the inspection?\n\nLosing bidding wars in Brampton is stressful, but skipping the inspection may leave you paying for hidden defects. Ask your Realtor about a pre-offer inspection, and ask your lawyer what each choice means for you. Availability varies by listing.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #homeinspection #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r5.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-11/d20261211-r5-frames/f01.png",
-    "say": "Brampton bidding war. Skip the inspection?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r5-frames/f02.png",
-    "say": "Skipping the inspection may leave you paying for hidden defects, so ask your Realtor about a pre-offer inspection.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-11/d20261211-r5-frames/f03.png",
-    "say": "Like, comment and share this with someone in a Brampton bidding war. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "QUICK TIP",
-   "area": "BRAMPTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Brampton bidding war. *Skip inspection?",
-     "kick": "RISKY MOVE",
-     "prop": "search"
+  {
+    "id": "d20261211-r2",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-11T19:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Kitchener. $2,500 a month. What home?\n\nExample only: working backwards from a $2,500 monthly mortgage budget in Kitchener.\n1) At 4.39%, 25-year amortization, interest compounded semi-annually, $2,500 a month supports about $456,700 of mortgage.\n2) Add a $140,000 down payment: about $596,700 home price.\n3) Lenders also test your finances at a higher qualifying rate (OSFI: the greater of 5.25% or the contract rate plus 2%, so 6.39% here). At 6.39%, the same $2,500 a month supports about $377,000, roughly $79,700 less.\nThis is a simplified payment illustration, not a qualification: lenders look at your income and debts, and property tax, heat and other costs also count. 4.39% was the lowest advertised 5-year fixed rate on Ratehub on Dec 11, 2026; your rate will differ.\n\nBuying in Kitchener-Waterloo? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nCalculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #waterlooregion #mortgagemath #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r2-vo93363.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-11/d20261211-r2-frames/f01.png",
+        "say": "Kitchener. Twenty-five hundred a month. What home?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r2-frames/f02.png",
+        "say": "First, twenty-five hundred dollars a month supports about four hundred fifty-six thousand, seven hundred dollars of mortgage at four point three nine percent.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r2-frames/f03.png",
+        "say": "Next, add one hundred forty thousand dollars down, and that points to a home around five hundred ninety-six thousand, seven hundred.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r2-frames/f04.png",
+        "say": "Finally, here's the part people miss. Then, lenders test your income at six point three nine percent, where that same twenty-five hundred supports only three hundred seventy-seven thousand dollars.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r2-frames/f05.png",
+        "say": "So all in, the stress test could cut about seventy-nine thousand, seven hundred dollars from your mortgage room.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r2-frames/f06.png",
+        "say": "Like, comment and share this with someone buying in Kitchener. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "MONEY MATH",
+      "area": "KITCHENER (KWC)",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Kitchener. $2,500 a month. *What home?",
+          "kick": "STRESS TEST",
+          "prop": "calculator"
+        },
+        {
+          "kind": "calc",
+          "n": 1,
+          "of": 3,
+          "prop": "calculator",
+          "text": "Mortgage $2,500 a month supports",
+          "value": "$456,700",
+          "formula": "4.39%, 25 years, compounded semi-annually",
+          "running": "$456,700 mortgage"
+        },
+        {
+          "kind": "calc",
+          "n": 2,
+          "of": 3,
+          "prop": "piggy",
+          "text": "Add a $140,000 down payment",
+          "value": "$596,700",
+          "formula": "$456,700 + $140,000",
+          "running": "$596,700 home price"
+        },
+        {
+          "kind": "calc",
+          "n": 3,
+          "of": 3,
+          "prop": "chart",
+          "text": "Same $2,500 at the 6.39% test rate",
+          "value": "$377,000",
+          "formula": "6.39%, 25 years, compounded semi-annually",
+          "running": "$377,000 mortgage"
+        },
+        {
+          "kind": "total",
+          "text": "Mortgage room lost at the test rate",
+          "value": "$79,700",
+          "sub": "$456,700 - $377,000. Lenders decide what you qualify for",
+          "note": "Example only: $2,500 monthly mortgage, 5-year fixed at 4.39% (lowest advertised rate, Ratehub, Dec 11, 2026), 25-year amortization, semi-annual compounding. Test rate = greater of 5.25% or contract rate + 2% (OSFI). Not mortgage, tax or legal advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Kitchener buyer",
+          "fine": "Example only. Not mortgage, tax or legal advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 1,
-     "prop": "search",
-     "text": "Skipping inspection may leave you paying for hidden defects. Ask about a pre-offer inspection.",
-     "short": "Pre-offer inspection",
-     "note": "Availability varies by listing."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Brampton buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "surprise that the stress test shrinks the number",
+    "share_reason": "the partner you are buying with",
+    "format": "money-math (everyday, $2,500 monthly mortgage budget works backwards to a price, then the stress test)",
+    "hook_pattern": "11 interactive guess / 5 timing objection (monthly budget, stress test twist)",
+    "audience": "buyer",
+    "series": "money-math",
+    "math_level": "everyday",
+    "vo_status": "done",
+    "vo_seconds": 31.6,
+    "vo_frame_seconds": [
+      2.44,
+      5.69,
+      5.08,
+      8.73,
+      4.8,
+      4.86
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r2-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r2-tt93378.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r2-yt93489.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of paying for hidden defects",
-  "share_reason": "a friend in a bidding war",
-  "format": "quick-tip (bidding war and the inspection)",
-  "hook_pattern": "2 cost of a mistake / pain point (we keep losing bidding wars)",
-  "audience": "buyer"
- }
+  {
+    "id": "d20261211-r3",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-11T20:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Georgetown closing day. No keys yet?\n\nClosing in Georgetown? Three things to confirm with your lawyer before closing day: 1) How and when to send your closing funds. 2) Keys usually come after your lawyer confirms the transfer is registered. 3) Don't book movers for first thing; ask your lawyer and Realtor about timing. Timing varies by closing.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #closingday #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r3-vo93860.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-11/d20261211-r3-frames/f01.png",
+        "say": "Georgetown closing day. Where are your keys?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r3-frames/f02.png",
+        "say": "First, ask your lawyer exactly how and when to send your closing funds before closing day.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r3-frames/f03.png",
+        "say": "Now the twist. Next, keys usually come only after your lawyer confirms the transfer is registered.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r3-frames/f04.png",
+        "say": "Finally, don't book movers for first thing, and ask your lawyer and Realtor about timing.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r3-frames/f05.png",
+        "say": "Like, comment and share this with someone closing in Georgetown this year. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "HALTON HILLS (GEORGETOWN)",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Georgetown closing day. *No keys yet?",
+          "kick": "FUNDS LATE?",
+          "prop": "keys"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 3,
+          "prop": "cheque",
+          "text": "Ask your lawyer how and when to send your closing funds before closing day.",
+          "short": "Closing funds"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 3,
+          "prop": "lawyer",
+          "text": "Keys usually come after your lawyer confirms the transfer is registered.",
+          "short": "Registration"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 3,
+          "prop": "movingbox",
+          "text": "Don't book movers for first thing. Ask your lawyer and Realtor about timing.",
+          "short": "Plan the day",
+          "note": "Timing varies by closing."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with someone closing this year",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "anxiety about moving day, relief from a clear order of events",
+    "share_reason": "a friend closing this year",
+    "format": "step-by-step (buying process: closing day funds, registration, keys)",
+    "hook_pattern": "7 specific scene cold open (closing day, no keys)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 21.4,
+    "vo_frame_seconds": [
+      2.9,
+      4.31,
+      4.46,
+      4.26,
+      5.45
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r3-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r3-tt93870.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r3-yt93949.mp4"
+  },
+  {
+    "id": "d20261211-r4",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-11T21:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Caledon septic system. Surprise bill?\n\nBuying a rural home in Caledon? Three checks that can help you avoid surprises, to confirm with your lawyer and inspector: 1) Make the offer conditional on a septic inspection by a qualified company. 2) On a well? Ask for a water quality test and the flow rate before you waive. 3) Ask for permits and past service records, and have your lawyer look them over. Requirements vary by property.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #ruralhome #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r4-vo94350.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-11/d20261211-r4-frames/f01.png",
+        "say": "Caledon septic system. Surprise bill?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r4-frames/f02.png",
+        "say": "First, ask your Realtor to make the offer conditional on a septic inspection by a qualified company.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r4-frames/f03.png",
+        "say": "Next, here's the part people miss. Next, if there's a well, ask for a water quality test and the flow rate before you waive.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r4-frames/f04.png",
+        "say": "Finally, ask for permits and past service records, and have your lawyer look them over.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r4-frames/f05.png",
+        "say": "Like, comment and share this with someone buying a rural home in Caledon. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYER TIPS",
+      "area": "CALEDON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Caledon septic system. *Surprise bill?",
+          "kick": "TEST FIRST",
+          "prop": "search"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 3,
+          "prop": "clipboard",
+          "text": "Ask your Realtor to make the offer conditional on a septic inspection.",
+          "short": "Septic inspection"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 3,
+          "prop": "search",
+          "text": "On a well? Ask for a water quality test and the flow rate.",
+          "short": "Water test"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 3,
+          "prop": "lawyer",
+          "text": "Ask for permits and past service records. Have your lawyer look them over.",
+          "short": "Records",
+          "note": "Requirements vary by property."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Caledon buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of a costly repair, relief from a short checklist",
+    "share_reason": "a friend eyeing acreage",
+    "format": "mistake-then-fix (rural purchase: septic and well checks)",
+    "hook_pattern": "2 cost of a mistake (skipping septic and well checks, Caledon)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 23.5,
+    "vo_frame_seconds": [
+      2.65,
+      4.98,
+      5.1,
+      4.8,
+      5.95
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r4-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r4-tt94362.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r4-yt94446.mp4"
+  },
+  {
+    "id": "d20261211-r5",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-11T22:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Brampton bidding war. Skip the inspection?\n\nLosing bidding wars in Brampton is stressful, but skipping the inspection may leave you paying for hidden defects. Ask your Realtor about a pre-offer inspection, and ask your lawyer what each choice means for you. Availability varies by listing.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #homeinspection #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r5-vo94682.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-11/d20261211-r5-frames/f01.png",
+        "say": "Brampton bidding war. Skip the inspection?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r5-frames/f02.png",
+        "say": "Skipping the inspection may leave you paying for hidden defects, so ask your Realtor about a pre-offer inspection.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-11/d20261211-r5-frames/f03.png",
+        "say": "Like, comment and share this with someone in a Brampton bidding war. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "QUICK TIP",
+      "area": "BRAMPTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Brampton bidding war. *Skip inspection?",
+          "kick": "RISKY MOVE",
+          "prop": "search"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 1,
+          "prop": "search",
+          "text": "Skipping inspection may leave you paying for hidden defects. Ask about a pre-offer inspection.",
+          "short": "Pre-offer inspection",
+          "note": "Availability varies by listing."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Brampton buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of paying for hidden defects",
+    "share_reason": "a friend in a bidding war",
+    "format": "quick-tip (bidding war and the inspection)",
+    "hook_pattern": "2 cost of a mistake / pain point (we keep losing bidding wars)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 13.4,
+    "vo_frame_seconds": [
+      2.38,
+      4.83,
+      6.18
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r5-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r5-tt94689.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-11/d20261211-r5-yt94739.mp4"
+  }
 ]
