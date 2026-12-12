@@ -1,0 +1,506 @@
+[
+ {
+  "id": "d20261212-r1",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-12T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Milton open house. Sign in first?\n\nTouring open houses in Milton this weekend? Four things to do, to confirm with your Realtor®: 1) Ask who the host works for before you share your budget or plans. 2) Ask how your sign-in details will be used. 3) Check noise, traffic and the neighbours' yards, not just the kitchen. 4) Ask your own Realtor for recent sold prices nearby before you fall for it. Open house practices vary.\n\nTouring homes in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #openhouse #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-12/d20261212-r1-frames/f01.png",
+    "say": "Milton open house. Sign in first?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r1-frames/f02.png",
+    "say": "First, ask who the host actually works for before you share your budget or plans.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r1-frames/f03.png",
+    "say": "Now the twist. Next, ask how your sign-in details will be used before you write them down.",
+    "min": 4.0
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r1-frames/f04.png",
+    "say": "Then, check the noise, the traffic and the neighbours' yards, not just the kitchen.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r1-frames/f05.png",
+    "say": "Finally, ask your own Realtor for recent sold prices nearby before you fall for it.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone touring open houses in Milton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "MILTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Milton open house. *Sign in?",
+     "kick": "READ FIRST",
+     "prop": "clipboard"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "handshake",
+     "text": "Ask who the host works for before you share your budget.",
+     "short": "Who is hosting"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Ask how your sign-in details will be used.",
+     "short": "Sign-in sheet"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "search",
+     "text": "Check noise, traffic and neighbours' yards, not just the kitchen.",
+     "short": "Look and listen"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "chart",
+     "text": "Ask your own Realtor for recent sold prices nearby first.",
+     "short": "Sold prices",
+     "note": "Open house practices vary. Ask your Realtor."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Milton buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of sharing too much, relief from a four-step habit",
+  "share_reason": "a friend touring open houses this weekend",
+  "format": "step-by-step (buying process: open house day)",
+  "hook_pattern": "4 direct address with a stake (Milton open house, sign-in)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261212-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-12T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "One extra payment a year in Georgetown?\n\nNew Reel on my page tonight at 7 p.m.: what paying an example $600,000 mortgage biweekly instead of monthly could change.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #mortgagemath #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261212-f1",
+  "type": "feed",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-12T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "GTA townhouse sales: down 18.5%.\n\nTRREB's November 2026 figures, reported by The Canadian Press on Dec 3, 2026: GTA sales were down 9.9% from November 2025 overall. By home type, townhouse sales were down 18.5%, condo apartment sales down 9.8%, semi-detached down 9.3% and detached down 7.4%. TRREB's chief information officer said that if there is some support for prices early in 2027, sales could pick up into spring. One month is not a trend and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: TRREB via The Canadian Press, \"Toronto home sales fall in November but board optimistic buyers will return in 2027\", Dec 3, 2026, checked Dec 12, 2026.\n\nBuying or selling in the GTA? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#GTArealestate #torontorealestate #housingmarket #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, market stats (TRREB Nov 2026 by home type)",
+  "hook_pattern": "3 number that demands explanation (townhouse down 18.5%)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261212-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-12T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Seller says 'no issues'? Read this.\n\nNew Reel on my page tonight at 8 p.m.: four steps to take in Cambridge when a seller says there are no issues.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#cambridgeontario #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address with a stake (teases tonight's Cambridge Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261212-r2",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-12T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Georgetown, $600K mortgage. Pay biweekly?\n\nExample only: a $600,000 mortgage in Georgetown.\n1) At 4.39%, 25-year amortization, interest compounded semi-annually, the monthly mortgage is about $3,284, with about $385,274 of interest over 25 years.\n2) Accelerated biweekly means paying half of that, about $1,642, every two weeks: 26 payments a year, which adds up to one extra monthly payment a year.\n3) The same mortgage could be paid off in about 21.7 years, with about $327,719 of interest, roughly $57,555 less.\nThis assumes your lender offers accelerated biweekly payments and the rate stays the same for the whole term; terms vary by lender. 4.39% was the lowest advertised 5-year fixed rate on Ratehub on Dec 11, 2026; your rate will differ.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #mortgagemath #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-12/d20261212-r2-frames/f01.png",
+    "say": "Georgetown. Six hundred thousand dollar mortgage. Pay biweekly?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r2-frames/f02.png",
+    "say": "First, a six hundred thousand dollar mortgage at four point three nine percent is about three thousand, two hundred eighty-four dollars a month.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r2-frames/f03.png",
+    "say": "Next, pay half of that, sixteen hundred forty-two dollars, every two weeks. That's twenty-six payments, so one extra monthly payment a year.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r2-frames/f04.png",
+    "say": "Here's the part people miss. Then, the same mortgage could be paid off in about twenty-one point seven years instead of twenty-five.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r2-frames/f05.png",
+    "say": "So all in, that's about fifty-seven thousand, five hundred fifty-five dollars less interest, if your lender offers it and your rate stays put.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r2-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Georgetown. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "MONEY MATH",
+   "area": "HALTON HILLS (GEORGETOWN)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Georgetown, $600K mortgage. *Pay biweekly?",
+     "kick": "ONE EXTRA PAYMENT",
+     "prop": "calculator"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 3,
+     "prop": "calculator",
+     "text": "Monthly mortgage on $600,000",
+     "value": "$3,284",
+     "formula": "4.39%, 25 years, compounded semi-annually",
+     "running": "$385,274 interest over 25 years"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 3,
+     "prop": "calendar",
+     "text": "Pay half, every two weeks",
+     "value": "$1,642",
+     "formula": "$3,284 / 2, 26 payments a year",
+     "running": "one extra monthly payment a year"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 3,
+     "prop": "chart",
+     "text": "Paid off sooner",
+     "value": "21.7 yrs",
+     "formula": "instead of 25 years",
+     "running": "$327,719 interest"
+    },
+    {
+     "kind": "total",
+     "text": "Interest could drop by about",
+     "value": "$57,555",
+     "sub": "$385,274 - $327,719. Lender biweekly terms vary",
+     "note": "Example only: $600,000 mortgage, 5-year fixed at 4.39% (lowest advertised rate, Ratehub, Dec 11, 2026), 25-year amortization, semi-annual compounding, accelerated biweekly payments of half the monthly amount, rate held for the whole term. Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Georgetown buyer",
+     "fine": "Example only. Not mortgage, tax or legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise at how much one extra payment changes",
+  "share_reason": "the partner you are buying with",
+  "format": "money-math (everyday, $600K mortgage: accelerated biweekly vs monthly)",
+  "hook_pattern": "3 number that demands explanation / 11 interactive guess (biweekly vs monthly)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261212-r3",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-12T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Cambridge: 'No issues.' Trust it?\n\nBuying in Cambridge and the seller says there are no issues? Four steps, to confirm with your Realtor® and lawyer: 1) Ask whether the seller filled out a Seller Property Information Statement. 2) Remember it's the seller's own words, not an inspection. 3) Still book your own inspection and ask about any blank answers. 4) Have your lawyer review your conditions before you waive. Completing the form is the seller's choice.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#cambridgeontario #kitchenerwaterloo #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-12/d20261212-r3-frames/f01.png",
+    "say": "Cambridge seller says no issues. Trust it?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r3-frames/f02.png",
+    "say": "First, ask whether the seller filled out a Seller Property Information Statement.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r3-frames/f03.png",
+    "say": "Now the twist. Next, remember it's the seller's own words, not an inspection.",
+    "min": 4.0
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r3-frames/f04.png",
+    "say": "Then, still book your own inspection, and ask your Realtor about any blank answers.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r3-frames/f05.png",
+    "say": "Finally, have your lawyer review your conditions before you waive.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r3-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Cambridge. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "CAMBRIDGE (KWC)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Cambridge: 'No issues.' *Trust it?",
+     "kick": "READ THE FORM",
+     "prop": "clipboard"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Ask if the seller filled out a Seller Property Information Statement.",
+     "short": "Ask for the form"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "shield",
+     "text": "It's the seller's own words, not an inspection.",
+     "short": "Know its limits"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "search",
+     "text": "Still book your own inspection and ask about blank answers.",
+     "short": "Your inspection"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Have your lawyer review your conditions before you waive.",
+     "short": "Lawyer review",
+     "note": "Completing the form is the seller's choice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Cambridge buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "doubt, relief from a four-step check",
+  "share_reason": "a friend buying in Cambridge or Kitchener",
+  "format": "step-by-step (buying process: Seller Property Information Statement)",
+  "hook_pattern": "10 too-honest / call-out (the seller says no issues)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261212-r4",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-12T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Etobicoke offer accepted. No lawyer yet?\n\nBuying in Etobicoke? Pick your real estate lawyer before you make an offer, so they can review the agreement before your conditions deadline. Timelines vary, so ask your Realtor® what yours looks like.\n\nBuying in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #firsttimebuyer #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-12/d20261212-r4-frames/f01.png",
+    "say": "Etobicoke offer accepted. No lawyer yet?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r4-frames/f02.png",
+    "say": "Pick your real estate lawyer before you make an offer, so they can review the agreement before your conditions deadline.",
+    "min": 6.0
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r4-frames/f03.png",
+    "say": "Like, comment and share this with someone buying in Etobicoke. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "QUICK TIP",
+   "area": "ETOBICOKE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Etobicoke offer accepted. *No lawyer?",
+     "kick": "CLOCK STARTS",
+     "prop": "lawyer"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "lawyer",
+     "text": "Pick your real estate lawyer before you make an offer, so they can review it in time.",
+     "short": "Lawyer first",
+     "note": "Timelines vary. Ask your Realtor."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Etobicoke buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a missed deadline",
+  "share_reason": "a friend about to make an offer",
+  "format": "quick-tip (lawyer before the offer)",
+  "hook_pattern": "7 specific scene cold open (offer accepted, no lawyer)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261212-r5",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-12T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Oakville parking spot. Own it?\n\nBuying a condo in Oakville? Three things to confirm with your lawyer about the parking spot: 1) Ask whether it's owned or exclusive-use common property. 2) Check the status certificate for parking rules and fees. 3) Ask your lawyer how the spot shows up in the title and documents. Condo documents vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #condobuyer #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-12/d20261212-r5-frames/f01.png",
+    "say": "Oakville condo. Do you own the parking spot?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r5-frames/f02.png",
+    "say": "First, ask whether the parking spot is owned, or exclusive-use common property.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r5-frames/f03.png",
+    "say": "Now the twist. Next, check the status certificate for parking rules and fees.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r5-frames/f04.png",
+    "say": "Finally, ask your lawyer how the spot shows up in the title and documents.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-12/d20261212-r5-frames/f05.png",
+    "say": "Like, comment and share this with someone buying a condo in Oakville. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "OAKVILLE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Oakville parking spot. *Own it?",
+     "kick": "CHECK TITLE",
+     "prop": "keys"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 3,
+     "prop": "keys",
+     "text": "Ask if the parking spot is owned or exclusive-use.",
+     "short": "Owned or not"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 3,
+     "prop": "clipboard",
+     "text": "Check the status certificate for parking rules and fees.",
+     "short": "Read the rules"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 3,
+     "prop": "lawyer",
+     "text": "Ask your lawyer how the spot shows up in the title.",
+     "short": "Ask your lawyer",
+     "note": "Condo documents vary."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Oakville condo buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "doubt about what you actually own, relief from three questions",
+  "share_reason": "a friend buying a condo",
+  "format": "step-by-step (condo parking: owned or exclusive use)",
+  "hook_pattern": "2 cost of a mistake (assuming the parking spot comes with the unit)",
+  "audience": "buyer"
+ }
+]
