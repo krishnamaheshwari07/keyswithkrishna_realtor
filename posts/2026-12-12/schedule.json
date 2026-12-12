@@ -155,7 +155,7 @@
     "type": "story",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-12T17:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Seller says 'no issues'? Read this.\n\nNew Reel on my page tonight at 8 p.m.: four steps to take in Cambridge when a seller says there are no issues.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#cambridgeontario #homebuyertips #keyswithkrishna",
@@ -163,7 +163,8 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "4 direct address with a stake (teases tonight's Cambridge Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261212-r2",
