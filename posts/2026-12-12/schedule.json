@@ -489,7 +489,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-12T22:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Oakville parking spot. Own it?\n\nBuying a condo in Oakville? Three things to confirm with your lawyer about the parking spot: 1) Ask whether it's owned or exclusive-use common property. 2) Check the status certificate for parking rules and fees. 3) Ask your lawyer how the spot shows up in the title and documents. Condo documents vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #condobuyer #keyswithkrishna",
@@ -582,6 +582,10 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r5-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r5-tt80259.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r5-yt80348.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-12/d20261212-r5-yt80348.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Saturday, 12-Dec-26 19:39:50 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "location_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Saturday, 12-Dec-26 19:39:50 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "audio_name_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Saturday, 12-Dec-26 19:39:50 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "error": "HTTP Error 400: Bad Request"
   }
 ]
