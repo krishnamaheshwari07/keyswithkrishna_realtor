@@ -1,99 +1,14 @@
 {
-  "checked_at": "2026-12-08T00:35:23+00:00",
+  "checked_at": "2026-12-14T14:09:41+00:00",
   "graph_version": "v23.0",
   "instagram": {
     "probes": [
       {
         "name": "profile (me)",
-        "ok": true
-      },
-      {
-        "name": "account insight: reach",
-        "ok": true
-      },
-      {
-        "name": "account insight: follower_count",
-        "ok": true
-      },
-      {
-        "name": "account insight: views",
-        "ok": true
-      },
-      {
-        "name": "account insight: profile_views",
-        "ok": true
-      },
-      {
-        "name": "account insight: accounts_engaged",
-        "ok": true
-      },
-      {
-        "name": "account insight: total_interactions",
-        "ok": true
-      },
-      {
-        "name": "account insight: likes",
-        "ok": true
-      },
-      {
-        "name": "account insight: comments",
-        "ok": true
-      },
-      {
-        "name": "account insight: saves",
-        "ok": true
-      },
-      {
-        "name": "account insight: shares",
-        "ok": true
-      },
-      {
-        "name": "account insight: replies",
-        "ok": true
-      },
-      {
-        "name": "account insight: website_clicks",
-        "ok": true
-      },
-      {
-        "name": "account insight: reach by follower / non-follower",
-        "ok": true
-      },
-      {
-        "name": "list media",
-        "ok": true
-      },
-      {
-        "name": "list live stories",
-        "ok": true
-      },
-      {
-        "name": "media insights: feed",
-        "ok": true,
-        "posts_with_data": 121,
-        "posts_seen": 124
-      },
-      {
-        "name": "media insights: carousel",
-        "ok": true,
-        "posts_with_data": 7,
-        "posts_seen": 8
-      },
-      {
-        "name": "media insights: reel",
-        "ok": true,
-        "posts_with_data": 274,
-        "posts_seen": 280
-      },
-      {
-        "name": "media insights: story",
-        "ok": true,
-        "posts_with_data": 28,
-        "posts_seen": 28
-      },
-      {
-        "name": "content publishing limit",
-        "ok": true
+        "ok": false,
+        "code": 190,
+        "subcode": 0,
+        "message": "Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Monday, 14-Dec-26 06:09:41 PST."
       }
     ]
   },
@@ -163,7 +78,15 @@
     "token_expires_at": 0,
     "token_data_access_expires_at": 1799709899
   },
-  "failed_probes": [],
+  "failed_probes": [
+    {
+      "platform": "instagram",
+      "what": "profile (me)",
+      "permission_problem": true,
+      "code": 190,
+      "message": "Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Monday, 14-Dec-26 06:09:41 PST."
+    }
+  ],
   "tokens_missing_for": [],
-  "all_insights_readable": true
+  "all_insights_readable": false
 }
