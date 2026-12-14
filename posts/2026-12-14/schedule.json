@@ -155,7 +155,7 @@
     "type": "story",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-14T17:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Leaving a showing? Miss this?\n\nNew Reel on my page tonight at 9 p.m.: one quick thing to find before you leave a showing.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
@@ -163,7 +163,8 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "6 tease + reveal (teases tonight's quick-tip Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261214-r2",
