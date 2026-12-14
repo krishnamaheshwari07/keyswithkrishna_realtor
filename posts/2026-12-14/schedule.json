@@ -1,495 +1,555 @@
 [
- {
-  "id": "d20261214-r1",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-14T11:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Signing a Brampton offer? Read this.\n\nBefore you sign an offer in Brampton, four things to review with your Realtor® and lawyer: 1) Check every condition and its deadline, down to the date and time. 2) Confirm the deposit amount and when it's due. 3) List what stays with the house: appliances, light fixtures and rented equipment. 4) Review it with your Realtor® and lawyer before you sign. Offer terms vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r1.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-14/d20261214-r1-frames/f01.png",
-    "say": "Brampton offer on the table. What's missing?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r1-frames/f02.png",
-    "say": "First, check every condition and its deadline, down to the date and the time.",
-    "min": 4.25
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r1-frames/f03.png",
-    "say": "Now the twist. Next, confirm how much the deposit is and exactly when it's due.",
-    "min": 4.25
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r1-frames/f04.png",
-    "say": "Then, list what stays with the house: appliances, light fixtures and anything rented.",
-    "min": 4.0
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r1-frames/f05.png",
-    "say": "Finally, go through it with your Realtor and your lawyer before you sign.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r1-frames/f06.png",
-    "say": "Like, comment and share this with the person you're buying with. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "BRAMPTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Signing a Brampton offer? *Read this.",
-     "kick": "BEFORE YOU SIGN",
-     "prop": "clipboard"
+  {
+    "id": "d20261214-r1",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-14T11:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Signing a Brampton offer? Read this.\n\nBefore you sign an offer in Brampton, four things to review with your Realtor\u00ae and lawyer: 1) Check every condition and its deadline, down to the date and time. 2) Confirm the deposit amount and when it's due. 3) List what stays with the house: appliances, light fixtures and rented equipment. 4) Review it with your Realtor\u00ae and lawyer before you sign. Offer terms vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r1-vo50997.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-14/d20261214-r1-frames/f01.png",
+        "say": "Brampton offer on the table. What's missing?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r1-frames/f02.png",
+        "say": "First, check every condition and its deadline, down to the date and the time.",
+        "min": 4.25
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r1-frames/f03.png",
+        "say": "Now the twist. Next, confirm how much the deposit is and exactly when it's due.",
+        "min": 4.25
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r1-frames/f04.png",
+        "say": "Then, list what stays with the house: appliances, light fixtures and anything rented.",
+        "min": 4.0
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r1-frames/f05.png",
+        "say": "Finally, go through it with your Realtor and your lawyer before you sign.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r1-frames/f06.png",
+        "say": "Like, comment and share this with the person you're buying with. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "BRAMPTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Signing a Brampton offer? *Read this.",
+          "kick": "BEFORE YOU SIGN",
+          "prop": "clipboard"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Check each condition and its deadline, date and time.",
+          "short": "Conditions"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "cheque",
+          "text": "Confirm the deposit amount and when it is due.",
+          "short": "Deposit"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "house",
+          "text": "List what stays: appliances, fixtures and rented equipment.",
+          "short": "What stays"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "lawyer",
+          "text": "Review it with your Realtor\u00ae and lawyer before you sign.",
+          "short": "Final review",
+          "note": "Offer terms vary. Confirm with your Realtor\u00ae and lawyer."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with your co-buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Check each condition and its deadline, date and time.",
-     "short": "Conditions"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "cheque",
-     "text": "Confirm the deposit amount and when it is due.",
-     "short": "Deposit"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "house",
-     "text": "List what stays: appliances, fixtures and rented equipment.",
-     "short": "What stays"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "lawyer",
-     "text": "Review it with your Realtor® and lawyer before you sign.",
-     "short": "Final review",
-     "note": "Offer terms vary. Confirm with your Realtor® and lawyer."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with your co-buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "fear of a costly missed detail",
+    "share_reason": "the partner you are buying with",
+    "format": "step-by-step (buying process: before you sign your offer)",
+    "hook_pattern": "4 direct address with a stake (Brampton offer, before you sign)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 23.0,
+    "vo_frame_seconds": [
+      2.25,
+      3.28,
+      4.04,
+      4.68,
+      3.65,
+      5.05
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r1-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r1-tt51011.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r1-yt51115.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of a costly missed detail",
-  "share_reason": "the partner you are buying with",
-  "format": "step-by-step (buying process: before you sign your offer)",
-  "hook_pattern": "4 direct address with a stake (Brampton offer, before you sign)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261214-s1",
-  "type": "story",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-14T12:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "$750K mortgage. 20 or 25 years?\n\nNew Reel on my page tonight at 7 p.m.: what a shorter amortization could change on an example $750,000 mortgage.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#peelregion #mortgagemath #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-s1.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261214-f1",
-  "type": "feed",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-14T16:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Oakville homes: 5.0 months of supply.\n\nTRREB's November 2026 figures for Oakville, as reported by ViewHomes.ca on Dec 5, 2026: 161 sales, an average sale price of $1,363,757, and condo apartments averaging $712,781. Months of inventory was 5.0, which roughly means how long today's listings could take to sell at the recent pace of sales. Averages can swing with the mix of homes that sold, and every home is different, so ask your Realtor® for recent sold prices near you.\nSource: TRREB Market Watch (November 2026) as tabulated by ViewHomes.ca, \"Mississauga Real Estate & Housing Market Statistics (November 2026)\" regional comparison table, posted Dec 5, 2026, checked Dec 14, 2026.\n\nBuying or selling in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #housingmarket #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-f1.png",
-  "brand_corner": "logo",
-  "format": "single post, market stats (TRREB Nov 2026, Oakville)",
-  "hook_pattern": "3 number that demands explanation (5.0 months of supply)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261214-s2",
-  "type": "story",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-14T17:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Leaving a showing? Miss this?\n\nNew Reel on my page tonight at 9 p.m.: one quick thing to find before you leave a showing.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-s2.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "6 tease + reveal (teases tonight's quick-tip Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261214-r2",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-14T19:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Mississauga, $750K mortgage. 20 years?\n\nExample only: a $750,000 mortgage in Mississauga.\n1) At 4.39%, 25-year amortization, interest compounded semi-annually, the monthly mortgage is about $4,105, with about $481,592 of interest over 25 years.\n2) Over 20 years the monthly mortgage is about $4,685, with about $374,283 of interest.\n3) That's about $580 more each month and about $107,309 less interest.\nLenders also apply the stress test and debt ratios, so what you can afford is not the same as what you qualify for. 4.39% was the lowest advertised 5-year fixed rate on Ratehub on Dec 11, 2026; your rate will differ, and real rates change at each renewal. Amortization options depend on your down payment and lender.\n\nBuying in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #mortgagemath #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r2.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-14/d20261214-r2-frames/f01.png",
-    "say": "Mississauga. Seven hundred fifty thousand dollar mortgage. Twenty years?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r2-frames/f02.png",
-    "say": "First, a seven hundred fifty thousand dollar mortgage over twenty-five years is about four thousand, one hundred five dollars a month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r2-frames/f03.png",
-    "say": "Next, over twenty years it's about four thousand, six hundred eighty-five dollars a month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r2-frames/f04.png",
-    "say": "Now the twist. Finally, that's about five hundred eighty dollars more every month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r2-frames/f05.png",
-    "say": "So all in, you could save about one hundred seven thousand, three hundred nine dollars in interest, if you can carry the higher monthly mortgage.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r2-frames/f06.png",
-    "say": "Like, comment and share this with someone buying in Mississauga. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "MONEY MATH",
-   "area": "MISSISSAUGA",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Mississauga, $750K mortgage. *20 years?",
-     "kick": "STRETCH OR SAVE?",
-     "prop": "calculator"
-    },
-    {
-     "kind": "calc",
-     "n": 1,
-     "of": 3,
-     "prop": "calculator",
-     "text": "Monthly mortgage, 25 years",
-     "value": "$4,105",
-     "formula": "$750,000 at 4.39%, compounded semi-annually",
-     "running": "$481,592 interest over 25 years"
-    },
-    {
-     "kind": "calc",
-     "n": 2,
-     "of": 3,
-     "prop": "calendar",
-     "text": "Monthly mortgage, 20 years",
-     "value": "$4,685",
-     "formula": "same mortgage, 5 years shorter",
-     "running": "$374,283 interest over 20 years"
-    },
-    {
-     "kind": "calc",
-     "n": 3,
-     "of": 3,
-     "prop": "chart",
-     "text": "Extra each month",
-     "value": "$580",
-     "formula": "$4,685 - $4,105",
-     "running": "paid off 5 years sooner"
-    },
-    {
-     "kind": "total",
-     "text": "Interest could drop by about",
-     "value": "$107,309",
-     "sub": "$481,592 - $374,283. Only if you can carry the higher monthly mortgage",
-     "note": "Example only: $750,000 mortgage, 5-year fixed at 4.39% (lowest advertised rate, Ratehub, Dec 11, 2026), semi-annual compounding, rate held for the whole amortization. Lender rules and the stress test apply. Not mortgage, tax or legal advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Mississauga buyer",
-     "fine": "Example only. Not mortgage, tax or legal advice."
-    }
-   ]
+  {
+    "id": "d20261214-s1",
+    "type": "story",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-14T12:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "$750K mortgage. 20 or 25 years?\n\nNew Reel on my page tonight at 7 p.m.: what a shorter amortization could change on an example $750,000 mortgage.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#peelregion #mortgagemath #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-s1.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise at how much interest a shorter amortization saves",
-  "share_reason": "the partner you are buying with",
-  "format": "money-math (everyday, $750K mortgage: 25 vs 20-year amortization)",
-  "hook_pattern": "3 number that demands explanation (20 vs 25 years)",
-  "audience": "buyer",
-  "series": "money-math",
-  "math_level": "everyday"
- },
- {
-  "id": "d20261214-r3",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-14T20:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Georgetown. Tenant still living there?\n\nBuying a Georgetown home that has a tenant? Three things to confirm with your Realtor® and lawyer: 1) Ask in writing whether the home will be vacant on closing day. 2) Tenants have rights in Ontario, so ask your lawyer what that means for your plans. 3) Have your lawyer check the vacant possession terms in your offer. Rules and situations vary.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r3.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-14/d20261214-r3-frames/f01.png",
-    "say": "Georgetown home. Tenant still living there?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r3-frames/f02.png",
-    "say": "First, ask in writing whether the home will be vacant on closing day.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r3-frames/f03.png",
-    "say": "Now the twist. Next, tenants have rights in Ontario, so ask your lawyer what that means for your plans.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r3-frames/f04.png",
-    "say": "Finally, have your lawyer check the vacant possession terms in your offer.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r3-frames/f05.png",
-    "say": "Like, comment and share this with someone buying in Georgetown. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "HALTON HILLS (GEORGETOWN)",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Georgetown. Tenant still *living there?",
-     "kick": "MOVE-IN AT RISK",
-     "prop": "keys"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 3,
-     "prop": "clipboard",
-     "text": "Ask in writing if the home will be vacant on closing.",
-     "short": "Ask in writing"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 3,
-     "prop": "shield",
-     "text": "Tenants have rights. Ask your lawyer what that means for you.",
-     "short": "Tenant rights"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 3,
-     "prop": "lawyer",
-     "text": "Have your lawyer check the vacant possession terms in your offer.",
-     "short": "Offer wording",
-     "note": "Rules and situations vary."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Georgetown buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261214-f1",
+    "type": "feed",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-14T16:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Oakville homes: 5.0 months of supply.\n\nTRREB's November 2026 figures for Oakville, as reported by ViewHomes.ca on Dec 5, 2026: 161 sales, an average sale price of $1,363,757, and condo apartments averaging $712,781. Months of inventory was 5.0, which roughly means how long today's listings could take to sell at the recent pace of sales. Averages can swing with the mix of homes that sold, and every home is different, so ask your Realtor\u00ae for recent sold prices near you.\nSource: TRREB Market Watch (November 2026) as tabulated by ViewHomes.ca, \"Mississauga Real Estate & Housing Market Statistics (November 2026)\" regional comparison table, posted Dec 5, 2026, checked Dec 14, 2026.\n\nBuying or selling in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #housingmarket #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-f1.png",
+    "brand_corner": "logo",
+    "format": "single post, market stats (TRREB Nov 2026, Oakville)",
+    "hook_pattern": "3 number that demands explanation (5.0 months of supply)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of not getting the keys on closing day",
-  "share_reason": "a friend buying a home with a tenant in it",
-  "format": "step-by-step (buying process: a home with a tenant, vacant possession)",
-  "hook_pattern": "7 specific scene cold open (tenant still living in the home)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261214-r4",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-14T21:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Waterloo showing. Most buyers miss this.\n\nTouring homes in Waterloo? Before you leave a showing, find the main water shut-off and the electrical panel. It takes a minute and is worth knowing about any home you may buy.\n\nBuying in Waterloo? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#waterlooontario #kitchenerwaterloo #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r4.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-14/d20261214-r4-frames/f01.png",
-    "say": "Waterloo showing. Most buyers miss this.",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r4-frames/f02.png",
-    "say": "Before you leave any showing, find the main water shut-off and the electrical panel.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r4-frames/f03.png",
-    "say": "Like, comment and share this with someone buying in Waterloo. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "QUICK TIP",
-   "area": "WATERLOO",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Waterloo showing. Most buyers *miss this.",
-     "kick": "BEFORE YOU LEAVE",
-     "prop": "house"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 1,
-     "prop": "house",
-     "text": "Before you leave, find the main water shut-off and the electrical panel.",
-     "short": "Two things",
-     "note": "Takes a minute. Ask the seller's side to point them out."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Waterloo buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261214-s2",
+    "type": "story",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-14T17:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Leaving a showing? Miss this?\n\nNew Reel on my page tonight at 9 p.m.: one quick thing to find before you leave a showing.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-s2.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "6 tease + reveal (teases tonight's quick-tip Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise at an easy-to-miss showing habit",
-  "share_reason": "a friend touring homes this week",
-  "format": "quick-tip (showing: find the water shut-off and electrical panel)",
-  "hook_pattern": "6 tease + reveal (most buyers miss this)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261214-r5",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-14T22:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Milton field behind you. What's planned?\n\nBuying a Milton home with open land nearby? Three steps, to confirm with your Realtor®: 1) Search the Town's website for development applications near the address. 2) Ask your Realtor® what's known about plans for the land nearby. 3) Visit at different times of day to check the noise and the traffic. Plans can change, and the Town's website is the official source.\n\nBuying in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r5.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-14/d20261214-r5-frames/f01.png",
-    "say": "Milton home. A field behind it. What's planned?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r5-frames/f02.png",
-    "say": "First, search the Town's website for development applications near the address.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r5-frames/f03.png",
-    "say": "Now the twist. Next, ask your Realtor what's known about plans for the land nearby.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r5-frames/f04.png",
-    "say": "Finally, visit at different times of day to check the noise and the traffic.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-14/d20261214-r5-frames/f05.png",
-    "say": "Like, comment and share this with someone buying in Milton. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "MILTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Milton field behind you. *What's planned?",
-     "kick": "BEFROE YOU BUY",
-     "prop": "search"
+  {
+    "id": "d20261214-r2",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-14T19:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Mississauga, $750K mortgage. 20 years?\n\nExample only: a $750,000 mortgage in Mississauga.\n1) At 4.39%, 25-year amortization, interest compounded semi-annually, the monthly mortgage is about $4,105, with about $481,592 of interest over 25 years.\n2) Over 20 years the monthly mortgage is about $4,685, with about $374,283 of interest.\n3) That's about $580 more each month and about $107,309 less interest.\nLenders also apply the stress test and debt ratios, so what you can afford is not the same as what you qualify for. 4.39% was the lowest advertised 5-year fixed rate on Ratehub on Dec 11, 2026; your rate will differ, and real rates change at each renewal. Amortization options depend on your down payment and lender.\n\nBuying in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not mortgage, tax or legal advice.\nCalculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #mortgagemath #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r2-vo51582.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-14/d20261214-r2-frames/f01.png",
+        "say": "First, a seven hundred fifty thousand dollar mortgage over twenty-five years is about four thousand, one hundred five dollars a month.",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r2-frames/f02.png",
+        "say": "First, monthly mortgage, 25 years",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r2-frames/f03.png",
+        "say": "Next, over twenty years it's about four thousand, six hundred eighty-five dollars a month.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r2-frames/f04.png",
+        "say": "Now the twist. Finally, that's about five hundred eighty dollars more every month.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r2-frames/f05.png",
+        "say": "So all in, you could save about one hundred seven thousand, three hundred nine dollars in interest, if you can carry the higher monthly mortgage.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r2-frames/f06.png",
+        "say": "Like, comment and share this with someone buying in Mississauga. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "MONEY MATH",
+      "area": "MISSISSAUGA",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Mississauga, $750K mortgage. *20 years?",
+          "kick": "STRETCH OR SAVE?",
+          "prop": "calculator"
+        },
+        {
+          "kind": "calc",
+          "n": 1,
+          "of": 3,
+          "prop": "calculator",
+          "text": "Monthly mortgage, 25 years",
+          "value": "$4,105",
+          "formula": "$750,000 at 4.39%, compounded semi-annually",
+          "running": "$481,592 interest over 25 years"
+        },
+        {
+          "kind": "calc",
+          "n": 2,
+          "of": 3,
+          "prop": "calendar",
+          "text": "Monthly mortgage, 20 years",
+          "value": "$4,685",
+          "formula": "same mortgage, 5 years shorter",
+          "running": "$374,283 interest over 20 years"
+        },
+        {
+          "kind": "calc",
+          "n": 3,
+          "of": 3,
+          "prop": "chart",
+          "text": "Extra each month",
+          "value": "$580",
+          "formula": "$4,685 - $4,105",
+          "running": "paid off 5 years sooner"
+        },
+        {
+          "kind": "total",
+          "text": "Interest could drop by about",
+          "value": "$107,309",
+          "sub": "$481,592 - $374,283. Only if you can carry the higher monthly mortgage",
+          "note": "Example only: $750,000 mortgage, 5-year fixed at 4.39% (lowest advertised rate, Ratehub, Dec 11, 2026), semi-annual compounding, rate held for the whole amortization. Lender rules and the stress test apply. Not mortgage, tax or legal advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Mississauga buyer",
+          "fine": "Example only. Not mortgage, tax or legal advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 3,
-     "prop": "search",
-     "text": "Search the Town's website for development applications near the address.",
-     "short": "Town website"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 3,
-     "prop": "handshake",
-     "text": "Ask your Realtor® what's known about plans for nearby land.",
-     "short": "Ask your Realtor"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 3,
-     "prop": "calendar",
-     "text": "Visit at different times of day to check noise and traffic.",
-     "short": "Visit twice",
-     "note": "Plans can change. The Town's website is the official source."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Milton buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "surprise at how much interest a shorter amortization saves",
+    "share_reason": "the partner you are buying with",
+    "format": "money-math (everyday, $750K mortgage: 25 vs 20-year amortization)",
+    "hook_pattern": "3 number that demands explanation (20 vs 25 years)",
+    "audience": "buyer",
+    "series": "money-math",
+    "math_level": "everyday",
+    "vo_status": "done",
+    "vo_seconds": 27.2,
+    "vo_frame_seconds": [
+      5.13,
+      2.93,
+      3.69,
+      4.69,
+      5.39,
+      5.35
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r2-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r2-tt51598.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r2-yt51714.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "worry about a view and neighbourhood changing",
-  "share_reason": "a friend choosing a Milton neighbourhood",
-  "format": "step-by-step (buying process: what's planned on the land nearby)",
-  "hook_pattern": "7 variant, specific scene (field behind the home)",
-  "audience": "buyer",
-  "series": "honest-mistake",
-  "mistake": "gold sticker on the hook reads BEFROE YOU BUY (swapped letters in BEFORE); every fact, spoken line and the caption are correct"
- }
+  {
+    "id": "d20261214-r3",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-14T20:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Georgetown. Tenant still living there?\n\nBuying a Georgetown home that has a tenant? Three things to confirm with your Realtor\u00ae and lawyer: 1) Ask in writing whether the home will be vacant on closing day. 2) Tenants have rights in Ontario, so ask your lawyer what that means for your plans. 3) Have your lawyer check the vacant possession terms in your offer. Rules and situations vary.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r3-vo52080.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-14/d20261214-r3-frames/f01.png",
+        "say": "Georgetown home. Tenant still living there?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r3-frames/f02.png",
+        "say": "First, ask in writing whether the home will be vacant on closing day.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r3-frames/f03.png",
+        "say": "Now the twist. Next, tenants have rights in Ontario, so ask your lawyer what that means for your plans.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r3-frames/f04.png",
+        "say": "Finally, have your lawyer check the vacant possession terms in your offer.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r3-frames/f05.png",
+        "say": "Like, comment and share this with someone buying in Georgetown. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "HALTON HILLS (GEORGETOWN)",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Georgetown. Tenant still *living there?",
+          "kick": "MOVE-IN AT RISK",
+          "prop": "keys"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 3,
+          "prop": "clipboard",
+          "text": "Ask in writing if the home will be vacant on closing.",
+          "short": "Ask in writing"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 3,
+          "prop": "shield",
+          "text": "Tenants have rights. Ask your lawyer what that means for you.",
+          "short": "Tenant rights"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 3,
+          "prop": "lawyer",
+          "text": "Have your lawyer check the vacant possession terms in your offer.",
+          "short": "Offer wording",
+          "note": "Rules and situations vary."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Georgetown buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of not getting the keys on closing day",
+    "share_reason": "a friend buying a home with a tenant in it",
+    "format": "step-by-step (buying process: a home with a tenant, vacant possession)",
+    "hook_pattern": "7 specific scene cold open (tenant still living in the home)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 20.3,
+    "vo_frame_seconds": [
+      2.51,
+      3.77,
+      5.13,
+      3.1,
+      5.75
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r3-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r3-tt52092.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r3-yt52183.mp4"
+  },
+  {
+    "id": "d20261214-r4",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-14T21:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Waterloo showing. Most buyers miss this.\n\nTouring homes in Waterloo? Before you leave a showing, find the main water shut-off and the electrical panel. It takes a minute and is worth knowing about any home you may buy.\n\nBuying in Waterloo? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#waterlooontario #kitchenerwaterloo #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r4-vo52389.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-14/d20261214-r4-frames/f01.png",
+        "say": "Waterloo showing. Most buyers miss this.",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r4-frames/f02.png",
+        "say": "Before you leave any showing, find the main water shut-off and the electrical panel.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r4-frames/f03.png",
+        "say": "Like, comment and share this with someone buying in Waterloo. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "QUICK TIP",
+      "area": "WATERLOO",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Waterloo showing. Most buyers *miss this.",
+          "kick": "BEFORE YOU LEAVE",
+          "prop": "house"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 1,
+          "prop": "house",
+          "text": "Before you leave, find the main water shut-off and the electrical panel.",
+          "short": "Two things",
+          "note": "Takes a minute. Ask the seller's side to point them out."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Waterloo buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "surprise at an easy-to-miss showing habit",
+    "share_reason": "a friend touring homes this week",
+    "format": "quick-tip (showing: find the water shut-off and electrical panel)",
+    "hook_pattern": "6 tease + reveal (most buyers miss this)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 11.3,
+    "vo_frame_seconds": [
+      2.43,
+      3.62,
+      5.24
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r4-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r4-tt52396.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r4-yt52445.mp4"
+  },
+  {
+    "id": "d20261214-r5",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-14T22:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Milton field behind you. What's planned?\n\nBuying a Milton home with open land nearby? Three steps, to confirm with your Realtor\u00ae: 1) Search the Town's website for development applications near the address. 2) Ask your Realtor\u00ae what's known about plans for the land nearby. 3) Visit at different times of day to check the noise and the traffic. Plans can change, and the Town's website is the official source.\n\nBuying in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r5-vo52807.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-14/d20261214-r5-frames/f01.png",
+        "say": "Milton home. A field behind it. What's planned?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r5-frames/f02.png",
+        "say": "First, search the Town's website for development applications near the address.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r5-frames/f03.png",
+        "say": "Now the twist. Next, ask your Realtor what's known about plans for the land nearby.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r5-frames/f04.png",
+        "say": "Finally, visit at different times of day to check the noise and the traffic.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-14/d20261214-r5-frames/f05.png",
+        "say": "Like, comment and share this with someone buying in Milton. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "MILTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Milton field behind you. *What's planned?",
+          "kick": "BEFROE YOU BUY",
+          "prop": "search"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 3,
+          "prop": "search",
+          "text": "Search the Town's website for development applications near the address.",
+          "short": "Town website"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 3,
+          "prop": "handshake",
+          "text": "Ask your Realtor\u00ae what's known about plans for nearby land.",
+          "short": "Ask your Realtor"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 3,
+          "prop": "calendar",
+          "text": "Visit at different times of day to check noise and traffic.",
+          "short": "Visit twice",
+          "note": "Plans can change. The Town's website is the official source."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Milton buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "worry about a view and neighbourhood changing",
+    "share_reason": "a friend choosing a Milton neighbourhood",
+    "format": "step-by-step (buying process: what's planned on the land nearby)",
+    "hook_pattern": "7 variant, specific scene (field behind the home)",
+    "audience": "buyer",
+    "series": "honest-mistake",
+    "mistake": "gold sticker on the hook reads BEFROE YOU BUY (swapped letters in BEFORE); every fact, spoken line and the caption are correct",
+    "vo_status": "done",
+    "vo_seconds": 19.3,
+    "vo_frame_seconds": [
+      2.35,
+      3.36,
+      4.94,
+      3.27,
+      5.37
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r5-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r5-tt52819.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-14/d20261214-r5-yt52907.mp4"
+  }
 ]
