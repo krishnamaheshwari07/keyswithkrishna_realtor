@@ -1,0 +1,534 @@
+[
+ {
+  "id": "d20261215-r1",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-15T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Etobicoke closing money. Fake email?\n\nClosing soon in Etobicoke? Scammers may send fake emails that look like they come from a lawyer or realtor, with new payment details. Four steps to review with your Realtor® and lawyer: 1) Save your lawyer's phone number from your own records, not from an email. 2) Before you send closing funds, call to confirm the account details. 3) Treat any email that suddenly changes payment instructions as a red flag. 4) Ask your lawyer how they share banking details securely. Report suspected fraud to the Canadian Anti-Fraud Centre.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-15/d20261215-r1-frames/f01.png",
+    "say": "Etobicoke closing money. Fake email?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r1-frames/f02.png",
+    "say": "First, save your lawyer's phone number from your own records, not from an email.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r1-frames/f03.png",
+    "say": "Now the twist. Next, before you send closing funds, call to confirm the account details.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r1-frames/f04.png",
+    "say": "Then, treat any email that suddenly changes payment instructions as a red flag.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r1-frames/f05.png",
+    "say": "Finally, ask your lawyer how they share banking details securely.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Etobicoke. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "ETOBICOKE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Etobicoke closing money. *Fake email?",
+     "kick": "SCAM RISK",
+     "prop": "cheque"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Save your lawyer's phone number from your own records, not an email.",
+     "short": "Know the number"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Before you send closing funds, call to confirm the account details.",
+     "short": "Call to confirm"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "shield",
+     "text": "Treat any email that suddenly changes payment instructions as a red flag.",
+     "short": "Last-minute changes"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Ask your lawyer how they share banking details securely.",
+     "short": "Ask your lawyer",
+     "note": "Report suspected fraud to the Canadian Anti-Fraud Centre."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Etobicoke buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of losing closing money",
+  "share_reason": "the partner you are buying with",
+  "format": "step-by-step (buying process: protecting closing funds from fake-email scams)",
+  "hook_pattern": "2 cost of a mistake / tension (fake closing-funds email)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261215-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-15T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "$150 a month. Down payment?\n\nNew Reel on my page tonight at 7 p.m.: what an example $150 a month could add up to over ten years.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#peelregion #downpayment #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "3 number that demands explanation (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261215-f1",
+  "type": "feed",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-15T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Milton mortgage. Bank or broker?\n\nBuying in Milton? You can get a mortgage through a bank or a mortgage broker. A bank offers its own products. A broker can compare products from several lenders. Whichever you choose, ask about the rate hold period, prepayment rules and any fees, and compare offers in writing. The right fit depends on your situation.\n\nPlanning a Milton purchase? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, education (bank vs mortgage broker)",
+  "hook_pattern": "5 timing objection / direct question (bank or broker)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261215-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-15T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Buying acreage? Check the easement.\n\nNew Reel on my page tonight at 9 p.m.: four steps to review about easements before you buy a property with land.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's easement Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261215-r2",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-15T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Brampton. $150 monthly subscriptions. Down payment?\n\nExample only: a Brampton buyer who spends $150 a month on subscriptions such as streaming, apps and memberships.\n1) $150 x 12 months = $1,800 a year.\n2) $1,800 x 5 years = $9,000.\n3) $1,800 x 10 years = $18,000.\nThis counts savings only, with no interest or investment growth, and only applies if the money is actually set aside. $150 a month is an assumption; your own numbers will differ. Lenders also set minimum down payments by home price, so ask your lender what applies to you.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #downpayment #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-15/d20261215-r2-frames/f01.png",
+    "say": "Brampton. A hundred fifty dollars a month in subscriptions. Down payment?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r2-frames/f02.png",
+    "say": "First, say a hundred fifty dollars a month goes to subscriptions.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r2-frames/f03.png",
+    "say": "Next, over twelve months, that's eighteen hundred dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r2-frames/f04.png",
+    "say": "Now the twist. Then, after five years, that's nine thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r2-frames/f05.png",
+    "say": "Finally, after ten years, it's eighteen thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r2-frames/f06.png",
+    "say": "So set aside for ten years, that's about eighteen thousand dollars toward a down payment.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r2-frames/f07.png",
+    "say": "Like, comment and share this with the person you're buying with. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "MONEY MATH",
+   "area": "BRAMPTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Brampton. $150 monthly subscriptions. *Down payment?",
+     "kick": "IT ADDS UP",
+     "prop": "piggy"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Monthly subscriptions",
+     "value": "$150",
+     "formula": "example: streaming, apps, memberships",
+     "running": "$150 a month"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Per year",
+     "value": "$1,800",
+     "formula": "$150 x 12 months",
+     "running": "$1,800 a year"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 4,
+     "prop": "piggy",
+     "text": "Over five years",
+     "value": "$9,000",
+     "formula": "$1,800 x 5 years",
+     "running": "$9,000 after 5 years"
+    },
+    {
+     "kind": "calc",
+     "n": 4,
+     "of": 4,
+     "prop": "chart",
+     "text": "Over ten years",
+     "value": "$18,000",
+     "formula": "$1,800 x 10 years",
+     "running": "$18,000 after 10 years"
+    },
+    {
+     "kind": "total",
+     "text": "Set aside for ten years, about",
+     "value": "$18,000",
+     "sub": "Savings only: no interest or investment growth counted",
+     "note": "Example only: $150 a month is an assumption and your own subscriptions will differ. This applies only if the money is cancelled and actually set aside. Not financial, tax or mortgage advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with your co-buyer",
+     "fine": "Example only. Not financial, tax or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise at how small habits add up",
+  "share_reason": "the partner you are buying with",
+  "format": "money-math (everyday: $150 a month in subscriptions over 5 and 10 years)",
+  "hook_pattern": "3 number that demands explanation ($150 a month over ten years)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261215-r3",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-15T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Mississauga mortgage. One credit error?\n\nPlanning to buy in Mississauga? Before a lender checks your credit, check it yourself. 1) Request your credit report from both Equifax and TransUnion. 2) Look for accounts or late payments that are not yours. 3) Dispute any error with the credit bureau in writing. 4) Lenders may look at how much of your card limit you use. Lender rules differ, so ask your mortgage professional what applies to you.\n\nBuying in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-15/d20261215-r3-frames/f01.png",
+    "say": "Mississauga mortgage. One credit error?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r3-frames/f02.png",
+    "say": "First, request your credit report from both Equifax and TransUnion.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r3-frames/f03.png",
+    "say": "Next, look for accounts or late payments that are not yours.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r3-frames/f04.png",
+    "say": "Now the twist. Then, a small error could slow your approval, so dispute it with the bureau in writing.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r3-frames/f05.png",
+    "say": "Finally, lenders may look at how much of your card limit you actually use.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r3-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Mississauga. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYER TIPS",
+   "area": "MISSISSAUGA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Mississauga mortgage. One credit *error?",
+     "kick": "CHECK FIRST",
+     "prop": "mortgage"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Request your credit report from both Equifax and TransUnion.",
+     "short": "Get the report"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "search",
+     "text": "Look for accounts or late payments that are not yours.",
+     "short": "Hunt for errors"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Dispute any error with the credit bureau in writing.",
+     "short": "Fix errors"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Lenders may look at how much of your card limit you use.",
+     "short": "Card balances",
+     "note": "Lender rules differ."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Mississauga buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a hidden problem slowing approval",
+  "share_reason": "a friend about to apply for a mortgage",
+  "format": "step-by-step (check your credit report before the lender does)",
+  "hook_pattern": "2 cost of a mistake (one credit error)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261215-r4",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-15T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Caledon lot. Who else has rights?\n\nLooking at a Caledon property with some land? Four steps to review with your Realtor® and lawyer: 1) An easement lets someone else, like a utility, use part of your lot. 2) Ask your lawyer to check the title and survey for any easements. 3) Walk the lot and look for hydro lines, pipeline markers or paths crossing it. 4) Planning a pool or shed? Ask your lawyer what the easement allows. Rules differ for each property.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-15/d20261215-r4-frames/f01.png",
+    "say": "Caledon lot. Who else has rights?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r4-frames/f02.png",
+    "say": "First, an easement lets someone else, like a utility, use part of your lot.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r4-frames/f03.png",
+    "say": "Now the twist. Next, ask your lawyer to check the title and survey for any easements.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r4-frames/f04.png",
+    "say": "Then, walk the lot and look for hydro lines, pipeline markers or paths crossing it.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r4-frames/f05.png",
+    "say": "Finally, planning a pool or shed? Ask your lawyer what the easement allows.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r4-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Caledon. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "CALEDON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Caledon lot. Who else has *rights?",
+     "kick": "CHECK THE TITLE",
+     "prop": "search"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "house",
+     "text": "An easement lets someone else, like a utility, use part of your lot.",
+     "short": "What's an easement"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Ask your lawyer to check the title and survey for easements.",
+     "short": "Ask your lawyer"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "search",
+     "text": "Look for hydro lines, pipeline markers or paths crossing the lot.",
+     "short": "Look on site"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Planning a pool or shed? Ask what the easement allows.",
+     "short": "Your plans",
+     "note": "Rules differ for each property."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Caledon buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise that others may have rights on your land",
+  "share_reason": "a friend looking at acreage",
+  "format": "step-by-step (buying process: easements on a rural lot)",
+  "hook_pattern": "4 direct address with a stake (Caledon lot, who has rights)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261215-r5",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-15T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Georgetown home. Past water claim?\n\nQuick tip for Georgetown buyers: before you offer, ask the seller's side, in writing, about past water claims, then check with your insurance broker about how a home's history could affect your coverage. Insurers differ.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-15/d20261215-r5-frames/f01.png",
+    "say": "Georgetown home. Past water claim?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r5-frames/f02.png",
+    "say": "Before you offer, ask the seller's side about past water claims, then check with your insurance broker.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-15/d20261215-r5-frames/f03.png",
+    "say": "Like, comment and share this with someone buying in Georgetown. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "QUICK TIP",
+   "area": "HALTON HILLS (GEORGETOWN)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Georgetown home. Past *water claim?",
+     "kick": "ASK FIRST",
+     "prop": "shield"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "shield",
+     "text": "Ask the seller's side about past water claims, then check with your insurance broker.",
+     "short": "Ask about claims",
+     "note": "Insurers differ. Ask in writing."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Georgetown buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a hidden insurance problem",
+  "share_reason": "a friend buying in Georgetown",
+  "format": "quick-tip (ask about past water claims, then your insurance broker)",
+  "hook_pattern": "2 cost of a mistake (past water claim)",
+  "audience": "buyer"
+ }
+]
