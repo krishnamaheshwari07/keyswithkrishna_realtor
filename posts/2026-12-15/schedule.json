@@ -4,7 +4,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-15T11:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Etobicoke closing money. Fake email?\n\nClosing soon in Etobicoke? Scammers may send fake emails that look like they come from a lawyer or realtor, with new payment details. Four steps to review with your Realtor\u00ae and lawyer: 1) Save your lawyer's phone number from your own records, not from an email. 2) Before you send closing funds, call to confirm the account details. 3) Treat any email that suddenly changes payment instructions as a red flag. 4) Ask your lawyer how they share banking details securely. Report suspected fraud to the Canadian Anti-Fraud Centre.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #homebuyertips #keyswithkrishna",
@@ -111,7 +111,11 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r1-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r1-tt38113.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r1-yt38204.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-15/d20261215-r1-yt38204.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Tuesday, 15-Dec-26 08:02:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"e",
+    "location_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Tuesday, 15-Dec-26 08:02:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"e",
+    "audio_name_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Tuesday, 15-Dec-26 08:02:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"e",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261215-s1",
