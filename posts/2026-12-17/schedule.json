@@ -4,7 +4,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-17T11:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Brampton closing. Final bill surprise?\n\nClosing soon in Brampton? Your lawyer prepares a statement of adjustments that splits costs like property tax and some utilities between you and the seller as of closing day. Four steps to review with your Realtor\u00ae and lawyer: 1) Property tax and some utilities are split between you and the seller on closing day. 2) Ask your lawyer for the draft statement of adjustments a few days early. 3) Compare it with the cash-to-close estimate your lawyer gave you earlier. 4) Ask which costs, like land transfer tax and title insurance, are already included. Costs vary by home and lawyer.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #closingday #keyswithkrishna",
@@ -111,7 +111,11 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r1-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r1-tt10605.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r1-yt10730.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r1-yt10730.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 17-Dec-26 08:00:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "location_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 17-Dec-26 08:00:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "audio_name_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Thursday, 17-Dec-26 08:00:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261217-s1",
