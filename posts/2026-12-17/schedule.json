@@ -1,0 +1,554 @@
+[
+ {
+  "id": "d20261217-r1",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-17T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Brampton closing. Final bill surprise?\n\nClosing soon in Brampton? Your lawyer prepares a statement of adjustments that splits costs like property tax and some utilities between you and the seller as of closing day. Four steps to review with your Realtor® and lawyer: 1) Property tax and some utilities are split between you and the seller on closing day. 2) Ask your lawyer for the draft statement of adjustments a few days early. 3) Compare it with the cash-to-close estimate your lawyer gave you earlier. 4) Ask which costs, like land transfer tax and title insurance, are already included. Costs vary by home and lawyer.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #closingday #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-17/d20261217-r1-frames/f01.png",
+    "say": "Brampton closing. Final bill surprise?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r1-frames/f02.png",
+    "say": "First, property tax and some utilities get split between you and the seller on closing day.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r1-frames/f03.png",
+    "say": "Here's the part most buyers miss. Next, ask your lawyer for the draft statement of adjustments a few days early.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r1-frames/f04.png",
+    "say": "Then, compare it with the cash-to-close estimate your lawyer gave you earlier.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r1-frames/f05.png",
+    "say": "Finally, ask which costs, like land transfer tax and title insurance, are already included.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Brampton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "BRAMPTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Brampton closing. Final bill *surprise?",
+     "kick": "READ IT EARLY",
+     "prop": "calculator"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Property tax and some utilities are split between you and the seller on closing day.",
+     "short": "What gets split"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Ask your lawyer for the draft statement of adjustments a few days early.",
+     "short": "Ask for the draft"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Compare it with the cash-to-close estimate your lawyer gave you earlier.",
+     "short": "Compare totals"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Ask which costs, like land transfer tax and title insurance, are already included.",
+     "short": "What's included",
+     "note": "Costs vary by home and lawyer."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Brampton buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a surprise number on closing day",
+  "share_reason": "the partner you are closing with",
+  "format": "step-by-step (buying process: statement of adjustments before closing)",
+  "hook_pattern": "2 cost of a mistake / tension (surprise final closing number)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261217-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-17T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "5% down. Insurance extra?\n\nNew Reel on my page tonight at 7 p.m.: what an example $500,000 home with 5% down could mean for the monthly mortgage.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #monthlymortgage #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261217-f1",
+  "type": "feed",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-17T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Home sales down 8.3%. Prices?\n\nCREA reports that Canadian home sales in November 2026 came in 8.3% below November 2025 (not seasonally adjusted), and sales fell 4.4% from October (seasonally adjusted). The national average price was $662,124, down 2.8% from a year earlier, and the MLS Home Price Index was down 2.9% year over year. There were 5.3 months of inventory nationally at the end of November; CREA puts the long-term average at five months. National figures don't describe every neighbourhood, so ask for the numbers on the street you're looking at.\n\nBuying or selling soon? Comment INFO to get full details, or call 905-452-4298.\n\nSource: CREA, Canadian Home Sales and Prices Soften in November, Dec 15, 2026. General information only. Not financial advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#canadarealestate #housingmarket #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, market update (CREA November 2026)",
+  "hook_pattern": "3 number that demands explanation (8.3%)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261217-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-17T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "More hikes expected? Renewing in 2027?\n\nNew Reel on my page tonight at 9 p.m.: what RBC Economics expects from the Bank of Canada, and what a 0.25% hike could mean per $1,000,000 borrowed.\n\nRenewing soon? Comment INFO to get full details, or call 905-452-4298.\n\nForecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's Market Watch Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261217-r2",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-17T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Kitchener. $500K, 5% down. Real mortgage?\n\nExample only: a $500,000 home in Kitchener with the minimum 5% down.\n1) $500,000 x 5% = $25,000 down payment.\n2) $500,000 - $25,000 = $475,000 mortgage.\n3) CMHC mortgage insurance premium (4.00% for 90.01% to 95% loan-to-value, per CMHC): $475,000 x 4.00% = $19,000, which can be added to the mortgage.\n4) Total mortgage: $494,000.\n5) Monthly mortgage at 4.39% (lowest 5-year fixed, high-ratio, per Ratehub.ca, Dec 16, 2026), 25-year amortization, interest compounded semi-annually: about $2,704. Without the premium it would be about $2,600.\nOntario sales tax on the premium (about $1,520) can't be added to the mortgage and is paid at closing. Rates change daily, and lenders also apply the stress test and debt ratios, so what you qualify for can differ.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #kwrealestate #monthlymortgage #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-17/d20261217-r2-frames/f01.png",
+    "say": "Kitchener, five percent down. Real mortgage?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r2-frames/f02.png",
+    "say": "First, say a five hundred thousand dollar home in Kitchener.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r2-frames/f03.png",
+    "say": "Next, five percent down is twenty-five thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r2-frames/f04.png",
+    "say": "Then, that leaves a four hundred seventy-five thousand dollar mortgage.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r2-frames/f05.png",
+    "say": "Now the twist. With under twenty percent down, insurance adds a four percent premium: nineteen thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r2-frames/f06.png",
+    "say": "So all in, about twenty-seven hundred four dollars a month.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r2-frames/f07.png",
+    "say": "Like, comment and share this with someone buying in Kitchener. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "MONEY MATH",
+   "area": "KITCHENER (KWC)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Kitchener. $500K, 5% down. *Real mortgage?",
+     "kick": "ADD THE INSURANCE",
+     "prop": "mortgage"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 4,
+     "prop": "house",
+     "text": "Example home price",
+     "value": "$500,000",
+     "formula": "example home in Kitchener",
+     "running": "$500,000"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 4,
+     "prop": "piggy",
+     "text": "5% down payment",
+     "value": "$25,000",
+     "formula": "$500,000 x 5%",
+     "running": "$25,000 down"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Mortgage before insurance",
+     "value": "$475,000",
+     "formula": "$500,000 - $25,000",
+     "running": "$475,000 mortgage"
+    },
+    {
+     "kind": "calc",
+     "n": 4,
+     "of": 4,
+     "prop": "shield",
+     "text": "Mortgage insurance premium",
+     "value": "$19,000",
+     "formula": "$475,000 x 4.00% (CMHC)",
+     "running": "$494,000 total mortgage"
+    },
+    {
+     "kind": "total",
+     "text": "Monthly mortgage, about",
+     "value": "$2,704",
+     "sub": "$494,000 at 4.39%, 25-year amortization",
+     "note": "Example only. Rate: lowest 5-yr fixed, Ratehub.ca, Dec 16, 2026. CMHC premium 4.00% is added to the loan; Ontario sales tax on it (about $1,520) is paid at closing. Lenders also stress-test. Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Kitchener buyer",
+     "fine": "Example only. Not financial, tax or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise at a hidden cost",
+  "share_reason": "the partner you are buying with",
+  "format": "money-math (everyday: $500K home, 5% down, CMHC premium, monthly mortgage at 4.39%)",
+  "hook_pattern": "4 direct address with a stake / 2 hidden cost (5% down, insurance premium)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261217-r3",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-17T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Oakville co-buyers. Who owns what?\n\nBuying a home in Oakville with a partner, friend or family member? Four steps to review with your Realtor® and lawyer: 1) Co-owners usually hold title as joint tenants or tenants in common. 2) Joint tenants share equally, and a surviving owner may take the whole home. 3) Tenants in common can hold different shares, and each share can pass by will. 4) Ask your lawyer which fits you before closing, and about a co-ownership agreement. Rules and tax effects differ, so get legal advice.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-17/d20261217-r3-frames/f01.png",
+    "say": "Oakville co-buyers. Who owns what?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r3-frames/f02.png",
+    "say": "First, co-owners usually hold title in one of two ways: joint tenants or tenants in common.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r3-frames/f03.png",
+    "say": "Here's the part most buyers miss. Next, joint tenants share equally, and a surviving owner may take the whole home.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r3-frames/f04.png",
+    "say": "Then, tenants in common can hold different shares, and each share can pass by will.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r3-frames/f05.png",
+    "say": "Finally, ask your lawyer which fits you before closing, and about a co-ownership agreement.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r3-frames/f06.png",
+    "say": "Like, comment and share this with the person you're buying with. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "OAKVILLE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Oakville co-buyers. Who owns *what?",
+     "kick": "TITLE MATTERS",
+     "prop": "lawyer"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "house",
+     "text": "Co-owners usually hold title as joint tenants or tenants in common.",
+     "short": "Two ways"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Joint tenants share equally, and a surviving owner may take the whole home.",
+     "short": "Joint tenants"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Tenants in common can hold different shares, and each share can pass by will.",
+     "short": "Tenants in common"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "handshake",
+     "text": "Ask your lawyer which fits you before closing, and about a co-ownership agreement.",
+     "short": "Decide early",
+     "note": "Rules and tax effects differ. Get legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with your co-buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of unclear ownership",
+  "share_reason": "the partner you are buying with",
+  "format": "step-by-step (buying process: how co-buyers hold title)",
+  "hook_pattern": "4 direct address with a stake (co-buyers, who owns what)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261217-r4",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-17T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "RBC expects more hikes. Your mortgage?\n\nRBC Economics says it expects more Bank of Canada rate hikes in the first half of 2027 (report released Dec 15, 2026, via CP24, Dec 16). The Bank of Canada raised its policy rate by 0.25 points to 2.75% on Dec 9, 2026.\n\nWhat it could mean: on a variable mortgage, a 0.25% increase can add about $136 a month per $1,000,000 borrowed (example: 3.90% to 4.15%, 25-year amortization, interest compounded semi-annually; 3.90% is the lowest 5-year variable rate on Ratehub.ca, Dec 16, 2026). Fixed rates follow bond yields, so they may not move with the policy rate. If you're renewing, ask your lender about a rate hold and compare offers.\n\nGood news or bad news for buyers? Tell me below.\n\nRenewing or buying soon? Comment INFO to get full details, or call 905-452-4298.\n\nSources: RBC Economics; Bank of Canada; Ratehub.ca. Forecasts can change. Not financial or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bankofcanada #mortgagerates #canadarealestate #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-17/d20261217-r4-frames/f01.png",
+    "say": "R B C expects more hikes. Your mortgage?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r4-frames/f02.png",
+    "say": "RBC Economics says it expects more Bank of Canada hikes in the first half of twenty twenty-seven.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r4-frames/f03.png",
+    "say": "First, the Bank of Canada raised its policy rate to two point seven five percent on December ninth.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r4-frames/f04.png",
+    "say": "Now the twist. Next, on a one million dollar variable mortgage, a quarter point hike can add about one hundred thirty-six dollars a month.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r4-frames/f05.png",
+    "say": "Then, fixed rates follow bond yields, so they may not move with the policy rate.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r4-frames/f06.png",
+    "say": "Finally, if you're renewing, ask your lender about a rate hold and compare offers.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r4-frames/f07.png",
+    "say": "Like, comment and share this with someone renewing next year. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "MARKET WATCH",
+   "area": "CANADA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "RBC expects more hikes. *Your mortgage?",
+     "kick": "VARIABLE VS FIXED",
+     "prop": "chart",
+     "clip": {
+      "source": "RBC Economics report",
+      "date": "Dec 15, 2026",
+      "headline": "Economists expect more *Bank of Canada hikes in early 2027"
+     }
+    },
+    {
+     "kind": "news",
+     "source": "RBC Economics",
+     "date": "Dec 15, 2026",
+     "text": "Expects more rate hikes in the first half of 2027."
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "chart",
+     "text": "The Bank of Canada raised its policy rate to 2.75% on Dec 9, 2026.",
+     "short": "Rate today",
+     "note": "Source: Bank of Canada, Dec 9, 2026."
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "calculator",
+     "text": "A 0.25% hike can add about $136 a month per $1,000,000.",
+     "short": "Variable mortgages",
+     "note": "Example: 3.90% to 4.15%, 25 years. Rate: Ratehub.ca, Dec 16, 2026."
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "chart",
+     "text": "Fixed rates follow bond yields, so they may not move with the policy rate.",
+     "short": "Fixed mortgages"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "mortgage",
+     "text": "Renewing? Ask your lender for a rate hold and compare offers.",
+     "short": "Renewing soon?",
+     "note": "Forecasts can change. Not financial or mortgage advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a 2027 renewer",
+     "fine": "Forecasts can change. Not financial or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "worry about a rising monthly mortgage",
+  "share_reason": "a friend renewing next year",
+  "format": "Market Watch (RBC expects more Bank of Canada hikes; per-$1,000,000 variable example)",
+  "hook_pattern": "1/4 direct address with a stake (will more hikes hit your mortgage?) + per-$1M rule",
+  "audience": "buyer",
+  "series": "market-watch",
+  "music_mood": "tense"
+ },
+ {
+  "id": "d20261217-r5",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-17T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Milton school zone. Guaranteed?\n\nQuick tip for Milton buyers with kids: before you offer, ask the school board which school serves the address and how often boundaries change. School boundaries and programs can change, so confirm it yourself rather than relying on a listing or an online map.\n\nBuying in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-17/d20261217-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-17/d20261217-r5-frames/f01.png",
+    "say": "Milton school zone. Guaranteed?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r5-frames/f02.png",
+    "say": "Before you offer, ask the school board which school serves the address, and how often boundaries change.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-17/d20261217-r5-frames/f03.png",
+    "say": "Like, comment and share this with a parent buying in Milton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "QUICK TIP",
+   "area": "MILTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Milton school zone. *Guaranteed?",
+     "kick": "CHECK FIRST",
+     "prop": "search"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "search",
+     "text": "Ask the school board which school serves the address, and how often boundaries change.",
+     "short": "Confirm school",
+     "note": "Boundaries and programs can change."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Milton parent",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a wrong assumption affecting the kids",
+  "share_reason": "a friend with kids buying in Milton",
+  "format": "quick-tip (confirm the school boundary before you offer)",
+  "hook_pattern": "2 cost of a mistake (assuming the school zone)",
+  "audience": "buyer"
+ }
+]
