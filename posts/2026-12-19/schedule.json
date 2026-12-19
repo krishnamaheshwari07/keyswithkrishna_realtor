@@ -138,7 +138,7 @@
     "type": "feed",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-19T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Milton listing. Real monthly cost?\n\nLooking at a home in Milton? The listing price is only part of the picture. Before you write an offer, ask your Realtor\u00ae to request: 1) the last property tax bill, 2) about 12 months of heat and hydro bills, and 3) whether any equipment, like a water heater or furnace, is rented, since a rental contract may carry over to you. What is available varies by seller.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
@@ -146,7 +146,9 @@
     "brand_corner": "logo",
     "format": "single post, buyer tip (real monthly cost of a home)",
     "hook_pattern": "4 direct address with a stake (real monthly cost)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "location_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Saturday, 19-Dec-26 13:35:22 PST.\",\"type\":\"OAuthException\",\"code\":190,\"",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261219-s2",
