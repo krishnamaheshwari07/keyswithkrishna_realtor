@@ -1,0 +1,519 @@
+[
+ {
+  "id": "d20261219-r1",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-19T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Mississauga walkthrough. Miss this?\n\nClosing soon in Mississauga? Four things for your final walkthrough: 1) Book it close to closing day, before the keys change hands. 2) Run every tap, switch and appliance that is included in your deal. 3) Confirm everything your offer includes is still there, in the same condition. 4) See a problem? Tell your Realtor® and lawyer before closing, not after. Your agreement's terms apply, so get legal advice.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-19/d20261219-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-19/d20261219-r1-frames/f01.png",
+    "say": "Mississauga walkthrough. Miss this?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r1-frames/f02.png",
+    "say": "First, book your walkthrough as close to closing day as you can.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r1-frames/f03.png",
+    "say": "Here's the part most people skip. Next, run every tap, switch and appliance that's included in your deal.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r1-frames/f04.png",
+    "say": "Then, confirm everything your offer includes is still there, and the home looks the same.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r1-frames/f05.png",
+    "say": "Finally, if something's wrong, tell your Realtor and your lawyer before closing, not after.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone closing in Mississauga. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "MISSISSAUGA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Mississauga walkthrough. *Miss this?",
+     "kick": "BEFORE YOU CLOSE",
+     "prop": "clipboard"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Book your walkthrough close to closing day, before the keys change hands.",
+     "short": "Book it"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Run every tap, switch and appliance that is included in your deal.",
+     "short": "Test everything"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "search",
+     "text": "Confirm everything your offer includes is still there, in the same condition.",
+     "short": "Agreed items"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "See a problem? Tell your Realtor and lawyer before closing, not after.",
+     "short": "Problem found?",
+     "note": "Your agreement's terms apply. Get legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Mississauga buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of an expensive surprise after closing",
+  "share_reason": "a friend closing this year",
+  "format": "step-by-step (buying process: final walkthrough before closing)",
+  "hook_pattern": "6 tease + stakes (final walkthrough, a step buyers miss)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261219-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-19T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "$700K in Brampton. Minimum down?\n\nNew Reel on my page tonight at 7 p.m.: the minimum down payment on an example $700,000 home in Brampton, worked out step by step.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #downpayment #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-19/d20261219-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261219-f1",
+  "type": "feed",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-19T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Milton listing. Real monthly cost?\n\nLooking at a home in Milton? The listing price is only part of the picture. Before you write an offer, ask your Realtor® to request: 1) the last property tax bill, 2) about 12 months of heat and hydro bills, and 3) whether any equipment, like a water heater or furnace, is rented, since a rental contract may carry over to you. What is available varies by seller.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-19/d20261219-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, buyer tip (real monthly cost of a home)",
+  "hook_pattern": "4 direct address with a stake (real monthly cost)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261219-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-19T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Closing in Kitchener? Check this week.\n\nNew Reel on my page tonight at 9 p.m.: four things to do before closing day in Kitchener.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #closingday #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-19/d20261219-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's Kitchener Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261219-r2",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-19T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Brampton. $700K home. Minimum down?\n\nExample only: a $700,000 home in Brampton, using the federal minimum down payment rule for homes priced $500,000 to $1.5 million (Financial Consumer Agency of Canada, canada.ca, checked Dec 19, 2026).\n1) 5% of the first $500,000 = $25,000.\n2) 10% of the other $200,000 = $20,000.\n3) Minimum down payment = $25,000 + $20,000 = $45,000, about 6.4% of the price.\nWith under 20% down you usually need mortgage loan insurance, lenders may ask for more, and closing costs are extra. Your own situation may differ.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #downpayment #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-19/d20261219-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-19/d20261219-r2-frames/f01.png",
+    "say": "Brampton. Seven hundred thousand dollar home. Minimum down?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r2-frames/f02.png",
+    "say": "First, say a seven hundred thousand dollar home in Brampton.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r2-frames/f03.png",
+    "say": "Next, five percent of the first five hundred thousand is twenty-five thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r2-frames/f04.png",
+    "say": "Now the twist. Then, ten percent of the other two hundred thousand is twenty thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r2-frames/f05.png",
+    "say": "So the minimum down payment is about forty-five thousand dollars. Lenders may ask for more.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r2-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Brampton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "MONEY MATH",
+   "area": "BRAMPTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Brampton. $700K home. *Minimum down?",
+     "kick": "NOT 20%",
+     "prop": "piggy"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 3,
+     "prop": "house",
+     "text": "Example home price",
+     "value": "$700,000",
+     "formula": "example home in Brampton",
+     "running": "$700,000"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 3,
+     "prop": "piggy",
+     "text": "5% of the first $500,000",
+     "value": "$25,000",
+     "formula": "$500,000 x 5%",
+     "running": "$25,000 down so far"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 3,
+     "prop": "calculator",
+     "text": "10% of the other $200,000",
+     "value": "$20,000",
+     "formula": "$200,000 x 10%",
+     "running": "$45,000 down so far"
+    },
+    {
+     "kind": "total",
+     "text": "Minimum down payment, about",
+     "value": "$45,000",
+     "sub": "about 6.4% of the price; closing costs are extra",
+     "note": "Example only. Federal minimum down payment rule for homes priced $500,000 to $1.5 million (Financial Consumer Agency of Canada, canada.ca, checked Dec 19, 2026). Under 20% down usually needs mortgage loan insurance, and lenders may ask for more. Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Brampton buyer",
+     "fine": "Example only. Not financial, tax or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "relief that the bar may be lower than expected",
+  "share_reason": "a friend saving for a down payment",
+  "format": "money-math (everyday: minimum down payment on a $700K home, federal rule, no rate needed)",
+  "hook_pattern": "1 contrarian/myth + 4 direct address (minimum down payment, Brampton)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261219-r3",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-19T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Oakville condo. Hidden special assessment?\n\nBuying a condo in Oakville? Before you go firm, have your lawyer review the status certificate. It covers things like the reserve fund, the fees and any special assessments. Condo details vary, so get legal advice.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #condobuyer #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-19/d20261219-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-19/d20261219-r3-frames/f01.png",
+    "say": "Oakville condo. Hidden special assessment?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r3-frames/f02.png",
+    "say": "Before you go firm, have your lawyer review the status certificate. It covers the reserve fund, fees and special assessments.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r3-frames/f03.png",
+    "say": "Like, comment and share this with someone buying a condo in Oakville. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "QUICK TIP",
+   "area": "OAKVILLE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Oakville condo. Hidden *special assessment?",
+     "kick": "ASK FIRST",
+     "prop": "lawyer"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "lawyer",
+     "text": "Have your lawyer review the status certificate: reserve fund, fees, special assessments.",
+     "short": "Status certificate",
+     "note": "Condo details vary. Get legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a condo buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a surprise bill",
+  "share_reason": "the partner buying the condo",
+  "format": "quick-tip (one tip: condo status certificate)",
+  "hook_pattern": "2 cost of a mistake (hidden special assessment)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261219-r4",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-19T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Kitchener closing soon. Insured yet?\n\nClosing in Kitchener in the next few weeks? Four things to do now: 1) Line up home insurance that starts on closing day; your lender may ask for proof. 2) Set up utilities and mail forwarding for your closing date. 3) Ask your lawyer exactly how much to bring, and how to pay it. 4) Payment instructions by email? Call your lawyer's office to confirm first. Details vary, so ask your lawyer and lender.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #kitchenerrealestate #closingday #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-19/d20261219-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-19/d20261219-r4-frames/f01.png",
+    "say": "Kitchener closing soon. Insured yet?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r4-frames/f02.png",
+    "say": "First, line up home insurance that starts on closing day. Your lender may ask for proof.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r4-frames/f03.png",
+    "say": "Here's the part people leave late. Next, set up utilities and mail forwarding for your closing date.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r4-frames/f04.png",
+    "say": "Then, ask your lawyer exactly how much to bring, and how to pay it.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r4-frames/f05.png",
+    "say": "Finally, if payment instructions arrive by email, call your lawyer's office to confirm before sending anything.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r4-frames/f06.png",
+    "say": "Like, comment and share this with someone closing in Kitchener. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "KITCHENER (KWC)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Kitchener closing soon. *Insured yet?",
+     "kick": "LENDERS ASK",
+     "prop": "shield"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "shield",
+     "text": "Line up home insurance that starts on closing day; your lender may ask for proof.",
+     "short": "Home insurance"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "movingbox",
+     "text": "Set up utilities and mail forwarding for your closing date.",
+     "short": "Utilities, mail"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Ask your lawyer exactly how much to bring, and how to pay it.",
+     "short": "Funds to close"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Payment instructions by email? Call your lawyer's office to confirm first.",
+     "short": "Confirm by phone",
+     "note": "Details vary. Not legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Kitchener buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a last-minute closing problem",
+  "share_reason": "the partner you are buying with",
+  "format": "step-by-step (buying process: the weeks before closing)",
+  "hook_pattern": "4 direct address with a stake (closing soon, insurance)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261219-r5",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-19T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Georgetown pre-approved. Safe to relax?\n\nPre-approved in Georgetown? Four things to know: 1) A pre-approval is not a final approval; your lender still checks the home and your file. 2) Ask how long your rate hold lasts, and what happens if it runs out. 3) Check with your lender before any new loan or big purchase. 4) Keep income and down payment documents ready. Lender rules vary, so confirm with your lender.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #preapproval #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-19/d20261219-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-19/d20261219-r5-frames/f01.png",
+    "say": "Georgetown pre-approved. Safe to relax?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r5-frames/f02.png",
+    "say": "First, a pre-approval isn't a final approval. Your lender still checks the home and your file.",
+    "min": 6.0
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r5-frames/f03.png",
+    "say": "Now the twist. Next, ask how long your rate hold lasts, and what happens if it runs out.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r5-frames/f04.png",
+    "say": "Then, check with your lender before you take any new loan or make a big purchase.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r5-frames/f05.png",
+    "say": "Finally, keep your income and down payment documents ready, so your lender isn't waiting on you.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-19/d20261219-r5-frames/f06.png",
+    "say": "Like, comment and share this with someone pre-approved in Georgetown. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "GEORGETOWN (HALTON HILLS)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Georgetown pre-approved. *Safe to relax?",
+     "kick": "NOT FINAL",
+     "prop": "mortgage"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "mortgage",
+     "text": "A pre-approval is not a final approval. Your lender still checks the home and your file.",
+     "short": "Not final"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Ask how long your rate hold lasts, and what happens if it runs out.",
+     "short": "Rate hold"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Check with your lender before any new loan or big purchase.",
+     "short": "New debt"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Keep income and down payment documents ready for your lender.",
+     "short": "Paperwork ready",
+     "note": "Lender rules vary. Not mortgage advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Georgetown buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "false sense of security",
+  "share_reason": "a friend who just got pre-approved",
+  "format": "myth vs fact (pre-approval is not final approval)",
+  "hook_pattern": "5 timing objection / stakes (pre-approved, is it safe)",
+  "audience": "buyer"
+ }
+]
