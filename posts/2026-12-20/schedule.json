@@ -1,0 +1,519 @@
+[
+ {
+  "id": "d20261220-r1",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-20T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Etobicoke keys. Who else has one?\n\nJust got the keys in Etobicoke? Four things for day one: 1) Rekey or replace your locks, since past owners may still have keys. 2) Find your main water shut-off and electrical panel before you need them. 3) Test every smoke and carbon monoxide alarm, and replace dead batteries. 4) Photograph every room and keep your closing papers, warranties and manuals together. Details vary, so ask your lawyer if unsure.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-20/d20261220-r1-frames/f01.png",
+    "say": "Etobicoke keys. Who else has one?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r1-frames/f02.png",
+    "say": "First, rekey your locks on day one. Past owners may still have keys.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r1-frames/f03.png",
+    "say": "Here's what people skip. Next, find your water shut-off and electrical panel.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r1-frames/f04.png",
+    "say": "Then, test every smoke and carbon monoxide alarm.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r1-frames/f05.png",
+    "say": "Finally, photograph every room and keep your closing papers and warranties together.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone closing in Etobicoke. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "ETOBICOKE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Etobicoke keys. *Who else has one?",
+     "kick": "CHANGE LOCKS",
+     "prop": "keys"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "keys",
+     "text": "Rekey or replace your locks on day one. Past owners may still have keys.",
+     "short": "Change the locks"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "search",
+     "text": "Find your main water shut-off and electrical panel before you ever need them.",
+     "short": "Shut-offs"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Test every smoke and carbon monoxide alarm, and replace dead batteries.",
+     "short": "Test alarms"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "movingbox",
+     "text": "Photograph every room. Keep closing papers, warranties and manuals together.",
+     "short": "Save paperwork",
+     "note": "Details vary. Not legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Etobicoke buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a hidden risk on day one",
+  "share_reason": "a friend closing this year",
+  "format": "step-by-step (buying process: moving in, first-day checklist)",
+  "hook_pattern": "6 tease + stakes / 7 scene (keys in hand, a step new owners miss)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261220-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-20T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "$850K in Oakville. Guess the monthly mortgage?\n\nNew Reel on my page tonight at 7 p.m.: the monthly mortgage on an example $850,000 home in Oakville with 20% down, worked out step by step.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #mortgagemath #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261220-f1",
+  "type": "feed",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-20T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Cambridge older home. Wiring updated?\n\nLooking at an older home in Cambridge? Before you write an offer, ask: 1) how old the electrical panel is, 2) whether any wiring has been updated, and by whom, and 3) have your home inspector look at the electrical system. Some insurers also ask about older wiring, so check with yours. What is available varies by seller.\n\nBuying in Cambridge? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #cambridgeontario #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, buyer tip (older home wiring)",
+  "hook_pattern": "4 direct address with a stake (older home, wiring)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261220-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-20T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Offer accepted in Mississauga? Inspection booked?\n\nNew Reel on my page tonight at 8 p.m.: four things to do on home inspection day in Mississauga.\n\nBuying in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #homeinspection #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "4 direct address (teases tonight's Mississauga Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261220-r2",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-20T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Oakville. $850K home. Monthly mortgage?\n\nExample only: an $850,000 home in Oakville with 20% down, a 4.64% example rate (lowest 5-year fixed rate shown for 75-80% loan-to-value on nesto.ca, Dec 17, 2026) and a 25-year amortization, compounded semi-annually (Canadian fixed-rate method).\n1) 20% down = $850,000 x 20% = $170,000.\n2) Mortgage = $850,000 - $170,000 = $680,000.\n3) Monthly mortgage (principal and interest) = about $3,817.\nProperty tax, insurance, heat and closing costs are extra. Lenders also apply the stress test and decide what you qualify for. Rates change daily.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #mortgagemath #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-20/d20261220-r2-frames/f01.png",
+    "say": "Oakville. Eight hundred fifty thousand dollar home. Monthly mortgage?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r2-frames/f02.png",
+    "say": "First, say an eight hundred fifty thousand dollar home in Oakville.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r2-frames/f03.png",
+    "say": "Next, twenty percent down is one hundred seventy thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r2-frames/f04.png",
+    "say": "Now the twist. Then, you'd borrow six hundred eighty thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r2-frames/f05.png",
+    "say": "So the monthly mortgage is about three thousand, eight hundred seventeen dollars. Lenders decide what you qualify for.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r2-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Oakville. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "MONEY MATH",
+   "area": "OAKVILLE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Oakville. $850K home. *Monthly mortgage?",
+     "kick": "GUESS FIRST",
+     "prop": "calculator"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 3,
+     "prop": "house",
+     "text": "Example home price",
+     "value": "$850,000",
+     "formula": "example home in Oakville",
+     "running": "$850,000"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 3,
+     "prop": "piggy",
+     "text": "20% down payment",
+     "value": "$170,000",
+     "formula": "$850,000 x 20%",
+     "running": "$170,000 down"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 3,
+     "prop": "mortgage",
+     "text": "Mortgage amount",
+     "value": "$680,000",
+     "formula": "$850,000 - $170,000",
+     "running": "$680,000 to borrow"
+    },
+    {
+     "kind": "total",
+     "text": "Monthly mortgage, about",
+     "value": "$3,817",
+     "sub": "principal and interest only; property tax, insurance and heat are extra",
+     "note": "Example only. 4.64% = lowest 5-year fixed rate shown for 75-80% loan-to-value (nesto.ca, Dec 17, 2026); 25-year amortization, compounded semi-annually. Lenders apply the stress test and decide what you qualify for. Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Oakville buyer",
+     "fine": "Example only. Not financial, tax or mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise at the real monthly number",
+  "share_reason": "the partner you are buying with",
+  "format": "money-math (everyday: monthly mortgage on an $850K home, 20% down)",
+  "hook_pattern": "11 interactive guess + 8 price anchor (monthly mortgage on an $850K Oakville home)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261220-r3",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-20T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Mississauga inspection. Skip it, regret it?\n\nOffer accepted in Mississauga? Four things for inspection day: 1) Find your inspection condition deadline in your agreement and book before it. 2) Attend, so the inspector can show you what they find. 3) Ask which findings are urgent and which can wait. 4) Read the report, then talk to your Realtor® and lawyer before removing the condition. Your agreement's terms apply, so get legal advice.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #homeinspection #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-20/d20261220-r3-frames/f01.png",
+    "say": "Mississauga inspection. Skip it, regret it?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r3-frames/f02.png",
+    "say": "First, check the inspection deadline in your agreement, and book before it runs out.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r3-frames/f03.png",
+    "say": "Next, be there in person, so the inspector can show you what they find.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r3-frames/f04.png",
+    "say": "Now the twist. Then, ask which findings are urgent and which can wait.",
+    "min": 4.25
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r3-frames/f05.png",
+    "say": "Finally, read the whole report, then talk to your Realtor and lawyer before you remove the condition.",
+    "min": 5.5
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r3-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Mississauga. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYING PROCESS",
+   "area": "MISSISSAUGA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Mississauga inspection. *Skip it, regret it?",
+     "kick": "CHECK THE DEADLINE",
+     "prop": "search"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Find your inspection condition deadline in your agreement, and book before it.",
+     "short": "Check deadline"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "search",
+     "text": "Attend the inspection so the inspector can show you what they find.",
+     "short": "Be there"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Ask which findings are urgent, and which can wait.",
+     "short": "Urgent or later?"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Read the report, then talk to your Realtor® and lawyer before removing the condition.",
+     "short": "Read, then decide",
+     "note": "Your agreement's terms apply. Get legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Mississauga buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of an expensive missed problem",
+  "share_reason": "the partner buying with you",
+  "format": "step-by-step (buying process: home inspection day)",
+  "hook_pattern": "2 cost of a mistake (skipping the inspection)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261220-r4",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-20T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Halton Hills well. Water tested?\n\nLooking at a rural home in Halton Hills? If it runs on a private well, ask for a recent water test, and talk to your Realtor® and lawyer about making a new test a condition of your offer. Details vary by property.\n\nBuying in Halton Hills? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#haltonhills #georgetownontario #ruralliving #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-20/d20261220-r4-frames/f01.png",
+    "say": "Halton Hills well. Water tested?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r4-frames/f02.png",
+    "say": "On a private well? Ask for a recent water test, and consider a fresh one as a condition.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r4-frames/f03.png",
+    "say": "Like, comment and share this with someone buying rural in Halton Hills. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "QUICK TIP",
+   "area": "HALTON HILLS",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Halton Hills well. *Water tested?",
+     "kick": "ASK FIRST",
+     "prop": "clipboard"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "clipboard",
+     "text": "Private well? Ask for a recent water test, and make a new one a condition.",
+     "short": "Well water test",
+     "note": "Details vary. Ask your Realtor and lawyer. Not legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a rural buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of an unseen health and cost issue",
+  "share_reason": "a friend eyeing country living",
+  "format": "quick-tip (one tip: private well water test)",
+  "hook_pattern": "4 direct address with a stake (private well, rural buyer)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261220-r5",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-20T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Lost another Brampton bidding war?\n\nCompeting for a Brampton home? Four things to sort out before offer night: 1) Set your walk-away price while you are calm. 2) Know your deposit amount and when it must be delivered. 3) Ask your Realtor® what else matters to the seller besides price. 4) Thinking of dropping a condition? Get legal advice first, it can be risky. Outcomes vary and nothing here is a guarantee.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #biddingwar #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-20/d20261220-r5-frames/f01.png",
+    "say": "Lost another Brampton bidding war?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r5-frames/f02.png",
+    "say": "First, set your walk-away price before offer night, while you're calm.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r5-frames/f03.png",
+    "say": "Next, know exactly how big your deposit is, and when it's due.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r5-frames/f04.png",
+    "say": "Now the twist. Then, ask your Realtor what else matters to the seller besides price.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r5-frames/f05.png",
+    "say": "Finally, before you drop any condition, get legal advice. It can carry real risk.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-20/d20261220-r5-frames/f06.png",
+    "say": "Like, comment and share this with someone buying in Brampton. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYER TIPS",
+   "area": "BRAMPTON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Lost another Brampton *bidding war?",
+     "kick": "BEFORE OFFER NIGHT",
+     "prop": "handshake"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Set your walk-away price before offer night, while you are calm.",
+     "short": "Walk-away price"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "cheque",
+     "text": "Know your deposit amount and when it must be delivered.",
+     "short": "Deposit ready"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "handshake",
+     "text": "Ask your Realtor® what else matters to the seller besides price.",
+     "short": "Beyond price"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Thinking of dropping a condition? Get legal advice first. It can be risky.",
+     "short": "Conditions",
+     "note": "Outcomes vary. Not legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Brampton buyer",
+     "fine": "General information only. Not legal advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "frustration turning into a plan",
+  "share_reason": "a friend who keeps losing offers",
+  "format": "mistake-then-fix (bidding wars)",
+  "hook_pattern": "10 call-out / pain point (we keep losing bidding wars)",
+  "audience": "buyer"
+ }
+]
