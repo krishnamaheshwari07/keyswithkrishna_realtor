@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T08:49:17+00:00",
+  "checked_at": "2026-12-20T05:10:56+00:00",
   "graph_version": "v23.0",
   "instagram": {
     "probes": [
@@ -7,8 +7,8 @@
         "name": "profile (me)",
         "ok": false,
         "code": 190,
-        "subcode": 0,
-        "message": "Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Tuesday, 15-Dec-26 00:49:17 PST."
+        "subcode": null,
+        "message": "Invalid OAuth access token - Cannot parse access token"
       }
     ]
   },
@@ -69,6 +69,10 @@
     "token_scopes": [
       "read_insights",
       "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "instagram_manage_messages",
       "pages_read_engagement",
       "pages_read_user_content",
       "pages_manage_posts",
@@ -76,7 +80,7 @@
     ],
     "token_type": "PAGE",
     "token_expires_at": 0,
-    "token_data_access_expires_at": 1799709899
+    "token_data_access_expires_at": 1805518365
   },
   "failed_probes": [
     {
@@ -84,7 +88,7 @@
       "what": "profile (me)",
       "permission_problem": true,
       "code": 190,
-      "message": "Error validating access token: Session has expired on Thursday, 10-Dec-26 08:52:41 PST. The current time is Tuesday, 15-Dec-26 00:49:17 PST."
+      "message": "Invalid OAuth access token - Cannot parse access token"
     }
   ],
   "tokens_missing_for": [],
