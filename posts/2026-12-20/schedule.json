@@ -171,7 +171,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-20T19:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Oakville. $850K home. Monthly mortgage?\n\nExample only: an $850,000 home in Oakville with 20% down, a 4.64% example rate (lowest 5-year fixed rate shown for 75-80% loan-to-value on nesto.ca, Dec 17, 2026) and a 25-year amortization, compounded semi-annually (Canadian fixed-rate method).\n1) 20% down = $850,000 x 20% = $170,000.\n2) Mortgage = $850,000 - $170,000 = $680,000.\n3) Monthly mortgage (principal and interest) = about $3,817.\nProperty tax, insurance, heat and closing costs are extra. Lenders also apply the stress test and decide what you qualify for. Rates change daily.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #mortgagemath #keyswithkrishna",
@@ -284,7 +284,11 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r2-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r2-tt70623.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r2-yt70728.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r2-yt70728.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AJ4xZRz35-0ZeMVtGvzWrsP\"}}",
+    "location_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A37iqOPOTwo2WLlEHmoZnyP\"}}",
+    "audio_name_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AEt68LQ5JkrZYdGCDiAe6tP\"}}",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261220-r3",
