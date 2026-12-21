@@ -489,7 +489,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-20T22:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Lost another Brampton bidding war?\n\nCompeting for a Brampton home? Four things to sort out before offer night: 1) Set your walk-away price while you are calm. 2) Know your deposit amount and when it must be delivered. 3) Ask your Realtor\u00ae what else matters to the seller besides price. 4) Thinking of dropping a condition? Get legal advice first, it can be risky. Outcomes vary and nothing here is a guarantee.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #biddingwar #keyswithkrishna",
@@ -596,6 +596,10 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r5-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r5-tt71965.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r5-yt72075.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-20/d20261220-r5-yt72075.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AUzbCkW99ntjg0xLAlLXrQb\"}}",
+    "location_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AJZwwyEEY3-rKCTCVUWd39O\"}}",
+    "audio_name_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AeX3xljlULMp82PR1Fbuhtm\"}}",
+    "error": "HTTP Error 400: Bad Request"
   }
 ]
