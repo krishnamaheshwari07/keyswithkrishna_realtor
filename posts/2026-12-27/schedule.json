@@ -155,7 +155,7 @@
     "type": "story",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-27T17:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Love the house? Check the street.\n\nNew Reel on my page tonight at 8 p.m.: four things to check about the street before you fall for a house in Georgetown.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #homebuyertips #keyswithkrishna",
@@ -163,7 +163,8 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "1 contrarian (teases tonight's Georgetown Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261227-r2",
