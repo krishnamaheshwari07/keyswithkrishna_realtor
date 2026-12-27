@@ -138,7 +138,7 @@
     "type": "feed",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-27T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Caledon home. Who plows the road?\n\nLooking at a rural home in Caledon? Before you write an offer, ask: 1) is the road publicly maintained or private, 2) are there any road association fees, and 3) have your lawyer confirm your legal access to the property. Arrangements vary by property.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #ruralliving #keyswithkrishna",
@@ -146,7 +146,9 @@
     "brand_corner": "logo",
     "format": "single post, buyer tip (rural road maintenance)",
     "hook_pattern": "4 direct address with a stake (rural road, snow)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "location_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A5tHfo0ZReXw4tW9JFlHWxb\"}}",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261227-s2",
