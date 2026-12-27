@@ -25,6 +25,7 @@ for r in REELS:
       trigger=r['trigger'],share_reason=r['share'],format=r['fmt'],hook_pattern=r['pattern'],audience=r['aud'])
     if r.get('series'): it['series']=r['series']
     if r.get('math'): it['math_level']=r['math']
+    if r.get('idea'): it['idea']=r['idea']
     if r.get('trial'): it['trial']=True
     if r.get('mood'): it['music_mood']=r['mood']
     if r.get('extra'): it.update(r['extra'])
