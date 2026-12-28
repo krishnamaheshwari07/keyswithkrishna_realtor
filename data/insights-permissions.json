@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T14:17:37+00:00",
+  "checked_at": "2026-12-28T19:58:45+00:00",
   "graph_version": "v23.0",
   "instagram": {
     "probes": [
@@ -80,7 +80,7 @@
     ],
     "token_type": "PAGE",
     "token_expires_at": 0,
-    "token_data_access_expires_at": 1805518365
+    "token_data_access_expires_at": 1806263096
   },
   "failed_probes": [
     {
