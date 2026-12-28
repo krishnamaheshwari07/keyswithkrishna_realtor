@@ -4,7 +4,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-28T11:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Oakville closing. No hydro tonight?\n\nClosing in Oakville? Four moving-in steps: 1) Call the hydro, gas and water providers and start service in your name for closing day. 2) On possession day, photograph every meter reading before you unpack. 3) Confirm your home insurance starts the day you get the keys. 4) Update your address on your health card, driver's licence and bank accounts. Dates and rules vary, so ask your lawyer and insurer.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #movingtips #keyswithkrishna",
@@ -111,7 +111,11 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1-tt61618.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1-yt61714.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1-yt61714.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ACLnvPh-zkp-B-PEKpyVny4\"}}",
+    "location_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AlZ5O3dIr_T8wuVK-pTtcw5\"}}",
+    "audio_name_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AAdUH3N6JovJQE2EufczXvc\"}}",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261228-s1",
