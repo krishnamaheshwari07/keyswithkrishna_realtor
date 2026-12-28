@@ -5,7 +5,17 @@ from datetime import datetime, timezone, timedelta
 sys.path.insert(0, os.path.dirname(__file__))
 import tiktok, youtube
 API = "https://graph.instagram.com/v21.0"
-UID, TOK = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
+UID, TOK = os.environ["IG_USER_ID"].strip(), os.environ["IG_ACCESS_TOKEN"].strip()
+if TOK.startswith("EAA"):
+    # Dec 28, 2026: Krishna's new never-expiring token comes from Facebook Login (EAA...), not Instagram Login (IGAA...).
+    # Those tokens only work on graph.facebook.com, where the Instagram account has its own id: look it up from the Page.
+    API = "https://graph.facebook.com/v21.0"
+    _pid = os.environ.get("FB_PAGE_ID", "").strip()
+    try:
+        with urllib.request.urlopen(f"{API}/{_pid}?fields=instagram_business_account&access_token={TOK}", timeout=60) as _r:
+            UID = json.load(_r)["instagram_business_account"]["id"]
+    except Exception as _e:
+        print("could not look up the Instagram account from the Page:", str(_e)[:200])
 
 def call(path, data=None):
     url = f"{API}/{path}"
@@ -248,7 +258,7 @@ for path in sorted(glob.glob("posts/*/schedule.json")):
             it["status"] = "failed"; it["error"] = str(e)[:300]
         changed = True
         print(it["id"], it["status"])
-        if it["status"] == "posted" and PID and PTOK:
+        if it["status"] in ("posted", "failed") and PID and PTOK:   # Dec 28: Facebook still posts when Instagram fails
             try:
                 it["fb_id"] = fb_publish(it); it["fb_status"] = "posted"
             except Exception as e:
@@ -261,7 +271,7 @@ for path in sorted(glob.glob("posts/*/schedule.json")):
                 it["tt_status"] = "failed"; it["tt_error"] = str(e)[:300]
                 if "spam_risk_too_many_pending_share" in it["tt_error"]: it["tt_resend"] = True; it["tt_status"] = "waiting_inbox"   # retried every run
             print(it["id"], "tiktok", it["tt_status"], it.get("tt_error", ""))
-        if it["status"] == "posted" and it["type"] == "reel" and youtube.enabled() and not it.get("yt_status") and not it.get("yt_skip"):   # YouTube Short through YouTube's own API (Oct 29)
+        if it["status"] in ("posted", "failed") and it["type"] == "reel" and youtube.enabled() and not it.get("yt_status") and not it.get("yt_skip"):   # YouTube Short through YouTube's own API (Oct 29)
             try:
                 it["yt_publish_id"], it["yt_status"] = youtube.post_short(it)
             except Exception as e:

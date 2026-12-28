@@ -14,6 +14,15 @@ VER = os.environ.get("GRAPH_VERSION", "v23.0")
 IG_API = f"https://graph.instagram.com/{VER}"
 FB_API = f"https://graph.facebook.com/{VER}"
 UID, ITOK = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
+ITOK = (ITOK or "").strip() or None; UID = (UID or "").strip() or None
+if ITOK and ITOK.startswith("EAA"):   # Dec 28, 2026: Facebook-login token -> graph.facebook.com, Instagram id looked up from the Page
+    IG_API = FB_API
+    try:
+        import urllib.request as _u
+        with _u.urlopen(f"{FB_API}/{(os.environ.get('FB_PAGE_ID') or '').strip()}?fields=instagram_business_account&access_token={ITOK}", timeout=60) as _r:
+            UID = json.load(_r)["instagram_business_account"]["id"]
+    except Exception as _e:
+        print("could not look up the Instagram account from the Page:", str(_e)[:200])
 PID, PTOK = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
 DATA = "data/insights.json"
 PERMS = "data/insights-permissions.json"
@@ -132,7 +141,10 @@ def check_and_collect_ig(store, perms):
     if not (UID and ITOK):
         P["error"] = "IG_USER_ID / IG_ACCESS_TOKEN not set"
         return
-    ok, me = get(IG_API, "me", {"fields": "user_id,username,followers_count,follows_count,media_count"}, ITOK)
+    if IG_API == FB_API:   # Facebook-login token: "me" is the person, so read the Instagram account by its id
+        ok, me = get(IG_API, UID, {"fields": "id,username,followers_count,follows_count,media_count"}, ITOK)
+    else:
+        ok, me = get(IG_API, "me", {"fields": "user_id,username,followers_count,follows_count,media_count"}, ITOK)
     P["probes"].append(probe("profile (me)", ok, me))
     if not ok:
         return
