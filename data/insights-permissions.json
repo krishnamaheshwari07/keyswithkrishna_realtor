@@ -1,14 +1,214 @@
 {
-  "checked_at": "2026-12-28T19:58:45+00:00",
+  "checked_at": "2026-12-28T20:16:17+00:00",
   "graph_version": "v23.0",
   "instagram": {
     "probes": [
       {
         "name": "profile (me)",
+        "ok": true
+      },
+      {
+        "name": "account insight: reach",
         "ok": false,
-        "code": 190,
+        "code": 10,
         "subcode": null,
-        "message": "Invalid OAuth access token - Cannot parse access token"
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: follower_count",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: views",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: profile_views",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: accounts_engaged",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: total_interactions",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: likes",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: comments",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: saves",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: shares",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: replies",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: website_clicks",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "account insight: reach by follower / non-follower",
+        "ok": false,
+        "code": 10,
+        "subcode": null,
+        "message": "(#10) Application does not have permission for this action"
+      },
+      {
+        "name": "list media",
+        "ok": true
+      },
+      {
+        "name": "list live stories",
+        "ok": true
+      },
+      {
+        "name": "media insights: feed",
+        "ok": true,
+        "posts_with_data": 121,
+        "posts_seen": 126,
+        "sample_errors": {
+          "reach": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "views": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "likes": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "comments": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "saved": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "shares": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "total_interactions": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "profile_visits": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "follows": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          }
+        }
+      },
+      {
+        "name": "media insights: carousel",
+        "ok": true,
+        "posts_with_data": 7,
+        "posts_seen": 8
+      },
+      {
+        "name": "media insights: reel",
+        "ok": true,
+        "posts_with_data": 274,
+        "posts_seen": 294,
+        "sample_errors": {
+          "reach": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "views": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "likes": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "comments": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "saved": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "shares": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "total_interactions": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "ig_reels_avg_watch_time": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          },
+          "ig_reels_video_view_total_time": {
+            "code": 10,
+            "message": "(#10) Application does not have permission for this action"
+          }
+        }
+      },
+      {
+        "name": "media insights: story",
+        "ok": true,
+        "posts_with_data": 28,
+        "posts_seen": 28
+      },
+      {
+        "name": "content publishing limit",
+        "ok": true
       }
     ]
   },
@@ -85,10 +285,94 @@
   "failed_probes": [
     {
       "platform": "instagram",
-      "what": "profile (me)",
+      "what": "account insight: reach",
       "permission_problem": true,
-      "code": 190,
-      "message": "Invalid OAuth access token - Cannot parse access token"
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: follower_count",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: views",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: profile_views",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: accounts_engaged",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: total_interactions",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: likes",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: comments",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: saves",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: shares",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: replies",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: website_clicks",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
+    },
+    {
+      "platform": "instagram",
+      "what": "account insight: reach by follower / non-follower",
+      "permission_problem": true,
+      "code": 10,
+      "message": "(#10) Application does not have permission for this action"
     }
   ],
   "tokens_missing_for": [],
