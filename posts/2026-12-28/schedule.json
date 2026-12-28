@@ -1,521 +1,583 @@
 [
- {
-  "id": "d20261228-r1",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-28T11:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Oakville closing. No hydro tonight?\n\nClosing in Oakville? Four moving-in steps: 1) Call the hydro, gas and water providers and start service in your name for closing day. 2) On possession day, photograph every meter reading before you unpack. 3) Confirm your home insurance starts the day you get the keys. 4) Update your address on your health card, driver's licence and bank accounts. Dates and rules vary, so ask your lawyer and insurer.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #movingtips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-28/d20261228-r1-frames/f01.png",
-    "say": "Oakville closing day. No hydro tonight?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r1-frames/f02.png",
-    "say": "First, call the hydro, gas and water providers and start service in your name for closing day.",
-    "min": 5.75
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r1-frames/f03.png",
-    "say": "Next, on possession day, photograph every meter reading before you unpack a single box.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r1-frames/f04.png",
-    "say": "Now the twist. Then, confirm your home insurance starts the same day you get the keys.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r1-frames/f05.png",
-    "say": "Finally, update your address on your health card, driver's licence and bank accounts.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r1-frames/f06.png",
-    "say": "Like, comment and share this with someone closing in Oakville. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYING PROCESS",
-   "area": "OAKVILLE",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Oakville closing. *No hydro tonight?",
-     "kick": "BOOK BEFORE KEYS",
-     "prop": "movingbox"
+  {
+    "id": "d20261228-r1",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-28T11:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Oakville closing. No hydro tonight?\n\nClosing in Oakville? Four moving-in steps: 1) Call the hydro, gas and water providers and start service in your name for closing day. 2) On possession day, photograph every meter reading before you unpack. 3) Confirm your home insurance starts the day you get the keys. 4) Update your address on your health card, driver's licence and bank accounts. Dates and rules vary, so ask your lawyer and insurer.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #movingtips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1-vo61606.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-28/d20261228-r1-frames/f01.png",
+        "say": "Oakville closing day. No hydro tonight?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r1-frames/f02.png",
+        "say": "First, call the hydro, gas and water providers and start service in your name for closing day.",
+        "min": 5.75
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r1-frames/f03.png",
+        "say": "Next, on possession day, photograph every meter reading before you unpack a single box.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r1-frames/f04.png",
+        "say": "Now the twist. Then, confirm your home insurance starts the same day you get the keys.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r1-frames/f05.png",
+        "say": "Finally, update your address on your health card, driver's licence and bank accounts.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r1-frames/f06.png",
+        "say": "Like, comment and share this with someone closing in Oakville. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYING PROCESS",
+      "area": "OAKVILLE",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Oakville closing. *No hydro tonight?",
+          "kick": "BOOK BEFORE KEYS",
+          "prop": "movingbox"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "movingbox",
+          "text": "Call hydro, gas and water providers to start service in your name for closing day.",
+          "short": "Book transfers"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "On possession day, photograph every meter reading before you unpack a box.",
+          "short": "Meter photos"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "shield",
+          "text": "Confirm your home insurance starts the day you get the keys.",
+          "short": "Insurance start"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "calendar",
+          "text": "Update your address on your health card, driver's licence and bank accounts.",
+          "short": "Update address",
+          "note": "Dates and rules vary. Ask your lawyer and insurer."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with an Oakville buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "movingbox",
-     "text": "Call hydro, gas and water providers to start service in your name for closing day.",
-     "short": "Book transfers"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "On possession day, photograph every meter reading before you unpack a box.",
-     "short": "Meter photos"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "shield",
-     "text": "Confirm your home insurance starts the day you get the keys.",
-     "short": "Insurance start"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "calendar",
-     "text": "Update your address on your health card, driver's licence and bank accounts.",
-     "short": "Update address",
-     "note": "Dates and rules vary. Ask your lawyer and insurer."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with an Oakville buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "fear of a missed step on closing day",
+    "share_reason": "the friend closing this year",
+    "format": "step-by-step (buying process: moving in, utilities and address)",
+    "hook_pattern": "6 tease + 7 specific scene cold open (closing day utilities)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 24.8,
+    "vo_frame_seconds": [
+      2.31,
+      4.33,
+      4.76,
+      4.11,
+      4.25,
+      5.07
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1-tt61618.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r1-yt61714.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of a missed step on closing day",
-  "share_reason": "the friend closing this year",
-  "format": "step-by-step (buying process: moving in, utilities and address)",
-  "hook_pattern": "6 tease + 7 specific scene cold open (closing day utilities)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261228-s1",
-  "type": "story",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-28T12:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Two FHSAs. Five years. How much?\n\nNew Reel on my page tonight at 7 p.m.: what two eligible first-time buyers could add to their FHSAs in five years, worked out step by step. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Eligibility rules apply. Not financial, tax or mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#fhsa #firsttimehomebuyer #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-s1.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261228-f1",
-  "type": "feed",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-28T16:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Kitchener home. Rented furnace?\n\nLooking at a home in Kitchener? Before you write an offer, ask: 1) is the furnace or air conditioner rented, 2) what are the monthly cost and buyout terms, and 3) have your lawyer review the contract. Rental contracts vary.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-f1.png",
-  "brand_corner": "logo",
-  "format": "single post, buyer tip (rented furnace or AC)",
-  "hook_pattern": "4 direct address with a stake (rented equipment)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261228-s2",
-  "type": "story",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-28T17:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Appraisal came in low. Walk away?\n\nNew Reel on my page tonight at 9 p.m.: four steps to take before you decide, if your appraisal comes in below your price.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#homebuyertips #mortgagetips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-s2.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "4 direct address with a stake (teases tonight's low-appraisal Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261228-r2",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-28T19:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Two Brampton FHSAs. Five years?\n\nExample only: two eligible first-time buyers in Brampton, each adding the full $8,000 a year to an FHSA.\n1) One person, one year = $8,000.\n2) One person, five years = $8,000 x 5 = $40,000.\n3) Two people = $40,000 x 2 = $80,000.\nThat is contributions only: no investment growth and no tax refund are counted. Source: CRA, Participating in your FHSAs (page updated Sep 17, 2026): annual room $8,000, $40,000 lifetime limit. Eligibility rules apply, including a qualifying home purchase.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #fhsa #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-28/d20261228-r2-frames/f01.png",
-    "say": "Two Brampton FHSAs. Five years later?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r2-frames/f02.png",
-    "say": "First, one person can add eight thousand dollars to an FHSA in a year.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r2-frames/f03.png",
-    "say": "Next, over five years that's forty thousand dollars each.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r2-frames/f04.png",
-    "say": "Now the twist. Then, with two people saving, that's eighty thousand dollars.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r2-frames/f05.png",
-    "say": "So that's about eighty thousand dollars in contributions, before any growth. Eligibility rules apply.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r2-frames/f06.png",
-    "say": "Like, comment and share this with your co-buyer in Brampton. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "MONEY MATH",
-   "area": "BRAMPTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Two Brampton FHSAs. *Five years?",
-     "kick": "$8,000 EACH A YEAR",
-     "prop": "piggy"
-    },
-    {
-     "kind": "calc",
-     "n": 1,
-     "of": 3,
-     "prop": "piggy",
-     "text": "One FHSA, one year",
-     "value": "$8,000",
-     "formula": "annual FHSA room, per person",
-     "running": "$8,000 per person"
-    },
-    {
-     "kind": "calc",
-     "n": 2,
-     "of": 3,
-     "prop": "calendar",
-     "text": "Five years, one person",
-     "value": "$40,000",
-     "formula": "$8,000 x 5 years",
-     "running": "$40,000 each"
-    },
-    {
-     "kind": "calc",
-     "n": 3,
-     "of": 3,
-     "prop": "house",
-     "text": "Two people together",
-     "value": "$80,000",
-     "formula": "$40,000 x 2 people",
-     "running": "$80,000 together"
-    },
-    {
-     "kind": "total",
-     "text": "Saved in five years, about",
-     "value": "$80,000",
-     "sub": "contributions only: no investment growth, no tax refund counted",
-     "note": "Example only. Assumes both buyers are eligible, open an FHSA and contribute the full $8,000 a year (annual room $8,000, $40,000 lifetime limit; CRA, Participating in your FHSAs, page updated Sep 17, 2026). Eligibility rules apply. Not tax, mortgage or legal advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with your co-buyer",
-     "fine": "Example only. Not financial, tax or mortgage advice."
-    }
-   ]
+  {
+    "id": "d20261228-s1",
+    "type": "story",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-28T12:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Two FHSAs. Five years. How much?\n\nNew Reel on my page tonight at 7 p.m.: what two eligible first-time buyers could add to their FHSAs in five years, worked out step by step. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Eligibility rules apply. Not financial, tax or mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#fhsa #firsttimehomebuyer #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-s1.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "pride in a real savings number",
-  "share_reason": "the partner you are buying with",
-  "format": "money-math (everyday: two FHSAs, $8,000 a year each for five years)",
-  "hook_pattern": "3 number that demands explanation + 11 interactive guess (two FHSAs)",
-  "audience": "buyer",
-  "series": "money-math",
-  "math_level": "everyday"
- },
- {
-  "id": "d20261228-r3",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-28T20:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Ugly Georgetown kitchen? Buy it.\n\nHouse hunting in Georgetown? A dated kitchen or bathroom can be redone, so it should not be the deal breaker. What matters more: 1) Ask how old the roof is and whether it has ever leaked. 2) Have your inspector check wiring, foundation and plumbing, since fixes there can cost more. 3) Remember you can renovate a kitchen, but you cannot move the street.\n\nHouse hunting in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r3.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-28/d20261228-r3-frames/f01.png",
-    "say": "Ugly Georgetown kitchen? Maybe buy it.",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r3-frames/f02.png",
-    "say": "First, a dated kitchen or bathroom can be redone, so don't let it scare you off.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r3-frames/f03.png",
-    "say": "Next, ask how old the roof is and whether it has ever leaked.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r3-frames/f04.png",
-    "say": "Now the twist. Then, have your inspector check the wiring, foundation and plumbing, since fixes there can cost more.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r3-frames/f05.png",
-    "say": "Finally, you can renovate a kitchen, but you can't move the street.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r3-frames/f06.png",
-    "say": "Like, comment and share this with someone house hunting in Georgetown. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYER TIPS",
-   "area": "GEORGETOWN (HALTON HILLS)",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Ugly Georgetown kitchen? *Buy it.",
-     "kick": "CHECK THE ROOF",
-     "prop": "swatches"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "swatches",
-     "text": "A dated kitchen or bathroom can be redone, so it shouldn't scare you off.",
-     "short": "Kitchens change"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "search",
-     "text": "Ask how old the roof is and whether it has ever leaked.",
-     "short": "Roof age"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Have your inspector check wiring, foundation and plumbing. Fixes there can cost more.",
-     "short": "Wiring, foundation"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "house",
-     "text": "You can renovate a kitchen. You cannot move the street.",
-     "short": "Location",
-     "note": "General information only. Not legal advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Georgetown buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261228-f1",
+    "type": "feed",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-28T16:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Kitchener home. Rented furnace?\n\nLooking at a home in Kitchener? Before you write an offer, ask: 1) is the furnace or air conditioner rented, 2) what are the monthly cost and buyout terms, and 3) have your lawyer review the contract. Rental contracts vary.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-f1.png",
+    "brand_corner": "logo",
+    "format": "single post, buyer tip (rented furnace or AC)",
+    "hook_pattern": "4 direct address with a stake (rented equipment)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise at what really matters",
-  "share_reason": "the partner who dislikes the kitchen",
-  "format": "mistake-then-fix (timeless idea 7: fixable kitchen vs unfixable roof, wiring, location)",
-  "hook_pattern": "1 contrarian / myth (dated kitchen vs unfixable problems)",
-  "audience": "buyer",
-  "series": "timeless",
-  "idea": 7
- },
- {
-  "id": "d20261228-r4",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-28T21:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Milton appraisal came in low. Now what?\n\nBuying in Milton and the appraisal came in below your price? Four steps: 1) Ask your lender whether they will lend based on the appraised value or the price. 2) Work out the gap between your price and the appraisal, and what you could cover. 3) Ask your Realtor® about renegotiating, asking for a review, or covering the gap. 4) Check your financing condition date before you decide anything. Lender rules vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #mortgagetips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r4.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-28/d20261228-r4-frames/f01.png",
-    "say": "Milton appraisal came in low. Now what?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r4-frames/f02.png",
-    "say": "First, ask your lender whether they'll lend based on the appraised value or your price.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r4-frames/f03.png",
-    "say": "Next, work out the gap between your price and the appraisal, and what you could cover.",
-    "min": 5.75
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r4-frames/f04.png",
-    "say": "Now the twist. Then, talk with your Realtor about renegotiating, asking for a review, or covering the gap.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r4-frames/f05.png",
-    "say": "Finally, check your financing condition date before you decide anything.",
-    "min": 4.25
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r4-frames/f06.png",
-    "say": "Like, comment and share this with someone buying in Milton. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "MILTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Milton appraisal came in *low. Now?",
-     "kick": "FINANCING AT RISK",
-     "prop": "mortgage"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "mortgage",
-     "text": "Ask your lender whether they will lend on the appraised value or the price.",
-     "short": "Ask your lender"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "calculator",
-     "text": "Work out the gap between your price and the appraisal, and what you could cover.",
-     "short": "Gap math"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "handshake",
-     "text": "Ask your Realtor® about renegotiating, asking for a review, or covering the gap.",
-     "short": "Talk options"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "calendar",
-     "text": "Check your financing condition date before you decide anything.",
-     "short": "Condition date",
-     "note": "Lender rules vary. Not mortgage advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Milton buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261228-s2",
+    "type": "story",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-28T17:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Appraisal came in low. Walk away?\n\nNew Reel on my page tonight at 9 p.m.: four steps to take before you decide, if your appraisal comes in below your price.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#homebuyertips #mortgagetips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-s2.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "4 direct address with a stake (teases tonight's low-appraisal Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of losing the house",
-  "share_reason": "the partner you are buying with",
-  "format": "step-by-step (buying process: appraisal came in low)",
-  "hook_pattern": "4 direct address with a stake + 6 tease (low appraisal)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261228-r5",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-28T22:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Etobicoke renovation. Was it permitted?\n\nLooking at a renovated home in Etobicoke? One question to ask: can the seller show the building permits and final sign-off for the work? Requirements vary, so ask your lawyer what to check.\n\nBuying in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r5.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-28/d20261228-r5-frames/f01.png",
-    "say": "Etobicoke renovation. Was it permitted?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r5-frames/f02.png",
-    "say": "Ask the seller for the building permits and the final sign-off on any renovation.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-28/d20261228-r5-frames/f03.png",
-    "say": "Like, comment and share this with someone buying in Etobicoke. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYER TIPS",
-   "area": "ETOBICOKE",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Etobicoke renovation. *Was it permitted?",
-     "kick": "ASK FOR PROOF",
-     "prop": "clipboard"
+  {
+    "id": "d20261228-r2",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-28T19:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Two Brampton FHSAs. Five years?\n\nExample only: two eligible first-time buyers in Brampton, each adding the full $8,000 a year to an FHSA.\n1) One person, one year = $8,000.\n2) One person, five years = $8,000 x 5 = $40,000.\n3) Two people = $40,000 x 2 = $80,000.\nThat is contributions only: no investment growth and no tax refund are counted. Source: CRA, Participating in your FHSAs (page updated Sep 17, 2026): annual room $8,000, $40,000 lifetime limit. Eligibility rules apply, including a qualifying home purchase.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #fhsa #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2-vo62116.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-28/d20261228-r2-frames/f01.png",
+        "say": "Two Brampton FHSAs. Five years later?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r2-frames/f02.png",
+        "say": "First, one person can add eight thousand dollars to an FHSA in a year.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r2-frames/f03.png",
+        "say": "Next, over five years that's forty thousand dollars each.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r2-frames/f04.png",
+        "say": "Now the twist. Finally, with two people saving, that's eighty thousand dollars.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r2-frames/f05.png",
+        "say": "So that's about eighty thousand dollars in contributions, before any growth. Eligibility rules apply.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r2-frames/f06.png",
+        "say": "Like, comment and share this with your co-buyer in Brampton. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "MONEY MATH",
+      "area": "BRAMPTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Two Brampton FHSAs. *Five years?",
+          "kick": "$8,000 EACH A YEAR",
+          "prop": "piggy"
+        },
+        {
+          "kind": "calc",
+          "n": 1,
+          "of": 3,
+          "prop": "piggy",
+          "text": "One FHSA, one year",
+          "value": "$8,000",
+          "formula": "annual FHSA room, per person",
+          "running": "$8,000 per person"
+        },
+        {
+          "kind": "calc",
+          "n": 2,
+          "of": 3,
+          "prop": "calendar",
+          "text": "Five years, one person",
+          "value": "$40,000",
+          "formula": "$8,000 x 5 years",
+          "running": "$40,000 each"
+        },
+        {
+          "kind": "calc",
+          "n": 3,
+          "of": 3,
+          "prop": "house",
+          "text": "Two people together",
+          "value": "$80,000",
+          "formula": "$40,000 x 2 people",
+          "running": "$80,000 together"
+        },
+        {
+          "kind": "total",
+          "text": "Saved in five years, about",
+          "value": "$80,000",
+          "sub": "contributions only: no investment growth, no tax refund counted",
+          "note": "Example only. Assumes both buyers are eligible, open an FHSA and contribute the full $8,000 a year (annual room $8,000, $40,000 lifetime limit; CRA, Participating in your FHSAs, page updated Sep 17, 2026). Eligibility rules apply. Not tax, mortgage or legal advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with your co-buyer",
+          "fine": "Example only. Not financial, tax or mortgage advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 1,
-     "prop": "clipboard",
-     "text": "Ask the seller for the building permits and final sign-off on any renovation.",
-     "short": "Ask for permits",
-     "note": "Requirements vary. Ask your lawyer."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with an Etobicoke buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "pride in a real savings number",
+    "share_reason": "the partner you are buying with",
+    "format": "money-math (everyday: two FHSAs, $8,000 a year each for five years)",
+    "hook_pattern": "3 number that demands explanation + 11 interactive guess (two FHSAs)",
+    "audience": "buyer",
+    "series": "money-math",
+    "math_level": "everyday",
+    "vo_status": "done",
+    "vo_seconds": 23.5,
+    "vo_frame_seconds": [
+      2.31,
+      4.22,
+      3.03,
+      3.37,
+      4.9,
+      5.72
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2-tt62127.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2-yt62218.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of a hidden cost",
-  "share_reason": "a friend eyeing a renovated home",
-  "format": "quick-tip (one tip: renovation permits)",
-  "hook_pattern": "4 direct address with a stake (unpermitted work)",
-  "audience": "buyer"
- }
+  {
+    "id": "d20261228-r3",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-28T20:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Ugly Georgetown kitchen? Buy it.\n\nHouse hunting in Georgetown? A dated kitchen or bathroom can be redone, so it should not be the deal breaker. What matters more: 1) Ask how old the roof is and whether it has ever leaked. 2) Have your inspector check wiring, foundation and plumbing, since fixes there can cost more. 3) Remember you can renovate a kitchen, but you cannot move the street.\n\nHouse hunting in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r3-vo62619.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-28/d20261228-r3-frames/f01.png",
+        "say": "Ugly Georgetown kitchen? Maybe buy it.",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r3-frames/f02.png",
+        "say": "First, a dated kitchen or bathroom can be redone, so don't let it scare you off.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r3-frames/f03.png",
+        "say": "Next, ask how old the roof is and whether it has ever leaked.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r3-frames/f04.png",
+        "say": "Now the twist. Then, have your inspector check the wiring, foundation and plumbing, since fixes there can cost more.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r3-frames/f05.png",
+        "say": "Finally, you can renovate a kitchen, but you can't move the street.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r3-frames/f06.png",
+        "say": "Like, comment and share this with someone house hunting in Georgetown. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYER TIPS",
+      "area": "GEORGETOWN (HALTON HILLS)",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Ugly Georgetown kitchen? *Buy it.",
+          "kick": "CHECK THE ROOF",
+          "prop": "swatches"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "swatches",
+          "text": "A dated kitchen or bathroom can be redone, so it shouldn't scare you off.",
+          "short": "Kitchens change"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "search",
+          "text": "Ask how old the roof is and whether it has ever leaked.",
+          "short": "Roof age"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Have your inspector check wiring, foundation and plumbing. Fixes there can cost more.",
+          "short": "Wiring, foundation"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "house",
+          "text": "You can renovate a kitchen. You cannot move the street.",
+          "short": "Location",
+          "note": "General information only. Not legal advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Georgetown buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "surprise at what really matters",
+    "share_reason": "the partner who dislikes the kitchen",
+    "format": "mistake-then-fix (timeless idea 7: fixable kitchen vs unfixable roof, wiring, location)",
+    "hook_pattern": "1 contrarian / myth (dated kitchen vs unfixable problems)",
+    "audience": "buyer",
+    "series": "timeless",
+    "idea": 7,
+    "vo_status": "done",
+    "vo_seconds": 24.1,
+    "vo_frame_seconds": [
+      2.76,
+      4.23,
+      3.39,
+      5.16,
+      3.13,
+      5.44
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r3-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r3-tt62631.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r3-yt62724.mp4"
+  },
+  {
+    "id": "d20261228-r4",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-28T21:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Milton appraisal came in low. Now what?\n\nBuying in Milton and the appraisal came in below your price? Four steps: 1) Ask your lender whether they will lend based on the appraised value or the price. 2) Work out the gap between your price and the appraisal, and what you could cover. 3) Ask your Realtor\u00ae about renegotiating, asking for a review, or covering the gap. 4) Check your financing condition date before you decide anything. Lender rules vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #mortgagetips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r4-vo63133.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-28/d20261228-r4-frames/f01.png",
+        "say": "Milton appraisal came in low. Now what?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r4-frames/f02.png",
+        "say": "First, ask your lender whether they'll lend based on the appraised value or your price.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r4-frames/f03.png",
+        "say": "Next, work out the gap between your price and the appraisal, and what you could cover.",
+        "min": 5.75
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r4-frames/f04.png",
+        "say": "Now the twist. Then, talk with your Realtor about renegotiating, asking for a review, or covering the gap.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r4-frames/f05.png",
+        "say": "Finally, check your financing condition date before you decide anything.",
+        "min": 4.25
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r4-frames/f06.png",
+        "say": "Like, comment and share this with someone buying in Milton. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "MILTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Milton appraisal came in *low. Now?",
+          "kick": "FINANCING AT RISK",
+          "prop": "mortgage"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "mortgage",
+          "text": "Ask your lender whether they will lend on the appraised value or the price.",
+          "short": "Ask your lender"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "calculator",
+          "text": "Work out the gap between your price and the appraisal, and what you could cover.",
+          "short": "Gap math"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "handshake",
+          "text": "Ask your Realtor\u00ae about renegotiating, asking for a review, or covering the gap.",
+          "short": "Talk options"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "calendar",
+          "text": "Check your financing condition date before you decide anything.",
+          "short": "Condition date",
+          "note": "Lender rules vary. Not mortgage advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Milton buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of losing the house",
+    "share_reason": "the partner you are buying with",
+    "format": "step-by-step (buying process: appraisal came in low)",
+    "hook_pattern": "4 direct address with a stake + 6 tease (low appraisal)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 24.3,
+    "vo_frame_seconds": [
+      2.42,
+      4.0,
+      3.74,
+      4.92,
+      3.68,
+      5.58
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r4-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r4-tt63144.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r4-yt63243.mp4"
+  },
+  {
+    "id": "d20261228-r5",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-28T22:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Etobicoke renovation. Was it permitted?\n\nLooking at a renovated home in Etobicoke? One question to ask: can the seller show the building permits and final sign-off for the work? Requirements vary, so ask your lawyer what to check.\n\nBuying in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r5-vo63425.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-28/d20261228-r5-frames/f01.png",
+        "say": "Etobicoke renovation. Was it permitted?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r5-frames/f02.png",
+        "say": "Ask the seller for the building permits and the final sign-off on any renovation.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-28/d20261228-r5-frames/f03.png",
+        "say": "Like, comment and share this with someone buying in Etobicoke. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYER TIPS",
+      "area": "ETOBICOKE",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Etobicoke renovation. *Was it permitted?",
+          "kick": "ASK FOR PROOF",
+          "prop": "clipboard"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 1,
+          "prop": "clipboard",
+          "text": "Ask the seller for the building permits and final sign-off on any renovation.",
+          "short": "Ask for permits",
+          "note": "Requirements vary. Ask your lawyer."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with an Etobicoke buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of a hidden cost",
+    "share_reason": "a friend eyeing a renovated home",
+    "format": "quick-tip (one tip: renovation permits)",
+    "hook_pattern": "4 direct address with a stake (unpermitted work)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 10.8,
+    "vo_frame_seconds": [
+      2.29,
+      3.41,
+      5.05
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r5-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r5-tt63430.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r5-yt63472.mp4"
+  }
 ]
