@@ -491,7 +491,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-27T22:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Etobicoke backyard. Buried oil tank?\n\nLooking at an older home in Etobicoke? Four questions about oil tanks: 1) Did the home ever have one, and was it removed? 2) If so, can the seller provide the paperwork showing how? 3) What can and can't my inspector check for? 4) Does an older tank affect my insurance coverage? Details vary, so ask your lawyer and insurer.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #homeinspection #keyswithkrishna",
@@ -598,6 +598,10 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-27/d20261227-r5-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-27/d20261227-r5-tt76635.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-27/d20261227-r5-yt76753.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-27/d20261227-r5-yt76753.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AkpaaDU2ICBBKsgqb4tKb1r\"}}",
+    "location_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AQ3yNqvE4jH77ASWdtaS5-J\"}}",
+    "audio_name_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AaTI2iDAkX2YGdRGvxYlA1l\"}}",
+    "error": "HTTP Error 400: Bad Request"
   }
 ]
