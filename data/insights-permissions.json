@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T20:16:17+00:00",
+  "checked_at": "2026-12-28T21:40:56+00:00",
   "graph_version": "v23.0",
   "instagram": {
     "probes": [
@@ -110,7 +110,7 @@
         "name": "media insights: feed",
         "ok": true,
         "posts_with_data": 121,
-        "posts_seen": 126,
+        "posts_seen": 127,
         "sample_errors": {
           "reach": {
             "code": 10,
