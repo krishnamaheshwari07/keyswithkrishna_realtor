@@ -415,7 +415,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "failed",
     "publish_at": "2026-12-27T21:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Kitchener home. Winter heating bill?\n\nLooking at a home in Kitchener? Before you make an offer, ask your Realtor\u00ae to request the last 12 months of heating and hydro bills. They can help you budget for winter, though past bills depend on who lived there and how. What a seller shares varies.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #kitchenerontario #homebuyertips #keyswithkrishna",
@@ -480,7 +480,11 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-27/d20261227-r4-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-27/d20261227-r4-tt76127.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-27/d20261227-r4-yt76177.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-27/d20261227-r4-yt76177.mp4",
+    "ai_label_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A9TbNWVc-q0IF8SPUBQTBKb\"}}",
+    "location_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AugMduXfHzmqBiP3Mla8Ul6\"}}",
+    "audio_name_error": "{\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A9sSOVkFgBTKO0SokW-8YW4\"}}",
+    "error": "HTTP Error 400: Bad Request"
   },
   {
     "id": "d20261227-r5",
