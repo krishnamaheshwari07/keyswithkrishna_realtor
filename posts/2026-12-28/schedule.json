@@ -138,7 +138,7 @@
     "type": "feed",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-28T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Kitchener home. Rented furnace?\n\nLooking at a home in Kitchener? Before you write an offer, ask: 1) is the furnace or air conditioner rented, 2) what are the monthly cost and buyout terms, and 3) have your lawyer review the contract. Rental contracts vary.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
@@ -146,7 +146,10 @@
     "brand_corner": "logo",
     "format": "single post, buyer tip (rented furnace or AC)",
     "hook_pattern": "4 direct address with a stake (rented equipment)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "17918562150657033",
+    "fb_id": "122129235171311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261228-s2",
