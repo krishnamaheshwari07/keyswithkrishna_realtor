@@ -1,6 +1,8 @@
 name: Story Reel voice test (Krishna's cloned voice)
 on:
   workflow_dispatch:
+    inputs:
+      only: {description: 'Line numbers to redo, e.g. 2 (blank = all)', default: ''}
 permissions:
   contents: write
 jobs:
@@ -26,6 +28,7 @@ jobs:
           pip install -q qwen-tts demucs soundfile faster-whisper
       - run: python scripts/story_voice.py
         env:
+          ONLY: ${{ github.event.inputs.only }}
           VOICE_KEY_EN2: ${{ secrets.VOICE_KEY_EN2 }}
       - run: |
           git config user.name "kwk-bot"; git config user.email "bot@users.noreply.github.com"

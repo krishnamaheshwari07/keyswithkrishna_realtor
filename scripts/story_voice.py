@@ -9,7 +9,9 @@ cfg = json.load(open("story-tests/lines.json")); out = "story-tests/voice"; os.m
 torch.manual_seed(7)
 m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
 ref, ref_text = vo.voice_prompt(); prompt = m.create_voice_clone_prompt(ref_audio=ref, ref_text=ref_text)
+ONLY = [int(x) for x in os.environ.get("ONLY", "").split(",") if x.strip()]
 for i, line in enumerate(cfg["lines"], 1):
+    if ONLY and i not in ONLY: continue
     wavs, sr = m.generate_voice_clone(text=line, language="English", voice_clone_prompt=prompt)
     a = f"/tmp/l{i}.wav"; sf.write(a, np.asarray(wavs[0], dtype=np.float32).squeeze(), sr)
     dst = f"{out}/{cfg['name']}-{i:02d}.wav"
