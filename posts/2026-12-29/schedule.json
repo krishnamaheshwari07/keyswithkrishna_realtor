@@ -143,7 +143,7 @@
     "type": "feed",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-29T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Impressive house. Empty savings?\n\nBuying in Kitchener? Before you stretch for the home that impresses, ask: 1) can I still save every month after the mortgage, 2) could I handle a higher rate at renewal, and 3) am I buying for my budget or for show? A home is a place to live, not a status symbol.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
@@ -153,7 +153,10 @@
     "hook_pattern": "2 cost of a mistake + 6 tease",
     "audience": "buyer",
     "series": "timeless",
-    "idea": 8
+    "idea": 8,
+    "ig_media_id": "18119695355630905",
+    "fb_id": "122129312151311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261229-s2",
