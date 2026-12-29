@@ -174,7 +174,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-28T19:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Two Brampton FHSAs. Five years?\n\nExample only: two eligible first-time buyers in Brampton, each adding the full $8,000 a year to an FHSA.\n1) One person, one year = $8,000.\n2) One person, five years = $8,000 x 5 = $40,000.\n3) Two people = $40,000 x 2 = $80,000.\nThat is contributions only: no investment growth and no tax refund are counted. Source: CRA, Participating in your FHSAs (page updated Sep 17, 2026): annual room $8,000, $40,000 lifetime limit. Eligibility rules apply, including a qualifying home purchase.\n\nBuying in Brampton? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #fhsa #keyswithkrishna",
@@ -287,7 +287,14 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2-tt62127.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2-yt62218.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-28/d20261228-r2-yt62218.mp4",
+    "ig_media_id": "18087759410546615",
+    "fb_thumb": "set",
+    "fb_id": "1221985347079253",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "yGiJlav5-C8",
+    "yt_status": "UPLOADED_PUBLIC"
   },
   {
     "id": "d20261228-r3",
