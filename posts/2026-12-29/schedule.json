@@ -1,0 +1,521 @@
+[
+ {
+  "id": "d20261229-r1",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-29T11:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Mississauga closing. New job?\n\nBuying in Mississauga and thinking about a new job before closing? 1) Lenders may re-check your job and income again just before closing. 2) Ask your lender whether a new job during probation could cancel your approval. 3) Switching from salary to commission or self-employed can change how lenders count income. 4) Get your lender's okay in writing before you accept the new job. Lender rules vary.\n\nBuying in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #mortgagetips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r1.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-29/d20261229-r1-frames/f01.png",
+    "say": "New job before your Mississauga closing?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r1-frames/f02.png",
+    "say": "First, lenders may re-check your job and income again right before closing.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r1-frames/f03.png",
+    "say": "Next, ask your lender whether a new job during probation could cancel your approval.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r1-frames/f04.png",
+    "say": "Now the twist. Then, switching from salary to commission or self-employed can change how lenders count your income.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r1-frames/f05.png",
+    "say": "Finally, get your lender's okay in writing before you accept the new job.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r1-frames/f06.png",
+    "say": "Like, comment and share this with someone closing in Mississauga. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "MISSISSAUGA",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Mississauga closing. *New job?",
+     "kick": "APPROVAL AT RISK",
+     "prop": "mortgage"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "mortgage",
+     "text": "Lenders may re-check your job and income again just before closing.",
+     "short": "Lender re-check"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "clipboard",
+     "text": "Ask your lender if a new job during probation could cancel your approval.",
+     "short": "Ask first"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Switching from salary to commission or self-employed can change how lenders count income.",
+     "short": "Pay type"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "lawyer",
+     "text": "Get your lender's okay in writing before you accept the new job.",
+     "short": "Get it in writing",
+     "note": "Lender rules vary. Not mortgage advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Mississauga buyer",
+     "fine": "Lender rules vary. Not mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of losing the approval",
+  "share_reason": "the partner you are buying with",
+  "format": "step-by-step (buying process: new job before closing)",
+  "hook_pattern": "2 cost of a mistake + 6 tease (job change before closing)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261229-s1",
+  "type": "story",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-29T12:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "$5K salary. What mortgage?\n\nNew Reel on my page tonight at 7 p.m.: what mortgage a $5,000 monthly salary may support, worked out step by step. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Lenders decide. Not mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mortgagemath #firsttimehomebuyer #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-s1.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261229-f1",
+  "type": "feed",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-29T16:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Impressive house. Empty savings?\n\nBuying in Kitchener? Before you stretch for the home that impresses, ask: 1) can I still save every month after the mortgage, 2) could I handle a higher rate at renewal, and 3) am I buying for my budget or for show? A home is a place to live, not a status symbol.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-f1.png",
+  "brand_corner": "logo",
+  "format": "single post, timeless idea 8 (budget over status)",
+  "hook_pattern": "2 cost of a mistake + 6 tease",
+  "audience": "buyer",
+  "series": "timeless",
+  "idea": 8
+ },
+ {
+  "id": "d20261229-s2",
+  "type": "story",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-29T17:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "First winter night. Pipes ready?\n\nNew Reel on my page tonight at 8 p.m.: four things to check when you move into a new home this winter.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#movingtips #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-s2.mp4",
+  "brand_corner": "logo",
+  "format": "reel-teaser",
+  "hook_pattern": "7 specific scene cold open (teases tonight's moving-in Reel)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261229-r2",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-29T19:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Etobicoke. $5K salary. What mortgage?\n\nExample only: $5,000 gross monthly pay, no other debts, a buyer in Etobicoke.\n1) $5,000 x 39% housing guideline = $1,950 a month.\n2) $1,950 - $450 estimated property tax and heat = $1,500 a month for the mortgage.\n3) $1,500 a month at a 6.39% qualifying rate (4.39% example 5-year fixed + 2%), 25-year amortization = about $226,200 mortgage (semi-annual compounding).\nAdd your down payment for a price range. Other debts lower the number, and lenders decide. Sources: Ratehub best 5-year fixed rate 4.39%, Dec 28, 2026; OSFI minimum qualifying rate (greater of 5.25% or contract rate + 2%); CMHC 39% housing guideline. Property tax and heat are estimates.\n\nBuying in Etobicoke? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #torontorealestate #mortgagemath #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r2.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-29/d20261229-r2-frames/f01.png",
+    "say": "Etobicoke. Five thousand a month. What mortgage?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r2-frames/f02.png",
+    "say": "First, take your five thousand dollars of monthly pay times thirty-nine percent: one thousand, nine hundred fifty dollars for housing.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r2-frames/f03.png",
+    "say": "Next, subtract an estimated four hundred fifty dollars for property tax and heat. That leaves fifteen hundred dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r2-frames/f04.png",
+    "say": "Then, at the six point three nine percent test rate over twenty-five years, that supports about two hundred twenty-six thousand dollars.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r2-frames/f05.png",
+    "say": "So the mortgage it may support is about two hundred twenty-six thousand dollars. Add your down payment for a price range. Lenders decide.",
+    "min": 4.5
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r2-frames/f06.png",
+    "say": "Like, comment and share this with your co-buyer in Etobicoke. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "MONEY MATH",
+   "area": "ETOBICOKE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Etobicoke. $5K salary. *What mortgage?",
+     "kick": "NOT WHAT YOU THINK",
+     "prop": "calculator"
+    },
+    {
+     "kind": "calc",
+     "n": 1,
+     "of": 3,
+     "prop": "calculator",
+     "text": "Gross pay x 39% housing guideline",
+     "value": "$1,950",
+     "formula": "$5,000 x 39%",
+     "running": "$1,950 a month for housing"
+    },
+    {
+     "kind": "calc",
+     "n": 2,
+     "of": 3,
+     "prop": "house",
+     "text": "Minus property tax and heat (estimate)",
+     "value": "$1,500",
+     "formula": "$1,950 - $450 estimate",
+     "running": "$1,500 a month for the mortgage"
+    },
+    {
+     "kind": "calc",
+     "n": 3,
+     "of": 3,
+     "prop": "chart",
+     "text": "Mortgage that supports at 6.39%",
+     "value": "$226,200",
+     "formula": "$1,500 monthly, 25 years, 6.39% test rate",
+     "running": "about $226,200"
+    },
+    {
+     "kind": "total",
+     "text": "Mortgage it may support, about",
+     "value": "$226,200",
+     "sub": "add your down payment for a price range; other debts lower it",
+     "note": "Example only. $5,000 gross monthly pay, no other debts, $450 estimated tax and heat, 25-year amortization. Qualifying rate = greater of 5.25% or contract rate + 2%: 4.39% example 5-year fixed (Ratehub, Dec 28, 2026) + 2% = 6.39% (OSFI). 39% housing guideline per CMHC. Lenders decide. Not mortgage, tax or legal advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a co-buyer",
+     "fine": "Example only. Lenders decide. Not mortgage advice."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "surprise at the real number",
+  "share_reason": "the partner you are buying with",
+  "format": "money-math (everyday: $5,000 monthly salary, what mortgage)",
+  "hook_pattern": "4 direct address with a stake + 8 price anchor (salary to mortgage)",
+  "audience": "buyer",
+  "series": "money-math",
+  "math_level": "everyday"
+ },
+ {
+  "id": "d20261229-r3",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-29T20:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "New Caledon home. Frozen pipes?\n\nMoving into a Caledon home this winter? 1) Find the main water shut-off before your first night. 2) Ask your inspector which pipes run through outside walls or unheated spaces. 3) Ask your insurer whether coverage changes if the home sits empty. 4) Keep a plumber's number and your insurer's claims line easy to find. Policies and homes vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Ask your inspector and insurer.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #movingtips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r3.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-29/d20261229-r3-frames/f01.png",
+    "say": "First winter night in your new Caledon home?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r3-frames/f02.png",
+    "say": "First, find the main water shut-off before your first night in the house.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r3-frames/f03.png",
+    "say": "Next, ask your inspector which pipes run through outside walls or unheated spaces.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r3-frames/f04.png",
+    "say": "Now the twist. Then, ask your insurer whether coverage changes if the home sits empty.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r3-frames/f05.png",
+    "say": "Finally, keep a plumber's number and your insurer's claims line somewhere easy to find.",
+    "min": 5.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r3-frames/f06.png",
+    "say": "Like, comment and share this with someone moving to Caledon. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "BUYING PROCESS",
+   "area": "CALEDON",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "New Caledon home. *Frozen pipes?",
+     "kick": "FIRST WINTER NIGHT",
+     "prop": "movingbox"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "movingbox",
+     "text": "Find the main water shut-off before your first night in the house.",
+     "short": "Find the shut-off"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "search",
+     "text": "Ask your inspector which pipes run through outside walls or unheated spaces.",
+     "short": "Cold spots"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "shield",
+     "text": "Ask your insurer whether coverage changes if the home sits empty.",
+     "short": "Insurance"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Keep a plumber's number and your insurer's claims line easy to find.",
+     "short": "Know who to call",
+     "note": "General information only. Ask your inspector and insurer."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Caledon buyer",
+     "fine": "General information only. Ask your inspector and insurer."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a costly water leak",
+  "share_reason": "a friend moving in this winter",
+  "format": "step-by-step (buying process: moving in, winter pipes)",
+  "hook_pattern": "7 specific scene cold open (first winter night)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261229-r4",
+  "type": "reel",
+  "theme": "cream",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-29T21:00:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Rural Georgetown. Working from home?\n\nLooking at a home outside town in Georgetown? One question before you offer: which internet providers serve that exact address, and at what speed? Availability varies by address, so confirm with the providers.\n\nHouse hunting in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #homebuyertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r4.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-29/d20261229-r4-frames/f01.png",
+    "say": "Rural Georgetown home. Working from home?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r4-frames/f02.png",
+    "say": "Before you make an offer, ask which internet providers actually serve that exact address.",
+    "min": 5.75
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r4-frames/f03.png",
+    "say": "Like, comment and share this with someone house hunting in Georgetown. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "cream",
+   "tag": "BUYER TIPS",
+   "area": "GEORGETOWN (HALTON HILLS)",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Rural Georgetown. *Working from home?",
+     "kick": "CHECK THE INTERNET",
+     "prop": "search"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 1,
+     "prop": "search",
+     "text": "Before you offer, ask which internet providers serve that exact address, and at what speed.",
+     "short": "Ask providers",
+     "note": "Availability varies by address. Confirm with providers."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with a Georgetown buyer",
+     "fine": "General information only."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of a hidden problem",
+  "share_reason": "the partner who works from home",
+  "format": "quick-tip (one tip: internet at a rural address)",
+  "hook_pattern": "4 direct address with a stake (rural internet)",
+  "audience": "buyer"
+ },
+ {
+  "id": "d20261229-r5",
+  "type": "reel",
+  "theme": "dark",
+  "approved": true,
+  "status": "pending",
+  "publish_at": "2026-12-29T22:30:00-05:00",
+  "hook_rule": "tension-v3",
+  "caption": "Oakville seller. Big renovation. Worth it?\n\nSelling in Oakville? 1) Fresh paint, a deep clean and small repairs are often where to start. 2) Ask your Realtor® for recent nearby sales, with and without renovations. 3) Get written quotes first, since a big renovation can cost more than it adds. 4) Spend only where nearby sold prices support it. No sale price or result is guaranteed.\n\nWant the full step-by-step list? Comment CHECKLIST for my free seller checklist.\n\nGeneral information only.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #sellertips #keyswithkrishna",
+  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r5.mp4",
+  "frames": [
+   {
+    "img": "posts/2026-12-29/d20261229-r5-frames/f01.png",
+    "say": "Oakville seller. Big renovation. Worth it?",
+    "min": 2.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r5-frames/f02.png",
+    "say": "First, fresh paint, a deep clean and small repairs are often where to start.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r5-frames/f03.png",
+    "say": "Next, ask your Realtor for recent nearby sales, with and without renovations.",
+    "min": 4.75
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r5-frames/f04.png",
+    "say": "Now the twist. Then, get written quotes first, because a big renovation can cost more than it adds.",
+    "min": 5.25
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r5-frames/f05.png",
+    "say": "Finally, spend only where nearby sold prices back it up.",
+    "min": 4.0
+   },
+   {
+    "img": "posts/2026-12-29/d20261229-r5-frames/f06.png",
+    "say": "Like, comment and share this with someone selling in Oakville. Call nine oh five, four five two, four two nine eight.",
+    "min": 4.5
+   }
+  ],
+  "vo_pending": true,
+  "motion": {
+   "theme": "dark",
+   "tag": "SELLER TIPS",
+   "area": "OAKVILLE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "text": "Oakville seller. Big renovation. *Worth it?",
+     "kick": "ASK BEFORE SPENDING",
+     "prop": "house"
+    },
+    {
+     "kind": "point",
+     "n": 1,
+     "of": 4,
+     "prop": "swatches",
+     "text": "Fresh paint, a deep clean and small repairs are often where to start.",
+     "short": "Cheap wins"
+    },
+    {
+     "kind": "point",
+     "n": 2,
+     "of": 4,
+     "prop": "chart",
+     "text": "Ask your Realtor® for recent nearby sales, with and without renovations.",
+     "short": "Sold homes"
+    },
+    {
+     "kind": "point",
+     "n": 3,
+     "of": 4,
+     "prop": "calculator",
+     "text": "Get written quotes first. A big renovation can cost more than it adds.",
+     "short": "Written quotes"
+    },
+    {
+     "kind": "point",
+     "n": 4,
+     "of": 4,
+     "prop": "calendar",
+     "text": "Spend only where nearby sold prices support it.",
+     "short": "Follow the data",
+     "note": "No sale price or result is guaranteed. Not advice."
+    },
+    {
+     "kind": "cta",
+     "text": "Like, comment and *share with an Oakville seller",
+     "fine": "No sale price or result is guaranteed."
+    }
+   ]
+  },
+  "brand_corner": "logo",
+  "trigger": "fear of wasting money",
+  "share_reason": "the neighbour planning to sell",
+  "format": "step-by-step (seller: renovate before selling?)",
+  "hook_pattern": "2 cost of a mistake (renovation spending)",
+  "audience": "seller"
+ }
+]
