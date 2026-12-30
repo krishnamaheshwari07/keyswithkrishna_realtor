@@ -508,7 +508,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-29T22:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Oakville seller. Big renovation. Worth it?\n\nSelling in Oakville? 1) Fresh paint, a deep clean and small repairs are often where to start. 2) Ask your Realtor\u00ae for recent nearby sales, with and without renovations. 3) Get written quotes first, since a big renovation can cost more than it adds. 4) Spend only where nearby sold prices support it. No sale price or result is guaranteed.\n\nWant the full step-by-step list? Comment CHECKLIST for my free seller checklist.\n\nGeneral information only.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #sellertips #keyswithkrishna",
@@ -615,6 +615,13 @@
     ],
     "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r5-cover.jpg",
     "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r5-tt49539.mp4",
-    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r5-yt49646.mp4"
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-29/d20261229-r5-yt49646.mp4",
+    "ig_media_id": "18359782720283913",
+    "fb_thumb": "set",
+    "fb_id": "29654361807535593",
+    "fb_status": "posted",
+    "yt_thumb": "set",
+    "yt_publish_id": "GTI7g67HnC0",
+    "yt_status": "UPLOADED_PUBLIC"
   }
 ]
