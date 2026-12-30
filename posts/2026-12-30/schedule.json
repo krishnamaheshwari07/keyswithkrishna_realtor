@@ -142,7 +142,7 @@
     "type": "feed",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-30T16:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "2027 Etobicoke buyer. Documents ready?\n\nBuying in Etobicoke in 2027? Lenders commonly ask for recent pay stubs and a job letter, recent tax paperwork, and bank statements that show where your down payment came from. Gather them before you start touring so a good home does not wait on paperwork. Lender requirements vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Lender requirements vary.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #mortgagetips #keyswithkrishna",
@@ -150,7 +150,10 @@
     "brand_corner": "logo",
     "format": "single post, document checklist",
     "hook_pattern": "4 direct address with a stake + 6 tease",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18352570753285092",
+    "fb_id": "122129397705311840",
+    "fb_status": "posted"
   },
   {
     "id": "d20261230-s2",
