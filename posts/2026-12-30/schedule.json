@@ -1,518 +1,580 @@
 [
- {
-  "id": "d20261230-r1",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-30T11:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Seller wants a later closing. Say yes?\n\nBuying in Milton and the seller asks to move your closing date? 1) Your closing date is in the signed offer, so changing it takes a signed amendment. 2) Ask your lender whether your rate hold and approval still cover the later date. 3) Check your movers, your lease end date and your lawyer's calendar. 4) Let your lawyer review any change before you sign it.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r1.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-30/d20261230-r1-frames/f01.png",
-    "say": "Milton seller wants a later closing. Say yes?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r1-frames/f02.png",
-    "say": "First, your closing date is in the signed offer, so changing it takes a signed amendment.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r1-frames/f03.png",
-    "say": "Next, ask your lender whether your rate hold and approval still cover the later date.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r1-frames/f04.png",
-    "say": "Now the twist. Then, check your movers, your lease end date and your lawyer's calendar.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r1-frames/f05.png",
-    "say": "Finally, let your lawyer review any change before you sign it.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r1-frames/f06.png",
-    "say": "Like, comment and share this with someone buying in Milton. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYING PROCESS",
-   "area": "MILTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Seller wants later closing. *Say yes?",
-     "kick": "READ THIS FIRST",
-     "prop": "calendar"
+  {
+    "id": "d20261230-r1",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-30T11:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Seller wants a later closing. Say yes?\n\nBuying in Milton and the seller asks to move your closing date? 1) Your closing date is in the signed offer, so changing it takes a signed amendment. 2) Ask your lender whether your rate hold and approval still cover the later date. 3) Check your movers, your lease end date and your lawyer's calendar. 4) Let your lawyer review any change before you sign it.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r1-vo34139.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-30/d20261230-r1-frames/f01.png",
+        "say": "Milton seller wants a later closing. Say yes?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r1-frames/f02.png",
+        "say": "First, your closing date is in the signed offer, so changing it takes a signed amendment.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r1-frames/f03.png",
+        "say": "Next, ask your lender whether your rate hold and approval still cover the later date.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r1-frames/f04.png",
+        "say": "Now the twist. Then, check your movers, your lease end date and your lawyer's calendar.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r1-frames/f05.png",
+        "say": "Finally, let your lawyer review any change before you sign it.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r1-frames/f06.png",
+        "say": "Like, comment and share this with someone buying in Milton. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYING PROCESS",
+      "area": "MILTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Seller wants later closing. *Say yes?",
+          "kick": "READ THIS FIRST",
+          "prop": "calendar"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "lawyer",
+          "text": "Your closing date is in the signed offer. Changing it needs a signed amendment.",
+          "short": "Signed offer"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "mortgage",
+          "text": "Ask your lender if your rate hold and approval still cover the later date.",
+          "short": "Your lender"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "movingbox",
+          "text": "Check your movers, your lease end date and your lawyer's calendar.",
+          "short": "Your plans"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Let your lawyer review any change before you sign it.",
+          "short": "Lawyer review"
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Milton buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "lawyer",
-     "text": "Your closing date is in the signed offer. Changing it needs a signed amendment.",
-     "short": "Signed offer"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "mortgage",
-     "text": "Ask your lender if your rate hold and approval still cover the later date.",
-     "short": "Your lender"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "movingbox",
-     "text": "Check your movers, your lease end date and your lawyer's calendar.",
-     "short": "Your plans"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Let your lawyer review any change before you sign it.",
-     "short": "Lawyer review"
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Milton buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "fear of losing control of the deal",
+    "share_reason": "the partner you are buying with",
+    "format": "step-by-step (buying process: seller asks to move closing date)",
+    "hook_pattern": "4 direct address with a stake + 7 specific scene (closing date change)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 22.4,
+    "vo_frame_seconds": [
+      2.47,
+      4.33,
+      3.95,
+      3.87,
+      2.93,
+      4.89
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r1-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r1-tt34153.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r1-yt34256.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of losing control of the deal",
-  "share_reason": "the partner you are buying with",
-  "format": "step-by-step (buying process: seller asks to move closing date)",
-  "hook_pattern": "4 direct address with a stake + 7 specific scene (closing date change)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261230-s1",
-  "type": "story",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-30T12:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Which saves more: 0.5% off your rate, or $50K less borrowed?\n\nNew Reel on my page tonight at 7 p.m.: the monthly mortgage compared side by side. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Lenders decide. Not mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mortgagemath #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-s1.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261230-f1",
-  "type": "feed",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-30T16:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "2027 Etobicoke buyer. Documents ready?\n\nBuying in Etobicoke in 2027? Lenders commonly ask for recent pay stubs and a job letter, recent tax paperwork, and bank statements that show where your down payment came from. Gather them before you start touring so a good home does not wait on paperwork. Lender requirements vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Lender requirements vary.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #mortgagetips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-f1.png",
-  "brand_corner": "logo",
-  "format": "single post, document checklist",
-  "hook_pattern": "4 direct address with a stake + 6 tease",
-  "audience": "buyer"
- },
- {
-  "id": "d20261230-s2",
-  "type": "story",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-30T17:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Lease ends after your closing. Now what?\n\nNew Reel on my page tonight at 8 p.m.: four steps for renters who are about to buy.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#firsttimehomebuyer #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-s2.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "7 specific scene cold open (teases tonight's lease Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261230-r2",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-30T19:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Oakville. Lower rate or $50K less?\n\nExample only: a $600K mortgage, 25-year amortization, semi-annual compounding.\n1) $600K at 4.39% = about $3,284 a month.\n2) $600K at 3.89% (0.5% lower) = about $3,120 a month, saving $164.\n3) $550K at 4.39% ($50K less borrowed) = about $3,011 a month, saving $273.\nIn this example, borrowing $50K less saves about $109 more a month, but it needs $50K more down, and a lower rate may come with trade-offs. Lenders decide. Sources: Ratehub best 5-year fixed rate 4.39%, Dec 29, 2026; 3.89% is a comparison rate, not an offer.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #mortgagemath #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r2.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-30/d20261230-r2-frames/f01.png",
-    "say": "Oakville. Lower rate or fifty thousand less?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r2-frames/f02.png",
-    "say": "First, a six hundred thousand dollar mortgage at four point three nine percent is about three thousand, two hundred eighty-four dollars a month.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r2-frames/f03.png",
-    "say": "Next, a rate half a percent lower brings the monthly mortgage to about three thousand, one hundred twenty dollars. That saves one hundred sixty-four.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r2-frames/f04.png",
-    "say": "Then, borrowing fifty thousand dollars less at the same rate brings it to about three thousand and eleven dollars. That saves two hundred seventy-three.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r2-frames/f05.png",
-    "say": "So in this example, borrowing fifty thousand less saves about one hundred nine dollars more each month, but it needs fifty thousand more down.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r2-frames/f06.png",
-    "say": "Like, comment and share this with your co-buyer in Oakville. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "MONEY MATH",
-   "area": "OAKVILLE",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Oakville. Lower rate or *$50K less?",
-     "kick": "WHICH SAVES MORE?",
-     "prop": "calculator"
-    },
-    {
-     "kind": "calc",
-     "n": 1,
-     "of": 3,
-     "prop": "calculator",
-     "text": "$600K mortgage at 4.39%",
-     "value": "$3,284",
-     "formula": "25 years, example rate",
-     "running": "$3,284 a month, your starting point"
-    },
-    {
-     "kind": "calc",
-     "n": 2,
-     "of": 3,
-     "prop": "chart",
-     "text": "Rate 0.5% lower (3.89%)",
-     "value": "$3,120",
-     "formula": "$3,284 - $164",
-     "running": "saves $164 a month"
-    },
-    {
-     "kind": "calc",
-     "n": 3,
-     "of": 3,
-     "prop": "piggy",
-     "text": "Borrow $50K less (4.39%)",
-     "value": "$3,011",
-     "formula": "$550K mortgage, 25 years",
-     "running": "saves $273 a month"
-    },
-    {
-     "kind": "total",
-     "text": "Borrowing $50K less saves more each month, by",
-     "value": "$109",
-     "sub": "but it needs $50K more down, and a lower rate may come with trade-offs",
-     "note": "Example only. 25-year amortization, semi-annual compounding. 4.39% example 5-year fixed (Ratehub, Dec 29, 2026); 3.89% is a comparison rate, not an offer. Lenders decide. Not mortgage, tax or legal advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with your co-buyer",
-     "fine": "Example only. Lenders decide. Not mortgage advice."
-    }
-   ]
+  {
+    "id": "d20261230-s1",
+    "type": "story",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-30T12:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Which saves more: 0.5% off your rate, or $50K less borrowed?\n\nNew Reel on my page tonight at 7 p.m.: the monthly mortgage compared side by side. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Lenders decide. Not mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mortgagemath #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-s1.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise at the real number",
-  "share_reason": "the partner you are buying with",
-  "format": "money-math (everyday: lower rate vs $50K less borrowed)",
-  "hook_pattern": "5 timing objection / 3 number that demands explanation (rate vs less debt)",
-  "audience": "buyer",
-  "series": "money-math",
-  "math_level": "everyday"
- },
- {
-  "id": "d20261230-r3",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-30T20:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Georgetown closing. Lease still running?\n\nRenting now and buying in Georgetown? 1) Put your closing date right next to your lease end date. 2) Ask your landlord in writing about ending early, and do not assume the answer. 3) Budget for a possible overlap of rent and your new monthly mortgage. 4) Book movers around the real dates, not the dates you hope for.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Check your lease and ask your lawyer.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #firsttimehomebuyer #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r3.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-30/d20261230-r3-frames/f01.png",
-    "say": "Closing in Georgetown while your lease still runs?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r3-frames/f02.png",
-    "say": "First, put your closing date right next to your lease end date.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r3-frames/f03.png",
-    "say": "Next, ask your landlord in writing about ending early, and do not assume the answer.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r3-frames/f04.png",
-    "say": "Now the twist. Then, budget for a possible overlap of rent and your new monthly mortgage.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r3-frames/f05.png",
-    "say": "Finally, book movers around the real dates, not the dates you hope for.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r3-frames/f06.png",
-    "say": "Like, comment and share this with a renter buying in Georgetown. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYING PROCESS",
-   "area": "GEORGETOWN (HALTON HILLS)",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Georgetown closing. *Lease still running?",
-     "kick": "OVERLAP COSTS",
-     "prop": "calendar"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "calendar",
-     "text": "Put your closing date right next to your lease end date.",
-     "short": "Compare dates"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "lawyer",
-     "text": "Ask your landlord in writing about ending early. Do not assume.",
-     "short": "Ask in writing"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "calculator",
-     "text": "Budget for a possible overlap: rent plus your new monthly mortgage.",
-     "short": "Overlap budget"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "movingbox",
-     "text": "Book movers around the real dates, not the hoped-for ones.",
-     "short": "Plan the move",
-     "note": "General information only. Check your lease and ask your lawyer."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a renting buyer",
-     "fine": "General information only. Check your lease and ask your lawyer."
-    }
-   ]
+  {
+    "id": "d20261230-f1",
+    "type": "feed",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-30T16:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "2027 Etobicoke buyer. Documents ready?\n\nBuying in Etobicoke in 2027? Lenders commonly ask for recent pay stubs and a job letter, recent tax paperwork, and bank statements that show where your down payment came from. Gather them before you start touring so a good home does not wait on paperwork. Lender requirements vary.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Lender requirements vary.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#etobicokerealestate #mortgagetips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-f1.png",
+    "brand_corner": "logo",
+    "format": "single post, document checklist",
+    "hook_pattern": "4 direct address with a stake + 6 tease",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of paying twice",
-  "share_reason": "a friend renting who is about to buy",
-  "format": "step-by-step (buying process: closing before the lease ends)",
-  "hook_pattern": "7 specific scene cold open (lease overlap)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261230-r4",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-30T21:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Milton listing. Price dropped twice?\n\nOne question before you offer on a Milton home: what is the price history and how many days has it been on the market? Ask your Realtor®, then ask why it changed. A drop can mean many things, so compare recent nearby sales.\n\nHouse hunting in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r4.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-30/d20261230-r4-frames/f01.png",
-    "say": "Milton listing. Price dropped twice?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r4-frames/f02.png",
-    "say": "Ask your Realtor for the price history and days on market, then ask why it changed.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r4-frames/f03.png",
-    "say": "Like, comment and share this with someone house hunting in Milton. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYER TIPS",
-   "area": "MILTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Milton listing. *Price dropped twice?",
-     "kick": "ASK WHY",
-     "prop": "chart"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 1,
-     "prop": "chart",
-     "text": "Ask your Realtor® for the price history and days on market, then ask why.",
-     "short": "Ask why",
-     "note": "A drop can mean many things. Compare recent nearby sales."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Milton buyer",
-     "fine": "General information only."
-    }
-   ]
+  {
+    "id": "d20261230-s2",
+    "type": "story",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-30T17:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Lease ends after your closing. Now what?\n\nNew Reel on my page tonight at 8 p.m.: four steps for renters who are about to buy.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#firsttimehomebuyer #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-s2.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "7 specific scene cold open (teases tonight's lease Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "curiosity about a hidden signal",
-  "share_reason": "the partner who is touring with you",
-  "format": "quick-tip (one tip: listing price history)",
-  "hook_pattern": "4 direct address with a stake (price history)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261230-r5",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-30T22:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Kitchener listing. Square footage wrong?\n\nBuying in Kitchener? 1) Listing square footage can be an estimate, not a guarantee. 2) Ask your Realtor® where the number came from, and whether there is a floor plan. 3) Measure the key rooms yourself when you tour. 4) Compare price per square foot only when the sizes are measured the same way.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Sizes are often approximate.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r5.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-30/d20261230-r5-frames/f01.png",
-    "say": "Kitchener listing. Is the square footage right?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r5-frames/f02.png",
-    "say": "First, listing square footage can be an estimate, not a guarantee.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r5-frames/f03.png",
-    "say": "Next, ask your Realtor where that number came from, and whether there is a floor plan.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r5-frames/f04.png",
-    "say": "Now the twist. Then, measure the key rooms yourself when you tour, because a tape measure is cheap.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r5-frames/f05.png",
-    "say": "Finally, compare price per square foot only when the sizes are measured the same way.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-30/d20261230-r5-frames/f06.png",
-    "say": "Like, comment and share this with someone buying in Kitchener. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYER TIPS",
-   "area": "KITCHENER",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Kitchener listing. *Square footage wrong?",
-     "kick": "CHECK THE SIZE",
-     "prop": "search"
+  {
+    "id": "d20261230-r2",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-30T19:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Oakville. Lower rate or $50K less?\n\nExample only: a $600K mortgage, 25-year amortization, semi-annual compounding.\n1) $600K at 4.39% = about $3,284 a month.\n2) $600K at 3.89% (0.5% lower) = about $3,120 a month, saving $164.\n3) $550K at 4.39% ($50K less borrowed) = about $3,011 a month, saving $273.\nIn this example, borrowing $50K less saves about $109 more a month, but it needs $50K more down, and a lower rate may come with trade-offs. Lenders decide. Sources: Ratehub best 5-year fixed rate 4.39%, Dec 29, 2026; 3.89% is a comparison rate, not an offer.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #mortgagemath #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r2-vo34774.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-30/d20261230-r2-frames/f01.png",
+        "say": "Oakville. Lower rate or fifty thousand less?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r2-frames/f02.png",
+        "say": "First, a six hundred thousand dollar mortgage at four point three nine percent is about three thousand, two hundred eighty-four dollars a month.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r2-frames/f03.png",
+        "say": "Next, a rate half a percent lower brings the monthly mortgage to about three thousand, one hundred twenty dollars. That saves one hundred sixty-four.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r2-frames/f04.png",
+        "say": "Finally, borrowing fifty thousand dollars less at the same rate brings it to about three thousand and eleven dollars. That saves two hundred seventy-three.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r2-frames/f05.png",
+        "say": "So in this example, borrowing fifty thousand less saves about one hundred nine dollars more each month, but it needs fifty thousand more down.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r2-frames/f06.png",
+        "say": "Like, comment and share this with your co-buyer in Oakville. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "MONEY MATH",
+      "area": "OAKVILLE",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Oakville. Lower rate or *$50K less?",
+          "kick": "WHICH SAVES MORE?",
+          "prop": "calculator"
+        },
+        {
+          "kind": "calc",
+          "n": 1,
+          "of": 3,
+          "prop": "calculator",
+          "text": "$600K mortgage at 4.39%",
+          "value": "$3,284",
+          "formula": "25 years, example rate",
+          "running": "$3,284 a month, your starting point"
+        },
+        {
+          "kind": "calc",
+          "n": 2,
+          "of": 3,
+          "prop": "chart",
+          "text": "Rate 0.5% lower (3.89%)",
+          "value": "$3,120",
+          "formula": "$3,284 - $164",
+          "running": "saves $164 a month"
+        },
+        {
+          "kind": "calc",
+          "n": 3,
+          "of": 3,
+          "prop": "piggy",
+          "text": "Borrow $50K less (4.39%)",
+          "value": "$3,011",
+          "formula": "$550K mortgage, 25 years",
+          "running": "saves $273 a month"
+        },
+        {
+          "kind": "total",
+          "text": "Borrowing $50K less saves more each month, by",
+          "value": "$109",
+          "sub": "but it needs $50K more down, and a lower rate may come with trade-offs",
+          "note": "Example only. 25-year amortization, semi-annual compounding. 4.39% example 5-year fixed (Ratehub, Dec 29, 2026); 3.89% is a comparison rate, not an offer. Lenders decide. Not mortgage, tax or legal advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with your co-buyer",
+          "fine": "Example only. Lenders decide. Not mortgage advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "house",
-     "text": "Listing square footage can be an estimate, not a guarantee.",
-     "short": "Sizes vary"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "search",
-     "text": "Ask your Realtor® where the number came from, and for a floor plan.",
-     "short": "Ask for proof"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Measure the key rooms yourself when you tour. A tape measure is cheap.",
-     "short": "Measure it"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "chart",
-     "text": "Compare price per square foot only when sizes are measured the same way.",
-     "short": "Compare fairly",
-     "note": "General information only. Sizes are often approximate."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Kitchener buyer",
-     "fine": "General information only. Sizes are often approximate."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "surprise at the real number",
+    "share_reason": "the partner you are buying with",
+    "format": "money-math (everyday: lower rate vs $50K less borrowed)",
+    "hook_pattern": "5 timing objection / 3 number that demands explanation (rate vs less debt)",
+    "audience": "buyer",
+    "series": "money-math",
+    "math_level": "everyday",
+    "vo_status": "done",
+    "vo_seconds": 31.9,
+    "vo_frame_seconds": [
+      2.92,
+      5.4,
+      6.48,
+      6.55,
+      5.58,
+      4.99
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r2-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r2-tt34793.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r2-yt34935.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise at a hidden gap",
-  "share_reason": "the partner you tour homes with",
-  "format": "mistake-then-fix (listing square footage)",
-  "hook_pattern": "2 cost of a mistake + 6 tease (listing size)",
-  "audience": "buyer"
- }
+  {
+    "id": "d20261230-r3",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-30T20:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Georgetown closing. Lease still running?\n\nRenting now and buying in Georgetown? 1) Put your closing date right next to your lease end date. 2) Ask your landlord in writing about ending early, and do not assume the answer. 3) Budget for a possible overlap of rent and your new monthly mortgage. 4) Book movers around the real dates, not the dates you hope for.\n\nBuying in Georgetown? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Check your lease and ask your lawyer.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#georgetownontario #haltonhills #firsttimehomebuyer #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r3-vo35352.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-30/d20261230-r3-frames/f01.png",
+        "say": "Closing in Georgetown while your lease still runs?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r3-frames/f02.png",
+        "say": "First, put your closing date right next to your lease end date.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r3-frames/f03.png",
+        "say": "Next, ask your landlord in writing about ending early, and do not assume the answer.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r3-frames/f04.png",
+        "say": "Now the twist. Then, budget for a possible overlap of rent and your new monthly mortgage.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r3-frames/f05.png",
+        "say": "Finally, book movers around the real dates, not the dates you hope for.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r3-frames/f06.png",
+        "say": "Like, comment and share this with a renter buying in Georgetown. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYING PROCESS",
+      "area": "GEORGETOWN (HALTON HILLS)",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Georgetown closing. *Lease still running?",
+          "kick": "OVERLAP COSTS",
+          "prop": "calendar"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "calendar",
+          "text": "Put your closing date right next to your lease end date.",
+          "short": "Compare dates"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "lawyer",
+          "text": "Ask your landlord in writing about ending early. Do not assume.",
+          "short": "Ask in writing"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "calculator",
+          "text": "Budget for a possible overlap: rent plus your new monthly mortgage.",
+          "short": "Overlap budget"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "movingbox",
+          "text": "Book movers around the real dates, not the hoped-for ones.",
+          "short": "Plan the move",
+          "note": "General information only. Check your lease and ask your lawyer."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a renting buyer",
+          "fine": "General information only. Check your lease and ask your lawyer."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of paying twice",
+    "share_reason": "a friend renting who is about to buy",
+    "format": "step-by-step (buying process: closing before the lease ends)",
+    "hook_pattern": "7 specific scene cold open (lease overlap)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 23.6,
+    "vo_frame_seconds": [
+      2.42,
+      3.17,
+      4.66,
+      4.33,
+      3.65,
+      5.42
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r3-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r3-tt35366.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r3-yt35475.mp4"
+  },
+  {
+    "id": "d20261230-r4",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-30T21:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Milton listing. Price dropped twice?\n\nOne question before you offer on a Milton home: what is the price history and how many days has it been on the market? Ask your Realtor\u00ae, then ask why it changed. A drop can mean many things, so compare recent nearby sales.\n\nHouse hunting in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r4-vo35686.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-30/d20261230-r4-frames/f01.png",
+        "say": "Milton listing. Price dropped twice?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r4-frames/f02.png",
+        "say": "Ask your Realtor for the price history and days on market, then ask why it changed.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r4-frames/f03.png",
+        "say": "Like, comment and share this with someone house hunting in Milton. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYER TIPS",
+      "area": "MILTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Milton listing. *Price dropped twice?",
+          "kick": "ASK WHY",
+          "prop": "chart"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 1,
+          "prop": "chart",
+          "text": "Ask your Realtor\u00ae for the price history and days on market, then ask why.",
+          "short": "Ask why",
+          "note": "A drop can mean many things. Compare recent nearby sales."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Milton buyer",
+          "fine": "General information only."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "curiosity about a hidden signal",
+    "share_reason": "the partner who is touring with you",
+    "format": "quick-tip (one tip: listing price history)",
+    "hook_pattern": "4 direct address with a stake (price history)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 12.4,
+    "vo_frame_seconds": [
+      2.2,
+      4.25,
+      5.99
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r4-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r4-tt35694.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r4-yt35749.mp4"
+  },
+  {
+    "id": "d20261230-r5",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-30T22:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Kitchener listing. Square footage wrong?\n\nBuying in Kitchener? 1) Listing square footage can be an estimate, not a guarantee. 2) Ask your Realtor\u00ae where the number came from, and whether there is a floor plan. 3) Measure the key rooms yourself when you tour. 4) Compare price per square foot only when the sizes are measured the same way.\n\nBuying in Kitchener? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Sizes are often approximate.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r5-vo36165.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-30/d20261230-r5-frames/f01.png",
+        "say": "Kitchener listing. Is the square footage right?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r5-frames/f02.png",
+        "say": "First, listing square footage can be an estimate, not a guarantee.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r5-frames/f03.png",
+        "say": "Next, ask your Realtor where that number came from, and whether there is a floor plan.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r5-frames/f04.png",
+        "say": "Now the twist. Then, measure the key rooms yourself when you tour, because a tape measure is cheap.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r5-frames/f05.png",
+        "say": "Finally, compare price per square foot only when the sizes are measured the same way.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-30/d20261230-r5-frames/f06.png",
+        "say": "Like, comment and share this with someone buying in Kitchener. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYER TIPS",
+      "area": "KITCHENER",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Kitchener listing. *Square footage wrong?",
+          "kick": "CHECK THE SIZE",
+          "prop": "search"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "house",
+          "text": "Listing square footage can be an estimate, not a guarantee.",
+          "short": "Sizes vary"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "search",
+          "text": "Ask your Realtor\u00ae where the number came from, and for a floor plan.",
+          "short": "Ask for proof"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Measure the key rooms yourself when you tour. A tape measure is cheap.",
+          "short": "Measure it"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "chart",
+          "text": "Compare price per square foot only when sizes are measured the same way.",
+          "short": "Compare fairly",
+          "note": "General information only. Sizes are often approximate."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Kitchener buyer",
+          "fine": "General information only. Sizes are often approximate."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "surprise at a hidden gap",
+    "share_reason": "the partner you tour homes with",
+    "format": "mistake-then-fix (listing square footage)",
+    "hook_pattern": "2 cost of a mistake + 6 tease (listing size)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 24.1,
+    "vo_frame_seconds": [
+      2.32,
+      3.31,
+      4.47,
+      4.85,
+      4.2,
+      4.99
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r5-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r5-tt36180.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-30/d20261230-r5-yt36287.mp4"
+  }
 ]
