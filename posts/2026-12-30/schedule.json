@@ -124,7 +124,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-30T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Which saves more: 0.5% off your rate, or $50K less borrowed?\n\nNew Reel on my page tonight at 7 p.m.: the monthly mortgage compared side by side. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Lenders decide. Not mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mortgagemath #homebuyertips #keyswithkrishna",
@@ -132,7 +132,10 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18167260144496851",
+    "fb_id": "2273518829872959",
+    "fb_status": "posted"
   },
   {
     "id": "d20261230-f1",
