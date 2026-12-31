@@ -124,7 +124,7 @@
     "type": "story",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2026-12-31T12:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Guess the monthly mortgage on a $1.2M home.\n\nNew Reel on my page tonight at 7 p.m.: the numbers worked out step by step. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Lenders decide. Not mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mortgagemath #peelregion #keyswithkrishna",
@@ -132,7 +132,10 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18086849963511955",
+    "fb_id": "1494022215541071",
+    "fb_status": "posted"
   },
   {
     "id": "d20261231-f1",
