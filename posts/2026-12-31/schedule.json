@@ -1,505 +1,566 @@
 [
- {
-  "id": "d20261231-r1",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-31T11:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Brampton pre-qualified. Not approved yet.\n\nBuying in Brampton? 1) Pre-qualification is only a rough estimate from the basic numbers you share. 2) Pre-approval means a lender reviewed your documents, income and credit. 3) Even with pre-approval, the lender still reviews the specific home you buy. 4) Ask your lender which one you have, and how long your rate hold lasts.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Lender requirements vary.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #firsttimehomebuyer #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r1.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-31/d20261231-r1-frames/f01.png",
-    "say": "Brampton pre-qualified? That is not approved.",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r1-frames/f02.png",
-    "say": "First, pre-qualification is only a rough estimate from the basic numbers you share.",
-    "min": 4.75
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r1-frames/f03.png",
-    "say": "Next, pre-approval means a lender actually reviewed your documents, income and credit.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r1-frames/f04.png",
-    "say": "Now the twist. Then, even with pre-approval, the lender still reviews the specific home you buy.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r1-frames/f05.png",
-    "say": "Finally, ask your lender which one you have, and how long your rate hold lasts.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r1-frames/f06.png",
-    "say": "Like, comment and share this with someone buying in Brampton. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "BRAMPTON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Brampton pre-qualified. *Not approved yet.",
-     "kick": "NOT THE SAME",
-     "prop": "mortgage"
+  {
+    "id": "d20261231-r1",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-31T11:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Brampton pre-qualified. Not approved yet.\n\nBuying in Brampton? 1) Pre-qualification is only a rough estimate from the basic numbers you share. 2) Pre-approval means a lender reviewed your documents, income and credit. 3) Even with pre-approval, the lender still reviews the specific home you buy. 4) Ask your lender which one you have, and how long your rate hold lasts.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Lender requirements vary.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #firsttimehomebuyer #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r1-vo20805.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-31/d20261231-r1-frames/f01.png",
+        "say": "Brampton pre-qualified? That is not approved.",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r1-frames/f02.png",
+        "say": "First, pre-qualification is only a rough estimate from the basic numbers you share.",
+        "min": 4.75
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r1-frames/f03.png",
+        "say": "Next, pre-approval means a lender actually reviewed your documents, income and credit.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r1-frames/f04.png",
+        "say": "Now the twist. Then, even with pre-approval, the lender still reviews the specific home you buy.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r1-frames/f05.png",
+        "say": "Finally, ask your lender which one you have, and how long your rate hold lasts.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r1-frames/f06.png",
+        "say": "Like, comment and share this with someone buying in Brampton. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "BRAMPTON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Brampton pre-qualified. *Not approved yet.",
+          "kick": "NOT THE SAME",
+          "prop": "mortgage"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "calculator",
+          "text": "Pre-qualification is a rough estimate from the basic numbers you share.",
+          "short": "Quick estimate"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "mortgage",
+          "text": "Pre-approval means a lender reviewed your documents, income and credit.",
+          "short": "Documents checked"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "house",
+          "text": "Even with pre-approval, the lender still reviews the specific home you buy.",
+          "short": "Still not final"
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Ask which one you have, and how long your rate hold lasts.",
+          "short": "Ask your lender"
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Brampton buyer",
+          "fine": "General information only. Lender requirements vary."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "calculator",
-     "text": "Pre-qualification is a rough estimate from the basic numbers you share.",
-     "short": "Quick estimate"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "mortgage",
-     "text": "Pre-approval means a lender reviewed your documents, income and credit.",
-     "short": "Documents checked"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "house",
-     "text": "Even with pre-approval, the lender still reviews the specific home you buy.",
-     "short": "Still not final"
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Ask which one you have, and how long your rate hold lasts.",
-     "short": "Ask your lender"
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Brampton buyer",
-     "fine": "General information only. Lender requirements vary."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "fear of a false sense of security",
+    "share_reason": "the partner you are buying with",
+    "format": "step-by-step (buying process: pre-qualification vs pre-approval)",
+    "hook_pattern": "1 contrarian / myth + 4 direct address (pre-qualified is not approved)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 26.0,
+    "vo_frame_seconds": [
+      2.43,
+      3.82,
+      4.59,
+      4.91,
+      4.51,
+      5.69
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r1-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r1-tt20820.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r1-yt20943.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of a false sense of security",
-  "share_reason": "the partner you are buying with",
-  "format": "step-by-step (buying process: pre-qualification vs pre-approval)",
-  "hook_pattern": "1 contrarian / myth + 4 direct address (pre-qualified is not approved)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261231-s1",
-  "type": "story",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-31T12:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Guess the monthly mortgage on a $1.2M home.\n\nNew Reel on my page tonight at 7 p.m.: the numbers worked out step by step. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Lenders decide. Not mortgage advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mortgagemath #peelregion #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-s1.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261231-f1",
-  "type": "feed",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-31T16:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Jan 1 adds $8,000 of FHSA room.\n\nIf you have an open First Home Savings Account (FHSA), each year adds $8,000 of room, up to the $40,000 lifetime limit, and unused room can carry forward up to $8,000. Source: CRA, FHSA page updated Sep 17, 2026. Eligibility rules apply, including a qualifying home purchase. Not tax advice.\n\nPlanning your first purchase? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not financial or tax advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#fhsa #firsttimehomebuyer #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-f1.png",
-  "brand_corner": "logo",
-  "format": "single post, FHSA room (CRA)",
-  "hook_pattern": "3 number that demands explanation + 4 direct address",
-  "audience": "buyer"
- },
- {
-  "id": "d20261231-s2",
-  "type": "story",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-31T17:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Inspector found issues? Read this first.\n\nNew Reel on my page tonight at 8 p.m.: four steps after the inspection report comes back.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#homeinspection #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-s2.mp4",
-  "brand_corner": "logo",
-  "format": "reel-teaser",
-  "hook_pattern": "7 specific scene cold open (teases tonight's inspection Reel)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261231-r2",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-31T19:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Caledon. $1.2M home. Monthly mortgage?\n\nExample only: a $1.2M home with 20% down, 25-year amortization, semi-annual compounding.\n1) 20% down = $240,000.\n2) Mortgage = $1,200,000 - $240,000 = $960,000.\n3) At 4.39%, the monthly mortgage is about $5,255.\nOver 25 years that is about $1,576,438 repaid, so about $616,438 is interest. Property tax, insurance and heat are extra. Lenders also apply a stress test and debt ratios. Source: Ratehub best 5-year fixed rate 4.39%, Dec 30, 2026; example only, not an offer.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #mortgagemath #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r2.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-31/d20261231-r2-frames/f01.png",
-    "say": "Caledon. A one point two million dollar home. Monthly mortgage?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r2-frames/f02.png",
-    "say": "First, twenty percent down on a one point two million dollar home is two hundred forty thousand dollars.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r2-frames/f03.png",
-    "say": "Next, that leaves a mortgage of nine hundred sixty thousand dollars.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r2-frames/f04.png",
-    "say": "Finally, at four point three nine percent over twenty-five years, the monthly mortgage is about five thousand, two hundred fifty-five dollars.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r2-frames/f05.png",
-    "say": "So over twenty-five years, the interest alone adds up to about six hundred sixteen thousand, four hundred thirty-eight dollars.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r2-frames/f06.png",
-    "say": "Like, comment and share this with your co-buyer in Caledon. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "MONEY MATH",
-   "area": "CALEDON",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Caledon. $1.2M home. *Monthly mortgage?",
-     "kick": "AND THE INTEREST?",
-     "prop": "calculator"
-    },
-    {
-     "kind": "calc",
-     "n": 1,
-     "of": 3,
-     "prop": "piggy",
-     "text": "$1.2M home, 20% down",
-     "value": "$240,000",
-     "formula": "$1,200,000 x 20%",
-     "running": "$240,000 down payment"
-    },
-    {
-     "kind": "calc",
-     "n": 2,
-     "of": 3,
-     "prop": "house",
-     "text": "Mortgage you borrow",
-     "value": "$960,000",
-     "formula": "$1,200,000 - $240,000",
-     "running": "$960,000 to borrow"
-    },
-    {
-     "kind": "calc",
-     "n": 3,
-     "of": 3,
-     "prop": "calculator",
-     "text": "Monthly mortgage at 4.39%",
-     "value": "$5,255",
-     "formula": "25 years, example rate",
-     "running": "$5,255 a month"
-    },
-    {
-     "kind": "total",
-     "text": "Interest over 25 years, about",
-     "value": "$616,438",
-     "sub": "on top of the $960,000 you borrow, before property tax, insurance and heat",
-     "note": "Example only. $960K mortgage, 25-year amortization, semi-annual compounding. 4.39% example 5-year fixed (Ratehub, Dec 30, 2026); not an offer. Lenders also apply a stress test. Not mortgage, tax or legal advice."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with your co-buyer",
-     "fine": "Example only. Lenders decide. Not mortgage advice."
-    }
-   ]
+  {
+    "id": "d20261231-s1",
+    "type": "story",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-31T12:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Guess the monthly mortgage on a $1.2M home.\n\nNew Reel on my page tonight at 7 p.m.: the numbers worked out step by step. Example only.\n\nPlanning a purchase? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Lenders decide. Not mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mortgagemath #peelregion #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-s1.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "11 interactive guess (teases tonight's money-math Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "surprise at the real number",
-  "share_reason": "the partner you are buying with",
-  "format": "money-math (everyday: $1.2M home monthly mortgage and interest)",
-  "hook_pattern": "8 price anchor + 11 interactive guess ($1.2M monthly mortgage)",
-  "audience": "buyer",
-  "series": "money-math",
-  "math_level": "everyday"
- },
- {
-  "id": "d20261231-r3",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-31T20:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Oakville inspection found issues. Now what?\n\nBuying in Oakville and the inspection report is back? 1) Start with the summary page, then ask the inspector what is urgent. 2) Sort the findings into safety issues, big repairs and minor fixes. 3) Get a written quote from a qualified contractor on any big repair, before your condition date passes. 4) Talk it over with your Realtor® and lawyer, and check the dates in your offer.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #homeinspection #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r3.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-31/d20261231-r3-frames/f01.png",
-    "say": "Oakville inspection found issues. Now what?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r3-frames/f02.png",
-    "say": "First, start with the report's summary page, then ask the inspector what is urgent.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r3-frames/f03.png",
-    "say": "Next, sort the findings into safety issues, big repairs and minor fixes.",
-    "min": 4.5
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r3-frames/f04.png",
-    "say": "Now the twist. Then, get a written quote from a qualified contractor on any big repair.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r3-frames/f05.png",
-    "say": "Finally, talk it over with your Realtor and lawyer, and check the dates in your offer.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r3-frames/f06.png",
-    "say": "Like, comment and share this with someone buying in Oakville. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYING PROCESS",
-   "area": "OAKVILLE",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Oakville inspection found issues. *Now what?",
-     "kick": "SORT BY URGENCY",
-     "prop": "clipboard"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 4,
-     "prop": "clipboard",
-     "text": "Start with the summary page, then ask the inspector what is urgent.",
-     "short": "Read the summary"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 4,
-     "prop": "search",
-     "text": "Sort findings into safety issues, big repairs and minor fixes.",
-     "short": "Sort by urgency"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 4,
-     "prop": "calculator",
-     "text": "Get a written quote from a qualified contractor on any big repair.",
-     "short": "Get a quote",
-     "note": "Do this before your condition date passes."
-    },
-    {
-     "kind": "point",
-     "n": 4,
-     "of": 4,
-     "prop": "lawyer",
-     "text": "Talk it over with your Realtor® and lawyer. Check the dates in your offer.",
-     "short": "Talk it through"
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with an Oakville buyer",
-     "fine": "General information only. Not legal advice."
-    }
-   ]
+  {
+    "id": "d20261231-f1",
+    "type": "feed",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-31T16:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Jan 1 adds $8,000 of FHSA room.\n\nIf you have an open First Home Savings Account (FHSA), each year adds $8,000 of room, up to the $40,000 lifetime limit, and unused room can carry forward up to $8,000. Source: CRA, FHSA page updated Sep 17, 2026. Eligibility rules apply, including a qualifying home purchase. Not tax advice.\n\nPlanning your first purchase? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not financial or tax advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#fhsa #firsttimehomebuyer #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-f1.png",
+    "brand_corner": "logo",
+    "format": "single post, FHSA room (CRA)",
+    "hook_pattern": "3 number that demands explanation + 4 direct address",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of a costly surprise",
-  "share_reason": "the partner who is buying with you",
-  "format": "step-by-step (buying process: after the inspection report)",
-  "hook_pattern": "7 specific scene cold open (inspection report back)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261231-r4",
-  "type": "reel",
-  "theme": "cream",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-31T21:00:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Mississauga listing. Inspected already?\n\nOne question before you offer on a Mississauga home: did the seller have a pre-listing inspection? Ask your Realtor® to find out, and ask to read the report. Still consider your own inspection.\n\nHouse hunting in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r4.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-31/d20261231-r4-frames/f01.png",
-    "say": "Mississauga listing. Inspected already?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r4-frames/f02.png",
-    "say": "Ask whether the seller had a pre-listing inspection, and ask to read the report.",
-    "min": 5.5
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r4-frames/f03.png",
-    "say": "Like, comment and share this with someone house hunting in Mississauga. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "cream",
-   "tag": "BUYER TIPS",
-   "area": "MISSISSAUGA",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Mississauga listing. *Inspected already?",
-     "kick": "ASK FIRST",
-     "prop": "search"
-    },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 1,
-     "prop": "clipboard",
-     "text": "Ask if the seller had a pre-listing inspection, and ask to read the report.",
-     "short": "Ask for it",
-     "note": "Still consider your own inspection."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Mississauga buyer",
-     "fine": "General information only."
-    }
-   ]
+  {
+    "id": "d20261231-s2",
+    "type": "story",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-31T17:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Inspector found issues? Read this first.\n\nNew Reel on my page tonight at 8 p.m.: four steps after the inspection report comes back.\n\nBuying soon? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#homeinspection #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-s2.mp4",
+    "brand_corner": "logo",
+    "format": "reel-teaser",
+    "hook_pattern": "7 specific scene cold open (teases tonight's inspection Reel)",
+    "audience": "buyer"
   },
-  "brand_corner": "logo",
-  "trigger": "curiosity about a hidden report",
-  "share_reason": "the partner who is touring with you",
-  "format": "quick-tip (one tip: pre-listing inspection)",
-  "hook_pattern": "4 direct address with a stake (pre-listing inspection)",
-  "audience": "buyer"
- },
- {
-  "id": "d20261231-r5",
-  "type": "reel",
-  "theme": "dark",
-  "approved": true,
-  "status": "pending",
-  "publish_at": "2026-12-31T22:30:00-05:00",
-  "hook_rule": "tension-v3",
-  "caption": "Cambridge showing. Missed these checks?\n\nTouring a Cambridge home? Two minutes can show a lot. 1) Run each tap, flush each toilet, then look under the sinks for stains. 2) Open and close a few windows and doors. 3) Plug a phone charger into outlets in each room and note any that fail. Tell your Realtor® about anything odd. A showing check is not an inspection, so a home inspector checks the rest.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only.\n\nKrishna Rander, Realtor® | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #cambridgeontario #homebuyertips #keyswithkrishna",
-  "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r5.mp4",
-  "frames": [
-   {
-    "img": "posts/2026-12-31/d20261231-r5-frames/f01.png",
-    "say": "Cambridge showing. Missed these checks?",
-    "min": 2.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r5-frames/f02.png",
-    "say": "First, run each tap, flush each toilet, then look under the sinks for stains.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r5-frames/f03.png",
-    "say": "Next, open and close a few windows and doors, and see whether they move easily.",
-    "min": 5.0
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r5-frames/f04.png",
-    "say": "And the outlets? Finally, plug a phone charger into outlets in each room and note any that fail.",
-    "min": 5.25
-   },
-   {
-    "img": "posts/2026-12-31/d20261231-r5-frames/f05.png",
-    "say": "Like, comment and share this with someone buying in Cambridge. Call nine oh five, four five two, four two nine eight.",
-    "min": 4.5
-   }
-  ],
-  "vo_pending": true,
-  "motion": {
-   "theme": "dark",
-   "tag": "BUYER TIPS",
-   "area": "CAMBRIDGE",
-   "scenes": [
-    {
-     "kind": "hook",
-     "text": "Cambridge showing. *Missed these checks?",
-     "kick": "TAKE 2 MINUTES",
-     "prop": "house"
+  {
+    "id": "d20261231-r2",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-31T19:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Caledon. $1.2M home. Monthly mortgage?\n\nExample only: a $1.2M home with 20% down, 25-year amortization, semi-annual compounding.\n1) 20% down = $240,000.\n2) Mortgage = $1,200,000 - $240,000 = $960,000.\n3) At 4.39%, the monthly mortgage is about $5,255.\nOver 25 years that is about $1,576,438 repaid, so about $616,438 is interest. Property tax, insurance and heat are extra. Lenders also apply a stress test and debt ratios. Source: Ratehub best 5-year fixed rate 4.39%, Dec 30, 2026; example only, not an offer.\n\nBuying in Caledon? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#caledon #peelregion #mortgagemath #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r2-vo21416.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-31/d20261231-r2-frames/f01.png",
+        "say": "First, twenty percent down on a one point two million dollar home is two hundred forty thousand dollars.",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r2-frames/f02.png",
+        "say": "First, $1.2M home, 20% down",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r2-frames/f03.png",
+        "say": "Next, that leaves a mortgage of nine hundred sixty thousand dollars.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r2-frames/f04.png",
+        "say": "Finally, at four point three nine percent over twenty-five years, the monthly mortgage is about five thousand, two hundred fifty-five dollars.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r2-frames/f05.png",
+        "say": "So over twenty-five years, the interest alone adds up to about six hundred sixteen thousand, four hundred thirty-eight dollars.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r2-frames/f06.png",
+        "say": "Like, comment and share this with your co-buyer in Caledon. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "MONEY MATH",
+      "area": "CALEDON",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Caledon. $1.2M home. *Monthly mortgage?",
+          "kick": "AND THE INTEREST?",
+          "prop": "calculator"
+        },
+        {
+          "kind": "calc",
+          "n": 1,
+          "of": 3,
+          "prop": "piggy",
+          "text": "$1.2M home, 20% down",
+          "value": "$240,000",
+          "formula": "$1,200,000 x 20%",
+          "running": "$240,000 down payment"
+        },
+        {
+          "kind": "calc",
+          "n": 2,
+          "of": 3,
+          "prop": "house",
+          "text": "Mortgage you borrow",
+          "value": "$960,000",
+          "formula": "$1,200,000 - $240,000",
+          "running": "$960,000 to borrow"
+        },
+        {
+          "kind": "calc",
+          "n": 3,
+          "of": 3,
+          "prop": "calculator",
+          "text": "Monthly mortgage at 4.39%",
+          "value": "$5,255",
+          "formula": "25 years, example rate",
+          "running": "$5,255 a month"
+        },
+        {
+          "kind": "total",
+          "text": "Interest over 25 years, about",
+          "value": "$616,438",
+          "sub": "on top of the $960,000 you borrow, before property tax, insurance and heat",
+          "note": "Example only. $960K mortgage, 25-year amortization, semi-annual compounding. 4.39% example 5-year fixed (Ratehub, Dec 30, 2026); not an offer. Lenders also apply a stress test. Not mortgage, tax or legal advice."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with your co-buyer",
+          "fine": "Example only. Lenders decide. Not mortgage advice."
+        }
+      ]
     },
-    {
-     "kind": "point",
-     "n": 1,
-     "of": 3,
-     "prop": "search",
-     "text": "Run each tap, flush each toilet, then look under the sinks for stains.",
-     "short": "Run the taps"
-    },
-    {
-     "kind": "point",
-     "n": 2,
-     "of": 3,
-     "prop": "house",
-     "text": "Open and close a few windows and doors. Do they move easily?",
-     "short": "Test windows"
-    },
-    {
-     "kind": "point",
-     "n": 3,
-     "of": 3,
-     "prop": "clipboard",
-     "text": "Plug a phone charger into outlets in each room. Note any that fail.",
-     "short": "Try outlets",
-     "note": "Tell your Realtor® about anything odd. A home inspector checks the rest."
-    },
-    {
-     "kind": "cta",
-     "text": "Like, comment and *share with a Cambridge buyer",
-     "fine": "General information only. A showing check is not an inspection."
-    }
-   ]
+    "brand_corner": "logo",
+    "trigger": "surprise at the real number",
+    "share_reason": "the partner you are buying with",
+    "format": "money-math (everyday: $1.2M home monthly mortgage and interest)",
+    "hook_pattern": "8 price anchor + 11 interactive guess ($1.2M monthly mortgage)",
+    "audience": "buyer",
+    "series": "money-math",
+    "math_level": "everyday",
+    "vo_status": "done",
+    "vo_seconds": 27.7,
+    "vo_frame_seconds": [
+      5.01,
+      3.21,
+      3.49,
+      5.83,
+      4.96,
+      5.2
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r2-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r2-tt21433.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r2-yt21556.mp4"
   },
-  "brand_corner": "logo",
-  "trigger": "fear of missing something obvious",
-  "share_reason": "the partner you tour homes with",
-  "format": "mistake-then-fix (showing checks)",
-  "hook_pattern": "6 tease + 2 cost of a mistake (showing checks)",
-  "audience": "buyer"
- }
+  {
+    "id": "d20261231-r3",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-31T20:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Oakville inspection found issues. Now what?\n\nBuying in Oakville and the inspection report is back? 1) Start with the summary page, then ask the inspector what is urgent. 2) Sort the findings into safety issues, big repairs and minor fixes. 3) Get a written quote from a qualified contractor on any big repair, before your condition date passes. 4) Talk it over with your Realtor\u00ae and lawyer, and check the dates in your offer.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not legal advice.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #homeinspection #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r3-vo21985.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-31/d20261231-r3-frames/f01.png",
+        "say": "Oakville inspection found issues. Now what?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r3-frames/f02.png",
+        "say": "First, start with the report's summary page, then ask the inspector what is urgent.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r3-frames/f03.png",
+        "say": "Next, sort the findings into safety issues, big repairs and minor fixes.",
+        "min": 4.5
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r3-frames/f04.png",
+        "say": "Now the twist. Then, get a written quote from a qualified contractor on any big repair.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r3-frames/f05.png",
+        "say": "Finally, talk it over with your Realtor and lawyer, and check the dates in your offer.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r3-frames/f06.png",
+        "say": "Like, comment and share this with someone buying in Oakville. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYING PROCESS",
+      "area": "OAKVILLE",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Oakville inspection found issues. *Now what?",
+          "kick": "SORT BY URGENCY",
+          "prop": "clipboard"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 4,
+          "prop": "clipboard",
+          "text": "Start with the summary page, then ask the inspector what is urgent.",
+          "short": "Read the summary"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 4,
+          "prop": "search",
+          "text": "Sort findings into safety issues, big repairs and minor fixes.",
+          "short": "Sort by urgency"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 4,
+          "prop": "calculator",
+          "text": "Get a written quote from a qualified contractor on any big repair.",
+          "short": "Get a quote",
+          "note": "Do this before your condition date passes."
+        },
+        {
+          "kind": "point",
+          "n": 4,
+          "of": 4,
+          "prop": "lawyer",
+          "text": "Talk it over with your Realtor\u00ae and lawyer. Check the dates in your offer.",
+          "short": "Talk it through"
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with an Oakville buyer",
+          "fine": "General information only. Not legal advice."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of a costly surprise",
+    "share_reason": "the partner who is buying with you",
+    "format": "step-by-step (buying process: after the inspection report)",
+    "hook_pattern": "7 specific scene cold open (inspection report back)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 23.6,
+    "vo_frame_seconds": [
+      2.24,
+      3.7,
+      4.08,
+      4.92,
+      3.77,
+      4.87
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r3-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r3-tt21999.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r3-yt22110.mp4"
+  },
+  {
+    "id": "d20261231-r4",
+    "type": "reel",
+    "theme": "cream",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-31T21:00:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Mississauga listing. Inspected already?\n\nOne question before you offer on a Mississauga home: did the seller have a pre-listing inspection? Ask your Realtor\u00ae to find out, and ask to read the report. Still consider your own inspection.\n\nHouse hunting in Mississauga? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mississaugarealestate #peelregion #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r4-vo22327.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-31/d20261231-r4-frames/f01.png",
+        "say": "Mississauga listing. Inspected already?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r4-frames/f02.png",
+        "say": "Ask whether the seller had a pre-listing inspection, and ask to read the report.",
+        "min": 5.5
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r4-frames/f03.png",
+        "say": "Like, comment and share this with someone house hunting in Mississauga. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "cream",
+      "tag": "BUYER TIPS",
+      "area": "MISSISSAUGA",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Mississauga listing. *Inspected already?",
+          "kick": "ASK FIRST",
+          "prop": "search"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 1,
+          "prop": "clipboard",
+          "text": "Ask if the seller had a pre-listing inspection, and ask to read the report.",
+          "short": "Ask for it",
+          "note": "Still consider your own inspection."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Mississauga buyer",
+          "fine": "General information only."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "curiosity about a hidden report",
+    "share_reason": "the partner who is touring with you",
+    "format": "quick-tip (one tip: pre-listing inspection)",
+    "hook_pattern": "4 direct address with a stake (pre-listing inspection)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 12.1,
+    "vo_frame_seconds": [
+      2.36,
+      3.73,
+      5.97
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r4-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r4-tt22334.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r4-yt22390.mp4"
+  },
+  {
+    "id": "d20261231-r5",
+    "type": "reel",
+    "theme": "dark",
+    "approved": true,
+    "status": "pending",
+    "publish_at": "2026-12-31T22:30:00-05:00",
+    "hook_rule": "tension-v3",
+    "caption": "Cambridge showing. Missed these checks?\n\nTouring a Cambridge home? Two minutes can show a lot. 1) Run each tap, flush each toilet, then look under the sinks for stains. 2) Open and close a few windows and doors. 3) Plug a phone charger into outlets in each room and note any that fail. Tell your Realtor\u00ae about anything odd. A showing check is not an inspection, so a home inspector checks the rest.\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only.\n\nVoiceover: AI-generated in Krishna's own voice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#kitchenerwaterloo #cambridgeontario #homebuyertips #keyswithkrishna",
+    "media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r5-vo22748.mp4",
+    "frames": [
+      {
+        "img": "posts/2026-12-31/d20261231-r5-frames/f01.png",
+        "say": "Cambridge showing. Missed these checks?",
+        "min": 2.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r5-frames/f02.png",
+        "say": "First, run each tap, flush each toilet, then look under the sinks for stains.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r5-frames/f03.png",
+        "say": "Next, open and close a few windows and doors, and see whether they move easily.",
+        "min": 5.0
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r5-frames/f04.png",
+        "say": "Finally, and the outlets? Finally, plug a phone charger into outlets in each room and note any that fail.",
+        "min": 5.25
+      },
+      {
+        "img": "posts/2026-12-31/d20261231-r5-frames/f05.png",
+        "say": "Like, comment and share this with someone buying in Cambridge. Call nine oh five, four five two, four two nine eight.",
+        "min": 4.5
+      }
+    ],
+    "vo_pending": false,
+    "motion": {
+      "theme": "dark",
+      "tag": "BUYER TIPS",
+      "area": "CAMBRIDGE",
+      "scenes": [
+        {
+          "kind": "hook",
+          "text": "Cambridge showing. *Missed these checks?",
+          "kick": "TAKE 2 MINUTES",
+          "prop": "house"
+        },
+        {
+          "kind": "point",
+          "n": 1,
+          "of": 3,
+          "prop": "search",
+          "text": "Run each tap, flush each toilet, then look under the sinks for stains.",
+          "short": "Run the taps"
+        },
+        {
+          "kind": "point",
+          "n": 2,
+          "of": 3,
+          "prop": "house",
+          "text": "Open and close a few windows and doors. Do they move easily?",
+          "short": "Test windows"
+        },
+        {
+          "kind": "point",
+          "n": 3,
+          "of": 3,
+          "prop": "clipboard",
+          "text": "Plug a phone charger into outlets in each room. Note any that fail.",
+          "short": "Try outlets",
+          "note": "Tell your Realtor\u00ae about anything odd. A home inspector checks the rest."
+        },
+        {
+          "kind": "cta",
+          "text": "Like, comment and *share with a Cambridge buyer",
+          "fine": "General information only. A showing check is not an inspection."
+        }
+      ]
+    },
+    "brand_corner": "logo",
+    "trigger": "fear of missing something obvious",
+    "share_reason": "the partner you tour homes with",
+    "format": "mistake-then-fix (showing checks)",
+    "hook_pattern": "6 tease + 2 cost of a mistake (showing checks)",
+    "audience": "buyer",
+    "vo_status": "done",
+    "vo_seconds": 19.9,
+    "vo_frame_seconds": [
+      2.29,
+      4.33,
+      3.83,
+      4.53,
+      4.97
+    ],
+    "cover_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r5-cover.jpg",
+    "tt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r5-tt22759.mp4",
+    "yt_media_url": "https://raw.githubusercontent.com/krishnamaheshwari07/keyswithkrishna_realtor/main/posts/2026-12-31/d20261231-r5-yt22853.mp4"
+  }
 ]
