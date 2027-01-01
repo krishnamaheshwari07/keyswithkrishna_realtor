@@ -4,7 +4,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2027-01-01T11:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Brampton: this clause can cost you.\n\nBefore you sign a buyer representation agreement in Ontario: 1) Ask for it in writing before anyone shows you homes. 2) Find the expiry date; there is no standard term, it can be a day or many months. 3) Read the holdover clause, because it could mean you still owe money after the agreement expires. 4) Ask what you would owe if the seller does not cover the brokerage fee. Your Realtor\u00ae should walk you through every term.\nSource: RECO, Signing a contract with a real estate brokerage (page updated Jul 3, 2026).\n\nWant the full step-by-step list? Comment CHECKLIST for my free buyer checklist.\n\nGeneral information only. Not legal advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#bramptonrealestate #peelregion #firsttimehomebuyer #keyswithkrishna",
@@ -100,7 +100,12 @@
     "hook_pattern": "2 cost of a mistake + 4 direct address (holdover clause)",
     "audience": "buyer",
     "vo_status": "failed",
-    "vo_error": "voice model unavailable"
+    "vo_error": "voice model unavailable",
+    "ig_media_id": "18138734878682889",
+    "fb_id": "1162907353237543",
+    "fb_status": "posted",
+    "yt_publish_id": "hiLvtwOc5ik",
+    "yt_status": "UPLOADED_PUBLIC"
   },
   {
     "id": "d20270101-s1",
