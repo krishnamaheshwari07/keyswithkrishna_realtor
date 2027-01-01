@@ -148,7 +148,7 @@
     "type": "story",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2027-01-01T17:30:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Renewal letter arrived? Read this first.\n\nNew Reel on my page tonight at 8 p.m.: four steps before you sign your mortgage renewal.\n\nRenewing this year? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#mortgagerenewal #haltonregion #keyswithkrishna",
@@ -156,7 +156,10 @@
     "brand_corner": "logo",
     "format": "reel-teaser",
     "hook_pattern": "4 direct address with a stake (teases tonight's renewal Reel)",
-    "audience": "buyer"
+    "audience": "buyer",
+    "ig_media_id": "18095625725276600",
+    "fb_id": "1501517835445471",
+    "fb_status": "posted"
   },
   {
     "id": "d20270101-r2",
