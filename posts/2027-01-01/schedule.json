@@ -166,7 +166,7 @@
     "type": "reel",
     "theme": "dark",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2027-01-01T19:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Oakville. $800K home. Fixed or variable?\n\nExample only: an $800K home, 20% down, 25-year amortization, semi-annual compounding for both rates.\n1) 20% down = $160,000.\n2) Mortgage = $800,000 - $160,000 = $640,000.\n3) At 4.39% fixed, the monthly mortgage is about $3,503.\n4) At 3.90% variable, it is about $3,332, about $171 a month less.\nIf the variable rate rose half a point to 4.40%, the monthly mortgage would be about $3,507, so the gap would be gone. Property tax, insurance and heat are extra. Lenders also apply a stress test and debt ratios. Sources: Ratehub lowest 5-year fixed 4.39% (Dec 31, 2026) and lowest variable about 3.90% (Jan 1, 2027); example only, not an offer.\n\nBuying in Oakville? Comment INFO to get full details, or call 905-452-4298.\n\nExample only. Not financial, tax or mortgage advice.\nCalculations by Krishna Rander's team.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#oakvillerealestate #haltonregion #mortgagemath #keyswithkrishna",
@@ -283,7 +283,12 @@
     "series": "money-math",
     "math_level": "everyday",
     "vo_status": "failed",
-    "vo_error": "voice model unavailable"
+    "vo_error": "voice model unavailable",
+    "ig_media_id": "18090641942333383",
+    "fb_id": "1182836610958317",
+    "fb_status": "posted",
+    "yt_publish_id": "sLhRQJn-Nxc",
+    "yt_status": "UPLOADED_PUBLIC"
   },
   {
     "id": "d20270101-r3",
