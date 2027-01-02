@@ -295,7 +295,7 @@
     "type": "reel",
     "theme": "cream",
     "approved": true,
-    "status": "pending",
+    "status": "posted",
     "publish_at": "2027-01-01T20:00:00-05:00",
     "hook_rule": "tension-v3",
     "caption": "Milton renewal letter. Sign today?\n\nRenewing in 2027? 1) Find your renewal date and when your lender sends its offer. 2) Ask a mortgage broker or other lenders what rate they would offer you. 3) Ask what it costs to switch lenders, and who pays the fees. 4) Compare the term and prepayment options, not only the rate.\n\nRenewing or buying in Milton? Comment INFO to get full details, or call 905-452-4298.\n\nGeneral information only. Not mortgage advice.\n\nKrishna Rander, Realtor\u00ae | PROPERTY.CA INC., Brokerage\n\n#miltonontario #haltonregion #mortgagerenewal #keyswithkrishna",
@@ -390,7 +390,12 @@
     "hook_pattern": "4 direct address with a stake + 5 timing objection (renewal letter)",
     "audience": "buyer",
     "vo_status": "failed",
-    "vo_error": "voice model unavailable"
+    "vo_error": "voice model unavailable",
+    "ig_media_id": "17983288938163240",
+    "fb_id": "1503088809563093",
+    "fb_status": "posted",
+    "yt_publish_id": "L1y50BF3eGU",
+    "yt_status": "UPLOADED_PUBLIC"
   },
   {
     "id": "d20270101-r4",
